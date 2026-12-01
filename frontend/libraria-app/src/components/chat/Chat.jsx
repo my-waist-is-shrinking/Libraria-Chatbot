@@ -377,7 +377,7 @@ const Chat = () => {
                 <div className="pointer-events-none absolute inset-0 bg-pattern-chat" />
 
                 <div className="relative z-10 w-full max-w-2xl text-center">
-                  <h2 className="text-3xl font-bold text-[#251E36] sm:text-4xl">
+                  <h2 className="text-3xl font-semibold text-[#251E36] sm:text-4xl">
                     How can I help you today?
                   </h2>
                   <p className="mt-2 text-sm font-semibold text-[#7C7491]">

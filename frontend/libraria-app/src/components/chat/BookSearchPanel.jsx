@@ -17,6 +17,7 @@ const HERO_IMAGE_URL = '/lib-background.jpg';
 // Where the FastAPI backend runs
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 const ITEMS_PER_PAGE = 6; // 6 cards per page (3 columns x 2 rows)
+const COURSES_PER_PAGE = 10;
 
 // The 3 Academy 2-tone color themes (Peach-Orange, Lavender-Purple, Sky-Blue)
 const CARD_THEMES = [
@@ -117,11 +118,10 @@ const BookCard = ({ book, onSelect }) => (
 
     {/* Availability pill */}
     <span
-      className={`absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold shadow-xs ${
+      className={`absolute bottom-3 left-3 inline-flex items-center rounded-full px-3 py-1 text-[11px] font-bold shadow-xs ${
         book.is_available ? 'bg-white text-emerald-600' : 'bg-white/90 text-slate-600'
       }`}
     >
-      {book.is_available && <span className="h-1.5 w-1.5 rounded-full bg-current" />}
       {book.is_available ? 'Available' : 'Unavailable'}
     </span>
   </button>
@@ -206,8 +206,19 @@ const BookSearchPanel = ({ view = 'discover', onNavigate, onAsk }) => {
         const data = await response.json();
         
         // Update state with fresh database records
-        setAllBooks(data);
-        setError('');
+        // Merge fallback cover_image if the database row has cover_image: null
+        const fallbackCoverByTitle = new Map(
+          fallbackBooks
+            .filter((fb) => fb.cover_image)
+            .map((fb) => [fb.title.toLowerCase(), fb.cover_image])
+        );
+
+        const merged = data.map((b) => ({
+          ...b,
+          cover_image: b.cover_image || fallbackCoverByTitle.get((b.title || '').toLowerCase()) || null,
+        }));
+
+        setAllBooks(merged);        setError('');
       } catch (err) {
         // Backend unreachable or timed out: preserve offline fallback books with no user-facing error
         setAllBooks(fallbackBooks);
@@ -267,11 +278,12 @@ const BookSearchPanel = ({ view = 'discover', onNavigate, onAsk }) => {
   const filteredCourses = courses.filter(
     c => !text || c.code.toLowerCase().includes(text) || c.name.toLowerCase().includes(text)
   );
-  const totalCatPages = Math.max(1, Math.ceil(filteredCourses.length / ITEMS_PER_PAGE));
+
+  const totalCatPages = Math.max(1, Math.ceil(filteredCourses.length / COURSES_PER_PAGE));
   const currentCatPage = Math.min(catPage, totalCatPages);
   const pagedCourses = filteredCourses.slice(
-    (currentCatPage - 1) * ITEMS_PER_PAGE,
-    currentCatPage * ITEMS_PER_PAGE
+    (currentCatPage - 1) * COURSES_PER_PAGE,
+    currentCatPage * COURSES_PER_PAGE
   );
   
   // ===== DEDICATED BOOK DETAILS PAGE (when a book cover is clicked) =====
@@ -560,7 +572,7 @@ const BookSearchPanel = ({ view = 'discover', onNavigate, onAsk }) => {
 
           <div className="relative z-10 mx-auto w-full max-w-2xl space-y-5">
             <h1 className="text-2xl font-bold tracking-tight text-white uppercase sm:text-4xl leading-tight">
-              EXPLORE<br />THE WORLD OF<br />COMPUTER STUDIES
+              EXPLORE THE WORLD<br /> OF COMPUTER STUDIES
             </h1>
 
             {/* Pill search bar with round magnifying glass icon button */}
@@ -636,9 +648,9 @@ const BookSearchPanel = ({ view = 'discover', onNavigate, onAsk }) => {
 
               <div className="flex flex-col items-start justify-between gap-5 md:flex-row md:items-center">
                 <p className="max-w-2xl text-xs sm:text-sm leading-relaxed text-[#8E8EA0]">
-                  Explore official textbooks, syllabus references, and e-books mapped directly to your CCS curriculum.
-                  From foundational programming and data structures to advanced artificial intelligence and cybersecurity, 
-                  discover the right materials or ask Libraria to extract key concepts and guide your coursework.
+                  Discover the right book and reference materials that matches your CCS coursework.
+                  Ask Libraria to surface matched books, provide tailored recommendations, 
+                  highlight key takeaways, and keep you on track with your classes.
                 </p>
 
                 <button
