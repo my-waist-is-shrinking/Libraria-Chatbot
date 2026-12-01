@@ -16,10 +16,10 @@ def embed(texts: list[str]) -> list[list[float]]:
     return response.embeddings
 
 def chat(messages: list[dict]) -> str:
-    """Use Gemini Cloud API if configured for blazing speed; fallback to Ollama."""
-    if gemini_client:
+    # If set to "gemini" and key is provided:
+    if settings.llm_provider.lower() == "gemini" and gemini_client:
         try:
-            print(">>> ATTEMPTING GEMINI API...")
+            print(">>> USING GEMINI API...")
             system_instruction = next((m["content"] for m in messages if m["role"] == "system"), "")
             conversation_history = "\n".join([f"{m['role'].upper()}: {m['content']}" for m in messages if m["role"] != "system"])
 
@@ -28,17 +28,16 @@ def chat(messages: list[dict]) -> str:
                 contents=conversation_history,
                 config={"system_instruction": system_instruction, "temperature": 0.4}
             )
-            print(">>> SUCCESS: Answered by Gemini!")
             return response.text
         except Exception as e:
-            print(f">>> FAILED GEMINI: {e}")
-            print(">>> Falling back to local Ollama now...")
+            print(f">>> FAILED GEMINI: {e}, falling back to Ollama...")
 
+    # Otherwise, explicitly use Ollama:
     print(">>> USING LOCAL OLLAMA...")
     CHAT_OPTIONS = {
-        "temperature": 0.4,
-        "num_ctx": 1536,
-        "num_predict": 250,
+        "temperature": 0.1,
+        "num_ctx": 4096,
+        "num_predict": 768,
     }
     response = client.chat(model=settings.chat_model, messages=messages, options=CHAT_OPTIONS)
     return response.message.content

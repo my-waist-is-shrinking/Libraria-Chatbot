@@ -1,0 +1,116 @@
+query_id,query,config,p,r,f1,hit,rr,ndcg,top5_ids
+1,I want to learn HTML,A_OPAC_keyword_title_author,0.2,1.0,0.3333,1,1.0,1.0,12
+1,I want to learn HTML,B_BM25_book_card,0.2,1.0,0.3333,1,1.0,1.0,12
+1,I want to learn HTML,C_dense_mxbai-embed-large,0.2,1.0,0.3333,1,1.0,1.0,12;168;11;143;18
+1,I want to learn HTML,D_dense_nomic-embed-text (LIBRARIA),0.2,1.0,0.3333,1,1.0,1.0,12;9;11;168;17
+1,I want to learn HTML,E_hybrid_BM25+nomic_RRF,0.2,1.0,0.3333,1,1.0,1.0,12;9;11;168;17
+2,beginner books for Python programming,A_OPAC_keyword_title_author,0.2,0.2,0.2,1,0.2,0.1312,31;167;23;25;26
+2,beginner books for Python programming,B_BM25_book_card,0.6,0.6,0.6,1,1.0,0.6844,18;16;25;147;26
+2,beginner books for Python programming,C_dense_mxbai-embed-large,0.6,0.6,0.6,1,0.5,0.5296,31;18;16;26;25
+2,beginner books for Python programming,D_dense_nomic-embed-text (LIBRARIA),0.6,0.6,0.6,1,1.0,0.6844,18;26;31;25;16
+2,beginner books for Python programming,E_hybrid_BM25+nomic_RRF,0.6,0.6,0.6,1,1.0,0.7227,18;16;26;25;31
+3,books for data structures and algorithms,A_OPAC_keyword_title_author,1.0,0.5556,0.7143,1,1.0,1.0,31;34;27;33;29
+3,books for data structures and algorithms,B_BM25_book_card,1.0,0.5556,0.7143,1,1.0,1.0,29;32;34;30;27
+3,books for data structures and algorithms,C_dense_mxbai-embed-large,1.0,0.5556,0.7143,1,1.0,1.0,29;35;32;33;27
+3,books for data structures and algorithms,D_dense_nomic-embed-text (LIBRARIA),1.0,0.5556,0.7143,1,1.0,1.0,29;30;33;35;27
+3,books for data structures and algorithms,E_hybrid_BM25+nomic_RRF,1.0,0.5556,0.7143,1,1.0,1.0,29;30;32;33;34
+4,"I'm taking Information Security, what should I read?",A_OPAC_keyword_title_author,0.6,0.3,0.4,1,1.0,0.7227,137;136;138;106;36
+4,"I'm taking Information Security, what should I read?",B_BM25_book_card,1.0,0.5,0.6667,1,1.0,1.0,138;137;136;130;135
+4,"I'm taking Information Security, what should I read?",C_dense_mxbai-embed-large,1.0,0.5,0.6667,1,1.0,1.0,136;137;135;133;131
+4,"I'm taking Information Security, what should I read?",D_dense_nomic-embed-text (LIBRARIA),1.0,0.5,0.6667,1,1.0,1.0,136;137;131;138;130
+4,"I'm taking Information Security, what should I read?",E_hybrid_BM25+nomic_RRF,1.0,0.5,0.6667,1,1.0,1.0,136;137;138;131;130
+5,books about ethical hacking or penetration testing,A_OPAC_keyword_title_author,0.4,1.0,0.5714,1,1.0,1.0,134;133;77;80
+5,books about ethical hacking or penetration testing,B_BM25_book_card,0.4,1.0,0.5714,1,1.0,1.0,134;133;80;77
+5,books about ethical hacking or penetration testing,C_dense_mxbai-embed-large,0.4,1.0,0.5714,1,1.0,1.0,133;134;80;71;77
+5,books about ethical hacking or penetration testing,D_dense_nomic-embed-text (LIBRARIA),0.4,1.0,0.5714,1,1.0,1.0,133;134;77;132;71
+5,books about ethical hacking or penetration testing,E_hybrid_BM25+nomic_RRF,0.4,1.0,0.5714,1,1.0,1.0,134;133;77;80;132
+6,operating systems reference,A_OPAC_keyword_title_author,0.8,0.6667,0.7273,1,1.0,0.8688,153;151;149;148;121
+6,operating systems reference,B_BM25_book_card,1.0,0.8333,0.9091,1,1.0,1.0,148;149;151;153;152
+6,operating systems reference,C_dense_mxbai-embed-large,1.0,0.8333,0.9091,1,1.0,1.0,153;151;148;150;149
+6,operating systems reference,D_dense_nomic-embed-text (LIBRARIA),1.0,0.8333,0.9091,1,1.0,1.0,153;150;151;149;148
+6,operating systems reference,E_hybrid_BM25+nomic_RRF,1.0,0.8333,0.9091,1,1.0,1.0,153;148;149;151;150
+7,books about databases and SQL,A_OPAC_keyword_title_author,0.6,0.4286,0.5,1,1.0,0.7227,13;128;129
+7,books about databases and SQL,B_BM25_book_card,0.6,0.4286,0.5,1,1.0,0.7227,13;129;128
+7,books about databases and SQL,C_dense_mxbai-embed-large,1.0,0.7143,0.8333,1,1.0,1.0,125;126;121;129;119
+7,books about databases and SQL,D_dense_nomic-embed-text (LIBRARIA),0.8,0.5714,0.6667,1,1.0,0.8539,119;125;121;120;129
+7,books about databases and SQL,E_hybrid_BM25+nomic_RRF,1.0,0.7143,0.8333,1,1.0,1.0,129;13;128;119;125
+8,do you have PostgreSQL books?,A_OPAC_keyword_title_author,0.4,1.0,0.5714,1,1.0,1.0,126;128
+8,do you have PostgreSQL books?,B_BM25_book_card,0.4,1.0,0.5714,1,1.0,1.0,126;128
+8,do you have PostgreSQL books?,C_dense_mxbai-embed-large,0.4,1.0,0.5714,1,1.0,1.0,126;128;129;121;125
+8,do you have PostgreSQL books?,D_dense_nomic-embed-text (LIBRARIA),0.4,1.0,0.5714,1,1.0,1.0,128;126;129;30;31
+8,do you have PostgreSQL books?,E_hybrid_BM25+nomic_RRF,0.4,1.0,0.5714,1,1.0,1.0,126;128;129;30;31
+9,human computer interaction books,A_OPAC_keyword_title_author,0.6,0.75,0.6667,1,1.0,0.8319,66;68;67;65;7
+9,human computer interaction books,B_BM25_book_card,0.8,1.0,0.8889,1,1.0,0.9829,68;67;66;65;70
+9,human computer interaction books,C_dense_mxbai-embed-large,0.8,1.0,0.8889,1,1.0,1.0,66;68;67;70;65
+9,human computer interaction books,D_dense_nomic-embed-text (LIBRARIA),0.8,1.0,0.8889,1,1.0,1.0,67;68;66;70;65
+9,human computer interaction books,E_hybrid_BM25+nomic_RRF,0.8,1.0,0.8889,1,1.0,0.9829,68;67;66;65;70
+10,discrete mathematics for computer science,A_OPAC_keyword_title_author,0.8,0.8,0.8,1,1.0,0.8539,52;54;57;91;53
+10,discrete mathematics for computer science,B_BM25_book_card,1.0,1.0,1.0,1,1.0,1.0,52;54;57;53;51
+10,discrete mathematics for computer science,C_dense_mxbai-embed-large,1.0,1.0,1.0,1,1.0,1.0,52;57;54;51;53
+10,discrete mathematics for computer science,D_dense_nomic-embed-text (LIBRARIA),0.8,0.8,0.8,1,1.0,0.8688,57;52;54;53;55
+10,discrete mathematics for computer science,E_hybrid_BM25+nomic_RRF,1.0,1.0,1.0,1,1.0,1.0,52;57;54;53;51
+11,books for Software Engineering,A_OPAC_keyword_title_author,1.0,0.625,0.7692,1,1.0,1.0,170;167;169;172;165
+11,books for Software Engineering,B_BM25_book_card,1.0,0.625,0.7692,1,1.0,1.0,172;166;169;165;168
+11,books for Software Engineering,C_dense_mxbai-embed-large,1.0,0.625,0.7692,1,1.0,1.0,169;170;172;167;166
+11,books for Software Engineering,D_dense_nomic-embed-text (LIBRARIA),1.0,0.625,0.7692,1,1.0,1.0,169;166;170;172;167
+11,books for Software Engineering,E_hybrid_BM25+nomic_RRF,1.0,0.625,0.7692,1,1.0,1.0,169;166;172;170;165
+12,how to write a thesis,A_OPAC_keyword_title_author,1.0,1.0,1.0,1,1.0,1.0,177;95;178;175;176
+12,how to write a thesis,B_BM25_book_card,1.0,1.0,1.0,1,1.0,1.0,95;177;178;176;175
+12,how to write a thesis,C_dense_mxbai-embed-large,1.0,1.0,1.0,1,1.0,1.0,177;176;95;178;175
+12,how to write a thesis,D_dense_nomic-embed-text (LIBRARIA),1.0,1.0,1.0,1,1.0,1.0,177;176;95;175;178
+12,how to write a thesis,E_hybrid_BM25+nomic_RRF,1.0,1.0,1.0,1,1.0,1.0,177;95;176;178;175
+13,calculus books,A_OPAC_keyword_title_author,0.8,0.6667,0.7273,1,1.0,0.8688,116;140;142;113;139
+13,calculus books,B_BM25_book_card,1.0,0.8333,0.9091,1,1.0,1.0,113;116;140;142;141
+13,calculus books,C_dense_mxbai-embed-large,0.8,0.6667,0.7273,1,1.0,0.8539,140;142;141;115;113
+13,calculus books,D_dense_nomic-embed-text (LIBRARIA),1.0,0.8333,0.9091,1,1.0,1.0,142;140;141;113;114
+13,calculus books,E_hybrid_BM25+nomic_RRF,1.0,0.8333,0.9091,1,1.0,1.0,113;142;140;141;116
+14,computer networks and data communication,A_OPAC_keyword_title_author,0.6,0.4286,0.5,1,1.0,0.7227,41;37;40;64;31
+14,computer networks and data communication,B_BM25_book_card,1.0,0.7143,0.8333,1,1.0,1.0,41;40;36;38;43
+14,computer networks and data communication,C_dense_mxbai-embed-large,1.0,0.7143,0.8333,1,1.0,1.0,41;40;42;37;38
+14,computer networks and data communication,D_dense_nomic-embed-text (LIBRARIA),1.0,0.7143,0.8333,1,1.0,1.0,40;41;37;42;36
+14,computer networks and data communication,E_hybrid_BM25+nomic_RRF,1.0,0.7143,0.8333,1,1.0,1.0,41;40;36;37;38
+15,object-oriented programming,A_OPAC_keyword_title_author,1.0,1.0,1.0,1,1.0,1.0,145;143;144;147;146
+15,object-oriented programming,B_BM25_book_card,1.0,1.0,1.0,1,1.0,1.0,144;145;147;143;146
+15,object-oriented programming,C_dense_mxbai-embed-large,1.0,1.0,1.0,1,1.0,1.0,144;145;146;147;143
+15,object-oriented programming,D_dense_nomic-embed-text (LIBRARIA),1.0,1.0,1.0,1,1.0,1.0,145;144;147;146;143
+15,object-oriented programming,E_hybrid_BM25+nomic_RRF,1.0,1.0,1.0,1,1.0,1.0,144;145;147;143;146
+16,computer graphics,A_OPAC_keyword_title_author,0.6,1.0,0.75,1,1.0,1.0,59;58;60;12;11
+16,computer graphics,B_BM25_book_card,0.6,1.0,0.75,1,1.0,1.0,59;60;58;64;63
+16,computer graphics,C_dense_mxbai-embed-large,0.6,1.0,0.75,1,1.0,1.0,58;59;60;64;63
+16,computer graphics,D_dense_nomic-embed-text (LIBRARIA),0.6,1.0,0.75,1,1.0,1.0,58;59;60;14;12
+16,computer graphics,E_hybrid_BM25+nomic_RRF,0.6,1.0,0.75,1,1.0,1.0,59;58;60;64;61
+17,automata theory,A_OPAC_keyword_title_author,0.6,0.75,0.6667,1,1.0,0.8319,97;98;96;81;159
+17,automata theory,B_BM25_book_card,0.8,1.0,0.8889,1,1.0,0.9829,96;98;97;99;100
+17,automata theory,C_dense_mxbai-embed-large,0.8,1.0,0.8889,1,1.0,0.9829,97;98;96;99;100
+17,automata theory,D_dense_nomic-embed-text (LIBRARIA),0.8,1.0,0.8889,1,1.0,1.0,97;98;96;100;99
+17,automata theory,E_hybrid_BM25+nomic_RRF,0.8,1.0,0.8889,1,1.0,0.9829,96;97;98;99;100
+18,technical writing,A_OPAC_keyword_title_author,0.4,1.0,0.5714,1,1.0,1.0,92;93;178;175;176
+18,technical writing,B_BM25_book_card,0.4,1.0,0.5714,1,1.0,1.0,92;93;94;95;178
+18,technical writing,C_dense_mxbai-embed-large,0.4,1.0,0.5714,1,1.0,1.0,93;92;178;95;22
+18,technical writing,D_dense_nomic-embed-text (LIBRARIA),0.4,1.0,0.5714,1,1.0,1.0,93;92;95;94;176
+18,technical writing,E_hybrid_BM25+nomic_RRF,0.4,1.0,0.5714,1,1.0,1.0,92;93;94;95;176
+19,do you have a book by Tanenbaum?,A_OPAC_keyword_title_author,0.2,1.0,0.3333,1,1.0,1.0,150
+19,do you have a book by Tanenbaum?,B_BM25_book_card,0.2,1.0,0.3333,1,1.0,1.0,150
+19,do you have a book by Tanenbaum?,C_dense_mxbai-embed-large,0.2,1.0,0.3333,1,1.0,1.0,150;51;141;54;97
+19,do you have a book by Tanenbaum?,D_dense_nomic-embed-text (LIBRARIA),0.2,1.0,0.3333,1,1.0,1.0,150;158;31;19;142
+19,do you have a book by Tanenbaum?,E_hybrid_BM25+nomic_RRF,0.2,1.0,0.3333,1,1.0,1.0,150;158;31;19;142
+20,statistics and probability,A_OPAC_keyword_title_author,0.4,0.6667,0.5,1,0.3333,0.4367,139;81;175;82
+20,statistics and probability,B_BM25_book_card,0.4,0.6667,0.5,1,0.5,0.5307,81;175;82;139
+20,statistics and probability,C_dense_mxbai-embed-large,0.4,0.6667,0.5,1,0.5,0.4982,81;82;85;83;139
+20,statistics and probability,D_dense_nomic-embed-text (LIBRARIA),0.4,0.6667,0.5,1,1.0,0.7039,82;81;83;85;84
+20,statistics and probability,E_hybrid_BM25+nomic_RRF,0.6,1.0,0.75,1,0.5,0.6797,81;82;139;175;83
+21,books for CC-COMPROG12,A_OPAC_keyword_title_author,0.0,0.0,0.0,0,0.0,0.0,
+21,books for CC-COMPROG12,B_BM25_book_card,1.0,0.4545,0.625,1,1.0,1.0,24;19;20;26;23
+21,books for CC-COMPROG12,C_dense_mxbai-embed-large,0.0,0.0,0.0,0,0.0,0.0,54;52;178;58;60
+21,books for CC-COMPROG12,D_dense_nomic-embed-text (LIBRARIA),0.6,0.2727,0.375,1,1.0,0.6164,17;12;13;24;21
+21,books for CC-COMPROG12,E_hybrid_BM25+nomic_RRF,0.8,0.3636,0.5,1,1.0,0.8688,24;17;21;25;12
+22,Java programming books,A_OPAC_keyword_title_author,0.4,0.5,0.4444,1,1.0,0.6367,28;9;31;163;15
+22,Java programming books,B_BM25_book_card,0.8,1.0,0.8889,1,1.0,1.0,28;9;107;27;162
+22,Java programming books,C_dense_mxbai-embed-large,0.8,1.0,0.8889,1,1.0,1.0,28;27;9;107;143
+22,Java programming books,D_dense_nomic-embed-text (LIBRARIA),0.8,1.0,0.8889,1,1.0,1.0,28;9;107;27;143
+22,Java programming books,E_hybrid_BM25+nomic_RRF,0.8,1.0,0.8889,1,1.0,1.0,28;9;107;27;162
+23,I want to learn C programming,A_OPAC_keyword_title_author,0.2,1.0,0.3333,1,0.5,0.6309,145;17;146;31;163
+23,I want to learn C programming,B_BM25_book_card,0.2,1.0,0.3333,1,1.0,1.0,17;146;145;3;162
+23,I want to learn C programming,C_dense_mxbai-embed-large,0.2,1.0,0.3333,1,1.0,1.0,17;163;161;162;13
+23,I want to learn C programming,D_dense_nomic-embed-text (LIBRARIA),0.2,1.0,0.3333,1,1.0,1.0,17;14;11;25;163
+23,I want to learn C programming,E_hybrid_BM25+nomic_RRF,0.2,1.0,0.3333,1,1.0,1.0,17;25;164;145;162
