@@ -21,7 +21,6 @@ from app.schemas.user import (
     ForgotPasswordRequest,
     ResetPasswordRequest,
 )
-from app.services import activity as activity_service
 from app.services import auth as auth_service
 
 router = APIRouter(prefix="/api/auth", tags=["auth"])
@@ -32,23 +31,7 @@ def login(data: LoginRequest, db: Session = Depends(get_db)) -> Any:
     """Log in with email + password. Returns a token and the user's info."""
     user = auth_service.authenticate(db, data.email, data.password)
     if user is None:
-        activity_service.log_event_standalone(
-            category="auth",
-            action="login_failed",
-            title=f'Failed login attempt for "{data.email.strip().lower()}".',
-            status="failed",
-            actor_label=data.email.strip().lower(),
-        )
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Wrong email or password.")
-
-    activity_service.log_event(
-        db,
-        category="auth",
-        action="login",
-        title=f"{user.full_name} signed in successfully.",
-        status="success",
-        actor=user,
-    )
     token = auth_service.create_access_token(user)
     return {"access_token": token, "user": user}
 
@@ -67,14 +50,6 @@ def register(data: RegisterRequest, db: Session = Depends(get_db)) -> Any:
         )
     except ValueError as e:
         raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=str(e))  # email already used
-        activity_service.log_event(
-        db,
-        category="auth",
-        action="register",
-        title=f"{user.full_name} registered a new student account.",
-        status="success",
-        actor=user,
-    )
     token = auth_service.create_access_token(user)
     return {"access_token": token, "user": user}
 
@@ -97,15 +72,6 @@ def update_me(
         updated = auth_service.update_profile(db, user, data.full_name)
     except ValueError as e:
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(e))
-    if old_name != updated.full_name:
-        activity_service.log_event(
-            db,
-            category="auth",
-            action="profile_update",
-            title=f'Display name: "{old_name}" → "{updated.full_name}".',
-            status="info",
-            actor=updated,
-        )
     return updated
 
 
@@ -119,22 +85,7 @@ def change_password(
     try:
         auth_service.change_password(db, user, data.current_password, data.new_password)
     except ValueError as e:
-        activity_service.log_event_standalone(
-            category="auth",
-            action="password_change_failed",
-            title=f"Failed password change attempt: {e}",
-            status="failed",
-            actor=user,
-        )
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(e))
-    activity_service.log_event(
-        db,
-        category="auth",
-        action="password_change",
-        title=f"{user.full_name} changed their password.",
-        status="success",
-        actor=user,
-    )
     return {"message": "Password changed."}
 
 
@@ -147,14 +98,6 @@ def forgot_password(data: ForgotPasswordRequest, db: Session = Depends(get_db)) 
         token = auth_service.create_reset_token(user)
         reset_link = f"{settings.frontend_url.rstrip('/')}/reset-password?token={token}"
         email_service.send_reset_email(user.email, user.full_name, reset_link)
-        activity_service.log_event(
-            db,
-            category="auth",
-            action="password_reset_requested",
-            title=f"{user.full_name} requested a password reset email.",
-            status="info",
-            actor=user,
-        )
     return {"message": "If an account exists, a reset link has been sent."}
 
 @router.post("/reset-password")
@@ -164,12 +107,4 @@ def reset_password(data: ResetPasswordRequest, db: Session = Depends(get_db)) ->
         user = auth_service.reset_password_with_token(db, data.token, data.new_password)
     except ValueError as e:
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(e))
-    activity_service.log_event(
-        db,
-        category="auth",
-        action="password_reset",
-        title=f"{user.full_name} reset their password via email.",
-        status="success",
-        actor=user,
-    )
     return {"message": "Password reset successful. You can now log in."}
