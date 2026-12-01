@@ -10,3 +10,9 @@ body {
   background-color: #ffffff;
   color: #251E36;
 }
+
+/* Hide Microsoft Edge's built-in password eye icon */
+input::-ms-reveal,
+input::-ms-clear {
+  display: none;
+}

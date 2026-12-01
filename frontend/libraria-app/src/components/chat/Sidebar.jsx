@@ -157,9 +157,22 @@ const Sidebar = ({
               mobileMenuOpen || sidebarOpen ? 'w-auto opacity-100' : 'w-0 opacity-0 pointer-events-none'
             }`}
           >
-            <span className="pl-2 text-xl font-bold tracking-tight text-gray-900 whitespace-nowrap">
-              Libraria
-            </span>
+            {/* Brand logo + name (clicks back to Landing Page) */}
+            <button
+              type="button"
+              onClick={() => handleNavClick('/')}
+              className="flex items-center gap-2.5 pl-1 text-left whitespace-nowrap"
+            >
+              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#251E36] text-white">
+                <BookOpenIcon className="h-4 w-4" />
+              </div>
+              <div className="leading-none">
+                <span className="block text-sm font-bold text-[#251E36]">LIBRARIA</span>
+                <span className="block text-[8px] font-semibold tracking-[0.2em] uppercase text-[#4E426D]">
+                  CCS Library
+                </span>
+              </div>
+            </button>
           </div>
           <button
             onClick={() => {
@@ -183,7 +196,7 @@ const Sidebar = ({
           <button
             onClick={() => handleNavClick('/books')}
             title="Discover books"
-            className={`flex h-11 w-full items-center rounded-xl px-2.5 text-sm font-semibold transition-colors duration-150 ${
+            className={`flex h-11 w-full items-center rounded-xl px-3 text-sm font-semibold transition-colors duration-150 ${
               path === '/books'
                 ? 'bg-[#EFEAFC] text-[#4E426D] shadow-xs'
                 : 'text-[#6B637B] hover:bg-[#EFEAFC]/50 hover:text-[#4E426D]'
@@ -203,7 +216,7 @@ const Sidebar = ({
           <button
             onClick={() => handleNavClick('/categories')}
             title="Browse by course category"
-            className={`flex h-11 w-full items-center rounded-xl px-2.5 text-sm font-semibold transition-colors duration-150 ${
+            className={`flex h-11 w-full items-center rounded-xl px-3 text-sm font-semibold transition-colors duration-150 ${
               path === '/categories'
                 ? 'bg-[#EFEAFC] text-[#4E426D] shadow-xs'
                 : 'text-[#6B637B] hover:bg-[#EFEAFC]/50 hover:text-[#4E426D]'
@@ -226,7 +239,7 @@ const Sidebar = ({
               setMobileMenuOpen(false);
             }}
             title="New chat"
-            className={`flex h-11 w-full items-center rounded-xl px-2.5 text-sm font-semibold transition-colors duration-150 ${
+            className={`flex h-11 w-full items-center rounded-xl px-3 text-sm font-semibold transition-colors duration-150 ${
               path === '/chat' && activeChatId === null
                 ? 'bg-[#EFEAFC] text-[#4E426D] shadow-xs'
                 : 'text-[#6B637B] hover:bg-[#EFEAFC]/50 hover:text-[#4E426D]'
@@ -247,7 +260,7 @@ const Sidebar = ({
             <button
               onClick={() => handleNavClick('/library')}
               title="Manage books"
-              className={`flex h-11 w-full items-center rounded-xl px-2.5 text-sm font-semibold transition-colors duration-150 ${
+              className={`flex h-11 w-full items-center rounded-xl px-3 text-sm font-semibold transition-colors duration-150 ${
                 path === '/library'
                   ? 'bg-[#EFEAFC] text-[#4E426D] shadow-xs'
                   : 'text-[#6B637B] hover:bg-[#EFEAFC]/50 hover:text-[#4E426D]'
@@ -269,7 +282,7 @@ const Sidebar = ({
             <button
               onClick={() => handleNavClick('/admin')}
               title="Manage users"
-              className={`flex h-11 w-full items-center rounded-xl px-2.5 text-sm font-semibold transition-colors duration-150 ${
+              className={`flex h-11 w-full items-center rounded-xl px-3 text-sm font-semibold transition-colors duration-150 ${
                 path === '/admin'
                   ? 'bg-[#EFEAFC] text-[#4E426D] shadow-xs'
                   : 'text-[#6B637B] hover:bg-[#EFEAFC]/50 hover:text-[#4E426D]'
