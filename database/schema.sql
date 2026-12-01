@@ -68,3 +68,31 @@ CREATE TABLE messages (
     content         TEXT        NOT NULL,
     created_at      TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
+
+ALTER TABLE public.users ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.courses ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.books ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.book_courses ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.conversations ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.messages ENABLE ROW LEVEL SECURITY;
+
+-- ===== ACTIVITY LOGS (parent events + nested child steps) =====
+CREATE TABLE activity_logs (
+    id          SERIAL PRIMARY KEY,
+    parent_id   INT          REFERENCES activity_logs(id) ON DELETE CASCADE,
+    actor_id    INT          REFERENCES users(id) ON DELETE SET NULL,
+    actor_label VARCHAR(255),                             -- name/email snapshot
+    category    VARCHAR(30)  NOT NULL
+                CHECK (category IN ('auth', 'user', 'book', 'course', 'ai_index')),
+    action      VARCHAR(60)  NOT NULL,                    -- e.g. 'login', 'role_change', 'csv_import'
+    title       TEXT         NOT NULL,
+    status      VARCHAR(20)  NOT NULL DEFAULT 'info'
+                CHECK (status IN ('info', 'success', 'failed')),
+    details     JSONB,                                    -- optional sub-items / metadata
+    created_at  TIMESTAMPTZ  NOT NULL DEFAULT NOW()
+);
+
+CREATE INDEX activity_logs_parent_created_idx ON activity_logs (parent_id, created_at DESC);
+CREATE INDEX activity_logs_filter_idx ON activity_logs (category, status, created_at DESC);
+
+ALTER TABLE public.activity_logs ENABLE ROW LEVEL SECURITY;

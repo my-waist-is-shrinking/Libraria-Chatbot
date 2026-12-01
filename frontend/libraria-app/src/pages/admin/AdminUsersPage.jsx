@@ -15,6 +15,7 @@ import {
   XMarkIcon,
 } from '@heroicons/react/24/outline';
 import { useAuth } from '../../context/AuthContext';
+import ActivityLogPanel from './ActivityLogPanel';
 
 const INPUT =
   'h-9 w-full rounded-lg border border-gray-200 bg-white px-3 text-xs text-[#251E36] placeholder-[#8E8EA0] focus:border-[#4E426D] focus:outline-none';
@@ -119,8 +120,11 @@ const AdminUsersPage = () => {
   const [users, setUsers] = useState([]);
   const [isLoading, setIsLoading] = useState(true);
   const [message, setMessage] = useState({ type: '', text: '' });
+  const [fading, setFading] = useState(false);  
   const [showForm, setShowForm] = useState(false);
+  const [tab, setTab] = useState('users');
   const [form, setForm] = useState({ full_name: '', email: '', password: '', role: 'librarian' });
+  
 
   // Search + role filter + checkbox selection
   const [search, setSearch] = useState('');
@@ -143,6 +147,20 @@ const AdminUsersPage = () => {
   const [statusLoading, setStatusLoading] = useState(false);
 
   const showMessage = (type, text) => setMessage({ type, text });
+
+  useEffect(() => {
+    setFading(false);
+    if (!message.text) return;
+    const fadeTimer = setTimeout(() => setFading(true), 3500);
+    const clearTimer = setTimeout(() => {
+      setMessage({ type: '', text: '' });
+      setFading(false);
+    }, 4000);
+    return () => {
+      clearTimeout(fadeTimer);
+      clearTimeout(clearTimer);
+    };
+  }, [message]);
 
   // Load users from backend
   const loadUsers = async () => {
@@ -252,6 +270,31 @@ const AdminUsersPage = () => {
   return (
     <div className="flex flex-1 flex-col overflow-y-scroll bg-white">
       <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col space-y-6 p-6">
+        {/* Tabs: Users | Activity Log */}
+        <div className="flex w-fit gap-1 rounded-full border border-gray-200 bg-white p-1">
+          {[
+            { id: 'users', label: 'Users' },
+            { id: 'activity', label: 'Activity Log' },
+          ].map((t) => (
+            <button
+              key={t.id}
+              type="button"
+              onClick={() => setTab(t.id)}
+              className={`rounded-full px-4 py-1 text-xs font-semibold transition ${
+                tab === t.id
+                  ? 'bg-[#4E426D] text-white shadow-xs'
+                  : 'text-[#8E8EA0] hover:text-[#251E36]'
+              }`}
+            >
+              {t.label}
+            </button>
+          ))}
+        </div>
+
+        {tab === 'activity' ? (
+          <ActivityLogPanel />
+        ) : (
+          <>
         {/* User search bar with round magnifying glass button */}
         <div className="flex items-center rounded-full border border-gray-200 bg-white p-1.5 shadow-xs">
           <input
@@ -342,16 +385,26 @@ const AdminUsersPage = () => {
 
         {/* Status message */}
         {message.text && (
-          <p
-            className={`rounded-lg border px-3 py-2 text-xs ${
+          <div
+            className={`flex items-center justify-between gap-3 rounded-lg border px-3 py-2 text-xs transition-opacity duration-500 ${
+              fading ? 'opacity-0' : 'opacity-100'
+            } ${
               message.type === 'error'
                 ? 'border-red-200 bg-red-50 text-red-600'
                 : 'border-emerald-200 bg-emerald-50 text-emerald-700'
             }`}
           >
-            {message.text}
-          </p>
-        )}
+            <span>{message.text}</span>
+            <button
+              type="button"
+              onClick={() => setMessage({ type: '', text: '' })}
+              aria-label="Dismiss message"
+              className="rounded p-0.5 opacity-70 transition hover:bg-black/5 hover:opacity-100"
+            >
+              <XMarkIcon className="h-4 w-4" />
+            </button>
+          </div>
+        )}         
 
         {/* Users table */}
         <div className="overflow-visible">
@@ -524,6 +577,8 @@ const AdminUsersPage = () => {
             onPageChange={setPage}
           />
         </div>
+          </>
+        )}
       </main>
                   {/* Add user slide-over popup */}
         {showForm && (
