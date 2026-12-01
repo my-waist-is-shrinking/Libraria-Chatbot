@@ -46,3 +46,10 @@ def add_message(db: Session, conversation_id: int, role: str, content: str) -> M
 def delete(db: Session, conversation: Conversation) -> None:
     """Remove a chat (its messages are removed too)."""
     db.delete(conversation)
+
+
+def update_title(db: Session, conversation: Conversation, title: str) -> Conversation:
+    """Rename an existing chat."""
+    conversation.title = title
+    db.flush()
+    return conversation

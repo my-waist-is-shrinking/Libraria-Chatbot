@@ -25,6 +25,13 @@ def delete_conversation(db: Session, user: User, conversation_id: int) -> None:
     conversation = get_conversation(db, user, conversation_id)   # also checks the owner
     conversation_repo.delete(db, conversation)
 
+def rename_conversation(db: Session, user: User, conversation_id: int, title: str) -> Conversation:
+    """Rename one of the user's chats."""
+    cleaned = title.strip()
+    if not cleaned:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="Title cannot be empty.")
+    conversation = get_conversation(db, user, conversation_id)   # also checks the owner
+    return conversation_repo.update_title(db, conversation, cleaned[:255])
 
 def save_exchange(db: Session, user: User, conversation_id: int | None, question: str, reply: str) -> int:
     """Save the student's question + the AI's reply. Starts a new chat if there's no id yet. Returns the chat id."""
