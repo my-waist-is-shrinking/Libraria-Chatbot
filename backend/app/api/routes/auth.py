@@ -15,6 +15,7 @@ from app.schemas.user import (
     UserCreate,
     UserRead,
 )
+from app.services import activity as activity_service
 from app.services import auth as auth_service
 
 router = APIRouter(prefix="/api/auth", tags=["auth"])
@@ -25,8 +26,23 @@ def login(data: LoginRequest, db: Session = Depends(get_db)) -> Any:
     """Log in with email + password. Returns a token and the user's info."""
     user = auth_service.authenticate(db, data.email, data.password)
     if user is None:
-        # Same message for wrong email OR wrong password (safer)
+        activity_service.log_event_standalone(
+            category="auth",
+            action="login_failed",
+            title=f'Failed login attempt for "{data.email.strip().lower()}".',
+            status="failed",
+            actor_label=data.email.strip().lower(),
+        )
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Wrong email or password.")
+
+    activity_service.log_event(
+        db,
+        category="auth",
+        action="login",
+        title=f"{user.full_name} signed in successfully.",
+        status="success",
+        actor=user,
+    )
     token = auth_service.create_access_token(user)
     return {"access_token": token, "user": user}
 
@@ -45,6 +61,14 @@ def register(data: RegisterRequest, db: Session = Depends(get_db)) -> Any:
         )
     except ValueError as e:
         raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=str(e))  # email already used
+        activity_service.log_event(
+        db,
+        category="auth",
+        action="register",
+        title=f"{user.full_name} registered a new student account.",
+        status="success",
+        actor=user,
+    )
     token = auth_service.create_access_token(user)
     return {"access_token": token, "user": user}
 
@@ -58,25 +82,51 @@ def read_me(user: User = Depends(get_current_user)) -> Any:
 @router.patch("/me", response_model=UserRead)
 def update_me(
     data: UpdateProfileRequest,
-    user: User = Depends(get_current_user),     # must be logged in
+    user: User = Depends(get_current_user),
     db: Session = Depends(get_db),
 ) -> Any:
     """Update your own profile (your name)."""
+    old_name = user.full_name
     try:
-        return auth_service.update_profile(db, user, data.full_name)
+        updated = auth_service.update_profile(db, user, data.full_name)
     except ValueError as e:
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(e))
+    if old_name != updated.full_name:
+        activity_service.log_event(
+            db,
+            category="auth",
+            action="profile_update",
+            title=f'Display name: "{old_name}" → "{updated.full_name}".',
+            status="info",
+            actor=updated,
+        )
+    return updated
 
 
 @router.post("/change-password")
 def change_password(
     data: ChangePasswordRequest,
-    user: User = Depends(get_current_user),     # must be logged in
+    user: User = Depends(get_current_user),
     db: Session = Depends(get_db),
 ) -> Any:
     """Change your own password. Needs your current password too."""
     try:
         auth_service.change_password(db, user, data.current_password, data.new_password)
     except ValueError as e:
+        activity_service.log_event_standalone(
+            category="auth",
+            action="password_change_failed",
+            title=f"Failed password change attempt: {e}",
+            status="failed",
+            actor=user,
+        )
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(e))
+    activity_service.log_event(
+        db,
+        category="auth",
+        action="password_change",
+        title=f"{user.full_name} changed their password.",
+        status="success",
+        actor=user,
+    )
     return {"message": "Password changed."}
