@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Menu, MenuButton, MenuItem, MenuItems } from '@headlessui/react';
+import AlertText from '../../components/common/AlertText';
 import {
   CheckCircleIcon,
   MagnifyingGlassIcon,
@@ -292,12 +293,8 @@ const ActivityLogPanel = ({
         </Menu>
       </div>
 
-      {/* Error banner */}
-      {error && (
-        <p className="rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-xs text-red-600">
-          {error}
-        </p>
-      )}
+      {/* Error text */}
+      <AlertText text={error} onClear={() => setError('')} />
 
       {/* Timeline */}
       {isLoading ? (

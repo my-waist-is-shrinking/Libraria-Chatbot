@@ -11,6 +11,10 @@ class Settings(BaseSettings):
     chat_model: str = "llama3.2:3b"
     gemini_api_key: str | None = None
     llm_provider: str = "gemini"  # <--- Add this ("gemini" or "ollama")
+    brevo_api_key: str | None = None
+    email_from: str | None = None
+    email_from_name: str = "Libraria"
+    frontend_url: str = "http://localhost:5173"
 
     model_config = SettingsConfigDict(
         env_file=".env",

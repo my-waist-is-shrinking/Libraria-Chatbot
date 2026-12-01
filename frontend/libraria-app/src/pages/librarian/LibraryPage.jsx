@@ -324,12 +324,12 @@ const LibraryPage = () => {
         {/* Status message */}
         {message.text && (
           <div
-            className={`flex items-center justify-between gap-3 rounded-lg border px-3 py-2 text-xs transition-opacity duration-500 ${
+            className={`flex items-center justify-between gap-3 py-1 text-xs font-medium transition-opacity duration-500 ${
               fading ? 'opacity-0' : 'opacity-100'
             } ${
               message.type === 'error'
-                ? 'border-red-200 bg-red-50 text-red-600'
-                : 'border-emerald-200 bg-emerald-50 text-emerald-700'
+                ? 'text-red-600'
+                : 'text-emerald-700'
             }`}
           >
             <span>{message.text}</span>
@@ -342,17 +342,6 @@ const LibraryPage = () => {
               <XMarkIcon className="h-4 w-4" />
             </button>
           </div>
-        )}
-        {message.text && (
-          <p
-            className={`rounded-lg border px-3 py-2 text-xs ${
-              message.type === 'error'
-                ? 'border-red-200 bg-red-50 text-red-600'
-                : 'border-emerald-200 bg-emerald-50 text-emerald-700'
-            }`}
-          >
-            {message.text}
-          </p>
         )}
 
         {tab === 'courses' ? (

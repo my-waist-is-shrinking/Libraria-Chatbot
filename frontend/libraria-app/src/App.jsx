@@ -4,6 +4,8 @@ import LoginPage from './pages/auth/LoginPage';
 import SignUpPage from './pages/auth/SignUpPage';
 import LandingPage from './pages/LandingPage';
 import Chat from './components/chat/Chat'; // change this path if your Chat.jsx is somewhere else
+import ForgotPasswordPage from './pages/auth/ForgotPasswordPage';
+import ResetPasswordPage from './pages/auth/ResetPasswordPage';
 
 function App() {
   const { user } = useAuth();
@@ -45,6 +47,10 @@ function App() {
 
       {/* Any other unknown URL: send back to the Landing Page */}
       <Route path="*" element={<Navigate to="/" />} />
+
+      <Route path="/forgot-password" element={<ForgotPasswordPage />} />
+      
+      <Route path="/reset-password" element={<ResetPasswordPage />} />
     </Routes>
   );
 }

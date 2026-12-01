@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { XMarkIcon } from '@heroicons/react/24/solid';
 import { useAuth } from '../../context/AuthContext';
+import AlertText from '../common/AlertText';
 
 // Login popup shown on top of the chat (the chat stays underneath)
 // Props: onClose = function that hides the popup
@@ -82,12 +83,8 @@ const LoginModal = ({ onClose }) => {
             />
           </div>
 
-          {/* Error box */}
-          {error && (
-            <p className="rounded-xl border border-red-200 bg-red-50 px-3 py-2 text-xs font-medium text-red-600">
-              {error}
-            </p>
-          )}
+          {/* Error text */}
+          <AlertText text={error} onClear={() => setError('')} />
 
           {/* Log in button */}
           <button

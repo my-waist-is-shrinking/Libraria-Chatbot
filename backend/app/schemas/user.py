@@ -30,6 +30,15 @@ class ChangePasswordRequest(BaseModel):
     current_password: str
     new_password: str
 
+class ForgotPasswordRequest(BaseModel):
+    """What the Forgot password form sends."""
+    email: str
+
+
+class ResetPasswordRequest(BaseModel):
+    """What the Reset password page sends."""
+    token: str
+    new_password: str
 
 class UserCreate(BaseModel):
     """Data needed to make a new account (admin uses this later)."""

@@ -10,6 +10,7 @@ import { useAuth } from '../../context/AuthContext';
 import LoginModal from '../account/LoginModal';
 import AccountModal from '../account/AccountModal';
 import { Menu, MenuButton, MenuItem, MenuItems } from '@headlessui/react';
+import promptsText from '../../data/prompts.txt?raw';
 
 import {
   ArrowRightStartOnRectangleIcon,
@@ -23,16 +24,25 @@ import {
 
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
-const QUICK_PROMPTS = [
-  'Recommend a Python programming book',
-  'Books for Data Structures and Algorithms',
-  'Available AI and Machine Learning books',
-];
+const ALL_PROMPTS = promptsText
+  .split('\n')
+  .map((line) => line.trim())
+  .filter(Boolean);
+
+const pickRandomPrompts = (count = 3) => {
+  const copy = [...ALL_PROMPTS];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy.slice(0, count);
+};
 
 const Chat = () => {
   // Logged-in user (from AuthContext)
   const { user, logout, authFetch } = useAuth();
   const navigate = useNavigate(); // lets us change pages in code
+  const [quickPrompts] = useState(() => pickRandomPrompts(3));
   const location = useLocation(); // tells us which page is open (/chat, /books, /library, /admin)
 
   // Left sidebar: false = slim icon rail, true = expanded with labels + chat history
@@ -425,7 +435,7 @@ const Chat = () => {
 
                   {/* Quick suggestion pills */}
                   <div className="mt-4 flex flex-wrap justify-center gap-2">
-                    {QUICK_PROMPTS.map(prompt => (
+                    {quickPrompts.map(prompt => (
                       <button
                         key={prompt}
                         type="button"

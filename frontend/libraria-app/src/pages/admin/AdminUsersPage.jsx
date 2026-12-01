@@ -16,6 +16,7 @@ import {
 } from '@heroicons/react/24/outline';
 import { useAuth } from '../../context/AuthContext';
 import ActivityLogPanel from './ActivityLogPanel';
+import AlertText from '../../components/common/AlertText';
 
 const INPUT =
   'h-9 w-full rounded-lg border border-gray-200 bg-white px-3 text-xs text-[#251E36] placeholder-[#8E8EA0] focus:border-[#4E426D] focus:outline-none';
@@ -386,12 +387,12 @@ const AdminUsersPage = () => {
         {/* Status message */}
         {message.text && (
           <div
-            className={`flex items-center justify-between gap-3 rounded-lg border px-3 py-2 text-xs transition-opacity duration-500 ${
+            className={`flex items-center justify-between gap-3 py-1 text-xs font-medium transition-opacity duration-500 ${
               fading ? 'opacity-0' : 'opacity-100'
             } ${
               message.type === 'error'
-                ? 'border-red-200 bg-red-50 text-red-600'
-                : 'border-emerald-200 bg-emerald-50 text-emerald-700'
+                ? 'text-red-600'
+                : 'text-emerald-700'
             }`}
           >
             <span>{message.text}</span>
@@ -779,11 +780,7 @@ const AdminUsersPage = () => {
                   />
                 </div>
 
-                {resetError && (
-                  <p className="rounded-xl border border-red-200 bg-red-50 px-3 py-2 text-xs font-medium text-red-600">
-                    {resetError}
-                  </p>
-                )}
+                <AlertText text={resetError} onClear={() => setResetError('')} />
 
                 <div className="grid grid-cols-2 gap-2.5 pt-1">
                   <button

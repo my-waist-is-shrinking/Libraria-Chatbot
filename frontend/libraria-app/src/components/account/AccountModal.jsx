@@ -1,22 +1,14 @@
 import { useState } from 'react';
 import { XMarkIcon, UserCircleIcon } from '@heroicons/react/24/solid';
 import { useAuth } from '../../context/AuthContext';
+import AlertText from '../common/AlertText';
 
 // Shared styles for inputs and labels
 const INPUT = 'h-10 w-full rounded-xl border border-gray-200 px-3 text-xs text-[#251E36] focus:border-[#4E426D] focus:outline-none focus:ring-2 focus:ring-[#4E426D]/20 disabled:bg-gray-50 disabled:text-gray-400 transition placeholder:text-gray-400';
 const LABEL = 'text-[10px] font-semibold uppercase tracking-wider text-[#8E8EA0]';
 
-// Green "it worked" box or red error box
-const Notice = ({ type, text }) =>
-  text ? (
-    <p
-      className={`rounded-xl border px-3 py-2 text-xs font-medium ${
-        type === 'error' ? 'border-red-200 bg-red-50 text-red-600' : 'border-emerald-200 bg-emerald-50 text-emerald-700'
-      }`}
-    >
-      {text}
-    </p>
-  ) : null;
+// Green "it worked" text or red error text
+const Notice = ({ type, text }) => <AlertText text={text} type={type} />;
 
 // ===== PROFILE TAB: see your info, change your name =====
 const ProfileTab = () => {

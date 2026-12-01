@@ -54,6 +54,7 @@ def create_user(data: UserCreate, db: Session = Depends(get_db), admin: User = D
 @router.patch("/users/{user_id}/status", response_model=UserRead)
 def update_status(user_id: int, data: StatusUpdate, db: Session = Depends(get_db), admin: User = Depends(admin_only)) -> Any:
     """Activate or deactivate an account."""
+    updated = handle_errors(lambda: admin_service.set_active(db, admin, user_id, data.is_active))
     old_state = "Active" if not updated.is_active else "Deactivated"
     new_state = "Active" if updated.is_active else "Deactivated"
     activity_service.log_event(
@@ -64,6 +65,7 @@ def update_status(user_id: int, data: StatusUpdate, db: Session = Depends(get_db
         status="success" if updated.is_active else "info",
         actor=admin,
     )
+    return updated
 
 
 @router.post("/users/{user_id}/reset-password", response_model=UserRead)

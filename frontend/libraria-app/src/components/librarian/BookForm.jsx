@@ -1,6 +1,7 @@
 import { useState, useRef } from 'react';
 import { Menu, MenuButton, MenuItem, MenuItems } from '@headlessui/react';
 import { ArrowUpTrayIcon, PhotoIcon, XMarkIcon } from '@heroicons/react/24/outline';
+import AlertText from '../common/AlertText';
 
 const INPUT =
   'h-10 w-full rounded-xl border border-gray-200 bg-white px-3.5 text-xs text-[#251E36] placeholder-[#8E8EA0] focus:border-[#4E426D] focus:outline-none';
@@ -129,15 +130,11 @@ const BookForm = ({ book, courses, onSave, onClose }) => {
               onClick={onClose}
               className="flex h-8 w-8 items-center justify-center rounded-lg text-[#8E8EA0] hover:bg-gray-100 hover:text-[#251E36]"
             >
-              ✕
+              âœ•
             </button>
           </div>
 
-          {error && (
-            <p className="rounded-xl border border-red-200 bg-red-50 px-3 py-2 text-xs text-red-600">
-              {error}
-            </p>
-          )}
+          <AlertText text={error} onClear={() => setError('')} />
 
           {/* Title */}
           <div>
@@ -235,7 +232,7 @@ const BookForm = ({ book, courses, onSave, onClose }) => {
                   <Menu as="div" className="relative">
                     <MenuButton className="flex h-10 w-full items-center justify-between rounded-xl border border-gray-200 bg-white px-3 text-xs text-[#251E36] hover:bg-gray-50 focus:border-[#4E426D] focus:outline-none">
                       <span>{form.format}</span>
-                      <span className="text-[10px] text-[#8E8EA0]">▾</span>
+                      <span className="text-[10px] text-[#8E8EA0]">â–¾</span>
                     </MenuButton>
 
                     <MenuItems className="absolute left-0 top-full z-50 mt-1.5 w-full space-y-0.5 rounded-2xl border border-gray-200 bg-white p-1.5 shadow-lg focus:outline-none">

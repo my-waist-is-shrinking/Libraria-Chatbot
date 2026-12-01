@@ -3,6 +3,10 @@ from typing import Any
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 
+from app.core.config import settings
+from app.repositories import user as user_repo
+from app.services import email as email_service
+
 from app.api.deps import get_current_user
 from app.db.models import User
 from app.db.session import get_db
@@ -14,6 +18,8 @@ from app.schemas.user import (
     UpdateProfileRequest,
     UserCreate,
     UserRead,
+    ForgotPasswordRequest,
+    ResetPasswordRequest,
 )
 from app.services import activity as activity_service
 from app.services import auth as auth_service
@@ -130,3 +136,40 @@ def change_password(
         actor=user,
     )
     return {"message": "Password changed."}
+
+
+@router.post("/forgot-password")
+def forgot_password(data: ForgotPasswordRequest, db: Session = Depends(get_db)) -> Any:
+    """Send a password reset link if the email exists (always returns 200 to prevent email guessing)."""
+    email = data.email.strip().lower()
+    user = user_repo.get_by_email(db, email)
+    if user is not None and user.is_active:
+        token = auth_service.create_reset_token(user)
+        reset_link = f"{settings.frontend_url.rstrip('/')}/reset-password?token={token}"
+        email_service.send_reset_email(user.email, user.full_name, reset_link)
+        activity_service.log_event(
+            db,
+            category="auth",
+            action="password_reset_requested",
+            title=f"{user.full_name} requested a password reset email.",
+            status="info",
+            actor=user,
+        )
+    return {"message": "If an account exists, a reset link has been sent."}
+
+@router.post("/reset-password")
+def reset_password(data: ResetPasswordRequest, db: Session = Depends(get_db)) -> Any:
+    """Complete a password reset using the token from the email."""
+    try:
+        user = auth_service.reset_password_with_token(db, data.token, data.new_password)
+    except ValueError as e:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(e))
+    activity_service.log_event(
+        db,
+        category="auth",
+        action="password_reset",
+        title=f"{user.full_name} reset their password via email.",
+        status="success",
+        actor=user,
+    )
+    return {"message": "Password reset successful. You can now log in."}
