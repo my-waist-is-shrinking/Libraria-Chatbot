@@ -13,10 +13,11 @@ import {
   Squares2X2Icon,
   TrashIcon,
   UserCircleIcon,
+  XMarkIcon,
 } from '@heroicons/react/24/outline';
 import { useAuth } from '../../context/AuthContext';
 import BookForm from '../../components/librarian/BookForm';
-import CoursesPanel from '../../components/librarian/CoursesPanel';
+import CoursesPanel from '../../components/librarian/CoursesPanel'
 
 const COVER_TINTS = [
   { bg: 'bg-[#EFEAFC]', spine: 'bg-[#DFD5FA]', icon: 'text-[#4E426D]' },
@@ -101,6 +102,7 @@ const LibraryPage = () => {
   const [isImporting, setIsImporting] = useState(false);
   const fileInput = useRef(null);
   const [message, setMessage] = useState({ type: '', text: '' });
+  const [fading, setFading] = useState(false);
   const [tab, setTab] = useState('books');
   const [viewMode, setViewMode] = useState('list');
   const [formBook, setFormBook] = useState(undefined);
@@ -115,6 +117,20 @@ const LibraryPage = () => {
   }, [search, courseFilter, statusFilter]);
 
   const showMessage = (type, text) => setMessage({ type, text });
+
+  useEffect(() => {
+    setFading(false);
+    if (!message.text) return;
+    const fadeTimer = setTimeout(() => setFading(true), 3500);
+    const clearTimer = setTimeout(() => {
+      setMessage({ type: '', text: '' });
+      setFading(false);
+    }, 4000);
+    return () => {
+      clearTimeout(fadeTimer);
+      clearTimeout(clearTimer);
+    };
+  }, [message]);
 
   const loadAll = async () => {
     setIsLoading(true);
@@ -306,6 +322,27 @@ const LibraryPage = () => {
         </div>
 
         {/* Status message */}
+        {message.text && (
+          <div
+            className={`flex items-center justify-between gap-3 rounded-lg border px-3 py-2 text-xs transition-opacity duration-500 ${
+              fading ? 'opacity-0' : 'opacity-100'
+            } ${
+              message.type === 'error'
+                ? 'border-red-200 bg-red-50 text-red-600'
+                : 'border-emerald-200 bg-emerald-50 text-emerald-700'
+            }`}
+          >
+            <span>{message.text}</span>
+            <button
+              type="button"
+              onClick={() => setMessage({ type: '', text: '' })}
+              aria-label="Dismiss message"
+              className="rounded p-0.5 opacity-70 transition hover:bg-black/5 hover:opacity-100"
+            >
+              <XMarkIcon className="h-4 w-4" />
+            </button>
+          </div>
+        )}
         {message.text && (
           <p
             className={`rounded-lg border px-3 py-2 text-xs ${
