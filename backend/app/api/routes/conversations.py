@@ -6,7 +6,7 @@ from sqlalchemy.orm import Session
 from app.api.deps import get_current_user
 from app.db.models import User
 from app.db.session import get_db
-from app.schemas.conversation import ConversationRead, MessageRead
+from app.schemas.conversation import ConversationRead, ConversationUpdate, MessageRead
 from app.services import conversation as conversation_service
 
 # Every route here needs a logged-in user (guests have no saved chats)
@@ -33,3 +33,14 @@ def delete_conversation(
 ) -> None:
     """Delete one of my chats."""
     conversation_service.delete_conversation(db, user, conversation_id)
+
+
+@router.patch("/{conversation_id}", response_model=ConversationRead)
+def update_conversation(
+    conversation_id: int,
+    data: ConversationUpdate,
+    db: Session = Depends(get_db),
+    user: User = Depends(get_current_user),
+) -> Any:
+    """Rename one of my chats."""
+    return conversation_service.rename_conversation(db, user, conversation_id, data.title)

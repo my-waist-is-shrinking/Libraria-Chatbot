@@ -20,3 +20,7 @@ class MessageRead(BaseModel):
     content: str
 
     model_config = {"from_attributes": True}
+
+class ConversationUpdate(BaseModel):
+    """Payload to rename a saved chat."""
+    title: str
