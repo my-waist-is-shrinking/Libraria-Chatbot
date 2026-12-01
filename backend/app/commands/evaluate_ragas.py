@@ -8,7 +8,7 @@ vertexai_stub.ChatVertexAI = type("ChatVertexAI", (), {})
 sys.modules["langchain_community.chat_models.vertexai"] = vertexai_stub
 langchain_community.llms.VertexAI = type("VertexAI", (), {})
 
-"""Evaluate Libraria's chatbot answers using RAGAS and local Ollama.
+"""Evaluate Libraria's chatbot answers using RAGAS and Google Gemini.
 
 Run from the backend folder:
     python -m app.commands.evaluate_ragas
@@ -18,7 +18,8 @@ import csv
 from pathlib import Path
 
 from datasets import Dataset
-from langchain_ollama import ChatOllama, OllamaEmbeddings
+from langchain_google_genai import ChatGoogleGenerativeAI
+from langchain_ollama import OllamaEmbeddings
 from ragas import RunConfig, evaluate
 from ragas.embeddings import LangchainEmbeddingsWrapper
 from ragas.llms import LangchainLLMWrapper
@@ -63,7 +64,6 @@ def main():
         with GOLDEN_FILE.open(encoding="utf-8-sig") as f:
             questions = list(csv.DictReader(f))
 
-        # Optional: slice questions[:5] first if you want a quick test run!
         print(f"Running Libraria chatbot on {len(questions)} questions...\n")
 
         data = []
@@ -88,7 +88,7 @@ def main():
                 "ground_truth": ground_truth,
             })
 
-        # 3. Format into a RAGAS-compatible Dataset (same as Milvus docs)
+        # 3. Format into a RAGAS-compatible Dataset
         dataset = Dataset.from_dict({
             "question": [d["question"] for d in data],
             "answer": [d["answer"] for d in data],
@@ -96,34 +96,41 @@ def main():
             "ground_truth": [d["ground_truth"] for d in data],
         })
 
-        # 4. Configure RAGAS to use your local Ollama models instead of OpenAI
-        ollama_llm = LangchainLLMWrapper(
-            ChatOllama(
-                model=settings.chat_model,       # qwen2.5:7b from .env
-                base_url=settings.ollama_url,    # http://localhost:11434
+        # Close DB right here so it doesn't time out while RAGAS evaluates
+        try:
+            db.close()
+        except Exception:
+            pass
+
+        # 4. Use Gemini as the Judge LLM
+        print("\n>>> RAGAS JUDGE: Google Gemini (gemini-3.1-flash-lite)")
+        judge_llm = LangchainLLMWrapper(
+            ChatGoogleGenerativeAI(
+                model="gemini-3.1-flash-lite",
+                google_api_key=settings.gemini_api_key,
                 temperature=0,
             )
         )
+        answer_relevancy.strictness = 1
+        run_config = RunConfig(max_workers=2, timeout=120, max_retries=2)
+
         ollama_embeddings = LangchainEmbeddingsWrapper(
             OllamaEmbeddings(
-                model=settings.embed_model,      # nomic-embed-text from .env
+                model=settings.embed_model,
                 base_url=settings.ollama_url,
             )
         )
 
-        # Keep max_workers=1 so local Ollama isn't overloaded with parallel requests
-        run_config = RunConfig(max_workers=1, timeout=180, max_retries=2)
-
-        print("\nEvaluating with RAGAS (using local Ollama as judge)...")
+        print("\nEvaluating with RAGAS metrics...")
         result = evaluate(
             dataset=dataset,
             metrics=[
-                faithfulness,       # Did it stick strictly to the retrieved books?
-                answer_relevancy,   # Did it actually answer the student's question?
-                context_precision,  # Were the retrieved books relevant?
-                context_recall,     # Did it retrieve the ground-truth details needed?
+                faithfulness,
+                answer_relevancy,
+                context_precision,
+                context_recall,
             ],
-            llm=ollama_llm,
+            llm=judge_llm,
             embeddings=ollama_embeddings,
             run_config=run_config,
         )
@@ -137,7 +144,10 @@ def main():
         print(f"\nDetailed per-question scores saved to {RESULTS_FILE}")
 
     finally:
-        db.close()
+        try:
+            db.close()
+        except Exception:
+            pass
 
 
 if __name__ == "__main__":

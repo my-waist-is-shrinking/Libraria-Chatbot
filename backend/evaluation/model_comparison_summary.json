@@ -1,0 +1,66 @@
+{
+  "A_OPAC_keyword_title_author": {
+    "p": 0.557,
+    "r": 0.71,
+    "f1": 0.569,
+    "rr": 0.871,
+    "ndcg": 0.794,
+    "hit": 0.957,
+    "hits": 22,
+    "n": 23
+  },
+  "B_BM25_book_card": {
+    "p": 0.713,
+    "r": 0.835,
+    "f1": 0.703,
+    "rr": 0.978,
+    "ndcg": 0.952,
+    "hit": 1.0,
+    "hits": 23,
+    "n": 23
+  },
+  "C_dense_mxbai-embed-large": {
+    "p": 0.678,
+    "r": 0.821,
+    "f1": 0.682,
+    "rr": 0.913,
+    "ndcg": 0.907,
+    "hit": 0.957,
+    "hits": 22,
+    "n": 23
+  },
+  "D_dense_nomic-embed-text (LIBRARIA)": {
+    "p": 0.696,
+    "r": 0.825,
+    "f1": 0.69,
+    "rr": 1.0,
+    "ndcg": 0.945,
+    "hit": 1.0,
+    "hits": 23,
+    "n": 23
+  },
+  "E_hybrid_BM25+nomic_RRF": {
+    "p": 0.73,
+    "r": 0.858,
+    "f1": 0.722,
+    "rr": 0.978,
+    "ndcg": 0.967,
+    "hit": 1.0,
+    "hits": 23,
+    "n": 23
+  },
+  "nomic_top1_cosine_distance": {
+    "answerable": {
+      "n": 23,
+      "mean": 0.239,
+      "min": 0.181,
+      "max": 0.369
+    },
+    "no_answer": {
+      "n": 2,
+      "mean": 0.363,
+      "min": 0.329,
+      "max": 0.397
+    }
+  }
+}

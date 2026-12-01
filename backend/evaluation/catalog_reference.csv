@@ -1,0 +1,179 @@
+book_id,title,author,call_number,format,copies
+1,Emerging Technologies and Dynamic Decision Making,Hassan Qudrat-Ullah,,E-Book,1
+2,Application development with PyCharm : building real-world applications in Python with the convenience of PyCharm,Muhammad Asif,,E-Book,1
+3,"Building End-to-End Apps with C# 11 and .NET 7: The complete guide to building web, desktop, and mobile apps",Arun Gupta,Ref. 005.133 G959,Print,1
+4,Introduction to Application Development and Emerging Technologies,Jake R. Pomperada,Fil. 005.1 P771,Print,1
+5,Emerging Metaverse XR and Video Multimedia Technologies: Modern Streaming and Multimedia Systems and Applications,Jong-Moon Chung,Ref. 006.8 C4721,Print,1
+6,Emerging issues and trends in innovation and technology management,Edited by Alexander Brem,,E-Book,1
+7,"Human interaction, emerging technologies and future systems V : proceedings of the 5th international virtual conference on human interaction and emerging technologies, IHIET 2021, august 27-29, 2021 and the 6th IHIET: future systems (IHIET-FS 2021), october 28-30, 2021, France set 1 and 2",Tareq Ahram (Editor) [and 3 others],Ref. 004.019 H8801,Print,1
+8,Basic Computer Coding: Python,Lavinia Iancu,CCS 005.133 la6,Print,1
+9,Learning Java: An Introduction to Real-World Programming with Java,"Marc Loy, Patrick Niemeyer, and Daniel Leuck",Ref. 005.133 L956,Print,1
+10,Discover Computers & Coding,David Smee,Ref. 005.133 D6311,Print,1
+11,Basic Computer Coding: JavaScript,,CCS 006.7 B311,Print,1
+12,Basic Computer Coding: HTML,,CCS 005.7 B311,Print,1
+13,Basic Computer Coding: SQL,,CCS 005.75 B31 1,Print,1
+14,Basic Computer Coding: Ruby,,CCS/IT 005.1 B311,Print,1
+15,Coding As a Playground: programming and computational thinking in the early childhood classroom,Marina Umaschi Bers,BECed 372.21 B46,Print,1
+16,Python programming for students : explore python in multiple dimensions with project-oriented approach,Nidhi Grover Raheja,,E-Book,1
+17,Learn C programming from Scratch : A step-by-step methodology with problem solving approach,Mohammad Saleem Mir,,E-Book,1
+18,Python made easy: a first course in computer programming using Python,Kevin Wilson,,E-Book,1
+19,Key dynamics in computer programming,Adele Kuzmiakova,,E-Book,1
+20,Solid Geometry with MATLAB Programming,Nita H. Shah,Educ. 516.23028 5536 Sh136,Print,1
+21,Readings from Programming with Python,"Kyla McMullen, Elizabeth Matthews, and June Jamrich Parsons",Ref. 005.133 M4599,Print,1
+22,Code: The Hidden Language of Computer Hardware and Software,Charles Petzold,Ref. 005.72 P459,Print,1
+23,Practical Python Programming For Data Scientists,A. Suresh [and 2 others],CCS 005.133 Su77,Print,1
+24,Python for programmers,Oswald Campesato,,E-Book,1
+25,Programming techniques using python : have fun and play with basic & advanced core python,Saurabh Chandrakar and Nilesh Bhaskarrao Bahadure,,E-Book,1
+26,Python : an introduction to programming,James R. Parker,,E-Book,1
+27,Comprehensive Data structures and Algorithms in Java,Suresh Kumar Srivastava and Deepali Srivastava,,E-Book,1
+28,Java programming exercises: volume two : java standard library,Christian Ullenboom,Ref. 005.133 Ul41,Print,1
+29,Data Structures and Algorithms,Shubham Gupta,Ref. 005.73 G9592,Print,1
+30,Data structures and algorithms with go,Stojanović Dušan,,E-Book,1
+31,"A Common-Sense Guide to Data Structures and Algorithms in Python, Volume 1: Level Up Your Core Programming Skills",Jay Wengrow,Ref. 005.73 W485,Print,1
+32,Data structures with Python: get familiar with the common Data Structures and Algorithms in Python,Harsh Bhasin,,E-Book,1
+33,Data Structures & Algorithms in Python (Developer's Library),"John Canning, Alan Broder, and Robert Lafore",Ref. 005.133 C1643,Print,1
+34,Algorithms and data structures : an interactive learning experience,,,E-Book,1
+35,Data structure and algorithm,Raza Khan Nikhat [and three others],,E-Book,1
+36,Fundamentals of Digital Communication Systems,Tolga M. Duman,Ref. 004.6 D89,Print,1
+37,Data and Computer Communications,Nastaran Nazar Zadeh,,E-Book,1
+38,Wireless communication: principles and practice,Theodore S. Rappaport,Ref. 621.382 R1823,Print,1
+39,Big data analytics: a guide to data science practitioners making the transition to big data,Ulrich Matter,Ref. 005.7 M4297,Print,1
+40,"Data communication and networking : understanding network architecture, design, and management",Singh Brahampal,,E-Book,1
+41,Data Communication and Computer Networks: A Business User's Approach,Jill West,Ref. 001.64404 W5201,Print,1
+42,ISE Data Communications and Networking with TCP/IP Protocol Suite,Behrouz A. Forouzan,Ref. 004.6 F769,Print,1
+43,Introduction to Digital Communications (Signals and Communication Technology),Joachim Speidel,Ref. 384.5 Sp324,Print,1
+44,Logical foundations of computer science,Peter A. Fejer and Dan A. Simovici,,E-Book,1
+45,Programming logic and design,Joyce Farrell,Ref. 005.1 F2475,Print,1
+46,Digital logic design,Lowan Murray,Ref. 621.38153 M961,Print,1
+47,Game Development with Unreal Engine 5: Learn the Basics of Game Development in Unreal Engine 5,Mitchell Lynn and Cliff Sharif,Ref. 794.81525 Sh232,Print,1
+48,Mastering UX design with effective prototyping: turn your ideas into reality with UX prototyping,Apurvo Ghosh,Ref. 006.7 G3462,Print,1
+49,Fundamentals of Digital Logic with VHDL Design,Stephen Brown and Zvonko Vranesic,Ref. 621.395 B8121,Print,1
+50,"Computer Systems: Digital Design, Fundamentals of Computer Architecture and ARM Assembly Language",Ata Elahi,Ref. 621.39 EI121,Print,1
+51,Discrete Mathematics: An Open Introduction,Oscar Levin,Ref. 510 D6315,Print,1
+52,Discrete Mathematics for Computer Science,Pomde N.P.,Ref. 510 D6315,Print,1
+53,Discrete mathematics,,Ref. 510.5 D6315,Print,1
+54,"Introduction to discrete mathematics : for computer science, information technology, and information systems",Winston S. Sirug,Fil. 510 Si79,Print,1
+55,"Elements of digital gemoetry, mathematical morphology, and discrete optimization",Kiselman Christer Oscar,,E-Book,1
+56,Essential Mathematics for Quantum Computing: A Beginner's Guide to Just the Math You Need Without Needless Complexities,Leonard S. Woody III,Ref. 006.38430151 W879,Print,1
+57,Practical Discrete Mathematics: Discover math principles that fuel algorithms for computer science and machine learning with Python,"Ryan T. White, and Archana Tikayat Ray",Ref. 510 W5821,Print,1
+58,Computer graphics with multimedia: basic and fundamental concepts,"Kumhar Dharamdas, and Kumar Avanis",,E-Book,1
+59,Computer graphics,Zubair Hamza,,E-Book,1
+60,Exploration of computer graphics,Edited by Adele Kuzmiakova,,E-Book,1
+61,The Tableau Workshop : A Practical Guide to the Art of Data Visualization with Tableau,Sumit Gupta [and four others],,E-Book,1
+62,Essentials of user interface design,Alvin Albuero De Luna,CCS/Fil. 005.1 D366,Print,1
+63,Introduction to virtual reality,Alvin Albuero De Luna,CCS/Fil. 006 D366,Print,1
+64,"Managing and Visualizing Your BIM Data : Understand the Fundamentals of Computer Science for Data Visualization Using Autodesk Dynamo, Revit, and Microsoft Power BI",Ernesto Pellegrino [and four others],,E-Book,1
+65,Force estimation and control in human-robot interaction,Adriano Scibilia,,E-Book,1
+66,Human-Computer Interaction: An Empirical Research Perspective,I. Scott Mackenzie,Ref. 0040.019 M992,Print,1
+67,Introduction to human-computer interaction,Teodoro F. Revano Jr.,Fil. 004.019 R32,Print,1
+68,Interaction Design: Beyond Human-Computer Interaction,Yvonne Rogers,Ref. 004.019 R6311,Print,1
+69,Practical Arduino Robotics: A Hands-On Guide to Bringing Your Robotics Ideas to Life Using Arduino,Lukas Kaul,Ref. 629.895 K163,Print,1
+70,Human-Centered AI,Ben Shneiderman,Ref. 006.3 Sh699,Print,1
+71,Introduction to confidential computing : a comprehensive guide to understanding and exploring confidential computing,"Praveenraj R, Desai Krishna",,E-Book,1
+72,"Foundations of computing : essential for computing studies, profession and entrance examinations","Sinha Pradeep K., Sinha Priti",,E-Book,1
+73,Key principles in computation,Satya Prakash Upadhyay,,E-Book,1
+74,Quantum computing: The transformative technology of the qubit revolution,Brian Clegg,G.E. 006.3843 C587,Print,1
+75,Principles of Business Information Systems,Ralph Stair,CCS/IT 004 St782,Print,1
+76,Security in Computing,"Charles Pfleeger, Shari Pfleeger, and Lizzie Coles-Kemp",Ref. 005.8 P483,Print,1
+77,Ethics and Law in Computing: Exploring Legal Issues and Ethical Concerns in 21st-Century Technology,Fred Geldon,Ref. 174.9004 G2813,Print,1
+78,Applied computational thinking with Python : algorithm design for complex real-world problems,Jesús Sofía D and Martinez Dayrene,,E-Book,1
+79,"The Cambridge Handbook of Information Technology, Life Sciences and Human Rights",Marcello Ienca (Editor)[and 4 other editors],Ref. 344.095 C1441,Print,1
+80,The Evolving Landscape of Ethical Digital Technology,Simon Rogerson,Ref. 303.4833 R6338,Print,1
+81,"Probability, information, and physics : problems with quantum mechanics in the context of a novel probability theory",Paolo Rocchi,,E-Book,1
+82,The application of probability theory,Edited by Olga Moreira,,E-Book,1
+83,Doing Statistical Analysis: A Student’s Guide to Quantitative Research,Christer Thrane,Ref. 519.5 T412,Print,1
+84,Quantitative Methodologies using Multi-Methods: Models for Social Science and Information Technology Research,"Sergey Samoilenko, Kweku-Muata Osei-Bryson",Ref. 001.42 Sa46,Print,1
+85,Methods for the Analysis of Asymmetric Proximity Data (Behaviormetrics: Quantitative Approaches to Human Behavior),Bove Giuseppe,Ref. 519.5 B6698,Print,1
+86,"Theory, Practice and Techniques in Computer Science",Florian Fekete,Ref. 004 F329,Print,1
+87,"Past, Present and Future of Computing Education Research: A Global Perspective","Mikko Apiola (Editor), Mohammed Saqr (Editor), and Sonsoles Lopez-Pernas (Editor)",Ref. 004.071 P2683,Print,1
+88,IoT and AI Technologies for Sustainable Living: A Practical Handbook,"Edited by Abid Hussain (Editor), Sheng-Lung Peng (Editor), Garima Tyagi (Editor)",Ref. 628 Io8,Print,1
+89,Quantum Chemistry and Computing for the Curious: Illustrated with Python and Qiskit® Code,"Keeper Layne Sharkey, Alex Khan, and Alain Chancé",Ref. 541.28 Sh233,Print,1
+90,"Scientific Computing with Python: High-Performance Scientific Computing with NumPy, SciPy, and Pandas","Claus Führer, Jan Erik Solem, and Olivier Verdier",Ref. 005.133 F439,Print,1
+91,"Computer science, algorithms and complexity",Edited by Adele Kuzmiakova,,E-Book,1
+92,Professional communication and technical writing skills: a short Guide,Punam Pandey and Vipin Kumar Pandey,,E-Book,1
+93,"Technical writing for software developers: enhance communication, improve collaboration, and leverage AI tools for software development",Chinchilla Chris,,E-Book,1
+94,Business communication,Rexcel Lagare,,E-Book,1
+95,How to write a research paper : a handbook for international students,"Barjesteh Hamed, Azizmohammadi Fereshteh, and Heidarzadi Mohamad",,E-Book,1
+96,"Introduction to Automata Theory, Languages, and Computation",Mauricio Alberto Ortega Ruiz,,E-Book,1
+97,Aspects of computation and automata theory with applications,Edited by Noam Greenberg [and six others],,E-Book,1
+98,"Automata : theory, trends, and applications",Alexander Meduna and Tomas Kozar,,E-Book,1
+99,Programming language theory and formal methods,Zoran Gacovski,,E-Book,1
+100,Theory of computation simplified : simulate real-world computing machines and problems with strong principles of computation,Dr. Varsha H. Patil [and three others],,E-Book,1
+101,"Computer architecture with Python and ARM: learn how computers work, program your own, and explore assembly language on Raspberry Pi",Alan Clements,,E-Book,1
+102,"Modern computer architecture and organization : learn x86, ARM, and RISC-V architectures and the design of smartphones, PCs, and cloud servers",Jim Ledin,,E-Book,1
+103,Computer Oganization,,CCS 621.381 C738,Print,1
+104,High performance computer architecture,Edited by Vishnu Prasad,Ref. 004.22 H5371,Print,1
+105,Modern Systems Analysis and Design,"Joseph Valacich, Joey George, and Jeffrey Hoffer",Ref. 003 V23,Print,1
+106,"Analysis, Geometry, Nonlinear Optimization and Applications",Edited by Panos M. Pardalos,,E-Book,1
+107,Practical Design Patterns for Java Developers: Hone Your Software Design Skills by Implementing Popular Design Patterns in Java,Miroslav Wengner and Bruno Souza,Ref. 005.133 W485,Print,1
+108,Microsoft Power Platform Enterprise Architecture: Design Tailor-Made Solutions for Architects and Decision Makers to Meet Complex Business Requirements,Robert Rybaric,Ref. 658.05 R96,Print,1
+109,Software Design,,CCS/IT 005.1 So 681,Print,1
+110,Algorithms Design and Analysis,Sebastian Gibson,CCS 518.1 G35,Print,1
+111,Agile Model-Based Systems Engineering Cookbook: Improve System Development by Applying Proven Recipes for Effective Agile Systems Engineering,Bruce Powel Douglass and Christian von Holst,Ref. 658.05 R96,Print,1
+112,Numerical Methods and Analysis with Mathematical Modelling,William P. Fox and Richard D. West,Ref. 518 F834,Print,1
+113,G.Calculus: formulations and solutions with Python,G.R. Liu,,E-Book,1
+114,Stieltjes Differential Calculus with Applications,Svetlin G. Georgiev and Sanket Tikare,,E-Book,1
+115,"Mathematical analysis, differential equations and applications",Edited by Themistocles M. Rassias,,E-Book,1
+116,Applied algebraic and differential calculus,Edited by Olga Moreira,,E-Book,1
+117,Information Systems,Fabio Guilherme da Silva,Ref. 658.0546 Si381,Print,1
+118,Information Technology Project Management,Robert Martirosyan,Ref. 658.404 M3669,Print,1
+119,Fundamentals of database systems,Kaitlyn Salter,Ref. 005.74 Sa373,Print,1
+120,"Data warehouse and data mining: concepts, techniques and real life applications",Jugnesh Kumar,Ref. 005.74 K960,Print,1
+121,Advanced database systems,Edited by Ahmed Wagas,,E-Book,1
+122,Information Technology Service Management,Jeff Struik,Ref. 004.068 St897,Print,1
+123,Data analysis with SAS: explore your data and get actionable insights with the power of SAS,Nishant Sidana,Ref. 005.7 Si131,Print,1
+124,Information management: strategies for gaining a competitive advantage with data,Dr. Shivesh,,E-Book,1
+125,The creation and management of database systems,Edited by Adele Kuzmiakova,,E-Book,1
+126,"Mastering PostgreSQL 15: Advanced Techniques to Build and Manage Scalable, Reliable, and Fault-Tolerant Database Applications",Hans-Jürgen Schönig,Ref. 005.74 Sch59,Print,1
+127,Transforming financial institutions: value operation through technology innovation and operational change,Joerg Routschi,Com. 658.403 R837,Print,1
+128,PostgreSQL 14 Administration Cookbook: Over 175 Proven Recipes for Database Administrators to Manage Enterprise Databases Effectively,Simon Riggs and Gianni Ciolli,Ref. 005.3 R4487,Print,1
+129,The MySQL Workshop: A Practical Guide to Working with Data and Managing Databases with MySQL,Thomas Pettit and Scott Cosentino,Ref. 005.756 P455,Print,1
+130,Security strategies in windows platforms and applications,Robert Shimonski and Michael G. Solomon,Ref. 005.8 Sh629,Print,1
+131,Cybersecurity and Risk Management,Lydia Bell,Ref. 005.8 B4131,Print,1
+132,"Python for Cybersecurity Cookbook 80+ Practical Recipes for Detecting, Defending, and Responding to Cyber Threats",Nishant Krishna,Ref. 005.8 K897,Print,1
+133,"Ethical hacking: techniques, tools, and counter measure",Michael G. Solomon,Ref. 005. 8 So471,Print,1
+134,Advanced Penetration Testing with Kali Linux: Unlocking industry-oriented VAPT tactics,Ummed Meel,Ref. 005.8 M471,Print,1
+135,Information Assurance and Risk Management Strategies: Manage Your Information Systems and Tools in the Cloud,Bradley Fowler,Ref. 658.155 F8292,Print,1
+136,Principles of information security,Michael E. Whitman and Herbert J. Mattord,CCS 005.8 W614,Print,1
+137,Managing Risk in Information Systems (Information Systems Security & Assurance),Darril Gibson and Andy Igonor,Ref. 005.8 G3571,Print,1
+138,Security Policies and Implementation Issues (Information Systems Security & Assurance),Robert Johnson and Chuck Easttom,Ref. 005.8 J6301,Print,1
+139,"Mathematics of machine learning : master linear algebra, calculus, and probability for machine learning",Tivadar Danka,,E-Book,1
+140,Basic Calculus,Ma. Felisa A. Molina (and two others),Fil. 515 M7332,Print,1
+141,Thomas' calculus : early transcendental,George B. Thomas [and five others],Ref. 515 T3631,Print,1
+142,Calculus: early transcendentals (metric version),"James Stewart, Daniel Clegg and Saleem Watson",Ref. 515 St491,Print,1
+143,Decoding JavaScript design patterns : build scalable applications with object-oriented programming and advanced pattern techniques,Rushabh Mulraj Shah,,E-Book,1
+144,Object Oriented Programming,Motopeda Oluyide,Ref. 005.13 O19,Print,1
+145,"Deciphering object-oriented programming with C++ : a practical, in-depth guide to implementing object-oriented design principles to create robust code",Dorothy R. Kirk,,E-Book,1
+146,Real-world implementation of C# design patterns : overcome daily programming challenges using elements of reusable object-oriented software,Bruce M. Van Horn II,,E-Book,1
+147,Python Object-Oriented Programming: Build robust and maintainable object-oriented Python applications and libraries,"Steven F. Lott, and Dusty Phillips",Ref. 005.133 L916,Print,1
+148,Operating Systems Essentials,Reid Barnes,Ref. 005.43 B2611,Print,1
+149,Operating Systems,Nastaran Nazar Zadeh,Ref. 005.43 Z12,Print,1
+150,Modern Operating System,Andrew S. Tanenbaum and Herbert Bos,Ref. 005.43 T155,Print,1
+151,Introductory guide to operating systems,Jocelyn O. Padallan,Ref. 005.43 P13,Print,1
+152,Operating System,,CCS 005.4 Op61,Print,1
+153,Guide to operating systems,Greg Tomsho,CCS 005.43 T662,Print,1
+154,"The business analyst’s career master plan : tools, techniques, and strategies for a thriving career in business analysis",Jamie Champagne,,E-Book,1
+155,"The Internship, Practicum, and Field Placement Handbook: A Guide for the Helping Professions","Brian N. Baird, and Debra Mollen",Ref. 158.3 B162,Print,1
+156,Your Supervised Practicum and Internship,"Lori A. Russell-Chapin, Nancy E. Sherman, Theodore J. Chapin, and Allen E. Ivey",Ref. 616.8914 C3654,Print,1
+157,Effective career development : advice for establishing an enjoyable career,Sarah Cook,,E-Book,1
+158,Professionals and careers in computer science and technology,Adele Kuzmiakova,,E-Book,1
+159,Programming Language Theory,Alvin Albuero De Luna,,E-Book,1
+160,Data Science Concepts and Techniques with Applications,Usman Qamar & Muhammad Raza,CCS 001.42 Q11,Print,1
+161,Programming Languages: Concepts and Implementation,Saverio Perugini,Ref. 005.13 P4356,Print,1
+162,Computer Programming Languages,Gordon Hurley,Ref. 658.8 H9391,Print,1
+163,"Build your own programming language: a programmer’s guide to designing compilers, interpreters, and DSLs for solving modern computing problems",Clinton L. Jeffery,,E-Book,1
+164,Concepts of programming languages,Gracie McKenzie,CCS 005.13 M478,Print,1
+165,Platform engineering and security: security and compliance integration in software development lifecycle using platform engineering,Kuldeep Singh Tomar,,E-Book,1
+166,Software Engineering for Internet Applications,Henry Knox,Ref. 005.1 K77,Print,1
+167,"Hands-on software engineering with Python: move beyond basic programming to design, maintain, and deploy extensible Python systems",Brian Allbee,,E-Book,1
+168,Web engineering,Iqra Ameer,,E-Book,1
+169,Modern software engineering guidebook: practical solutions to efficient and economical software management,Shakti Kundu,,E-Book,1
+170,Essentials of Software Engineering,"Frank Tsui, Orlando Karam, Barbara Bernal",Ref. 005.1 T7894,Print,1
+171,Principles of software architecture modernization,Diego Pacheco,,E-Book,1
+172,Modern Software Engineering: Doing What Works to Build Better Software Faster,David Farley,Ref. 005.1 F2291,Print,1
+173,Computer Systems & Architecture,,Eng'rg 001.64 C738,Print,1
+174,How to Design and Evaluate Research in Education,"Helen H. Hyun, Jack R. Fraenkel, and Norman Wallen",Ref. 370.72 H999,Print,1
+175,Research and Statistics with Thesis and Dissertation Writing,Dr. Mariano M. Ariola,Fil. 001.42 Ar43,Print,1
+176,Research and Thesis Writing: With Tips in Oral Presentation,Juliet Cui-Lagrimas and Kim Joshua Cui Lagrimas,Fil. 001.42 L138,Print,1
+177,"How to Structure a Thesis, Report or Paper: A Guide for Students",Robert P. Ormrod,Ref. 808.0663 Or59,Print,1
+178,Outcomes-Based Practical Guide To Thesis And Capstone Project Writing In Computing,Charlemagne Garcia Laviña,Fil. 658.404 L394,Print,1
