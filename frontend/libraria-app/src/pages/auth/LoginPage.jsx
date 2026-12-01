@@ -1,21 +1,16 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { ArrowRightIcon, SparklesIcon } from '@heroicons/react/24/solid';
 import { useAuth } from '../../context/AuthContext';
-
-// Bullet points on the right panel
-const HIGHLIGHTS = [
-  'Ask in plain words, get book matches',
-  'Check if a book is available',
-  'Get recommendations for your course',
-];
+import { ArrowLeftIcon, BookOpenIcon, EyeIcon, EyeSlashIcon } from '@heroicons/react/24/solid';
 
 const LoginPage = () => {
   const { login, loginAsGuest } = useAuth();
   const navigate = useNavigate(); // lets us change pages in code
 
+  // State: form input values, error message, and loading spinner flag
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState('');
   const [isLoading, setIsLoading] = useState(false);
 
@@ -41,147 +36,154 @@ const LoginPage = () => {
   };
 
   return (
-    // Exactly screen height (no scrollbar). Big screens: two columns (form | panel)
-    <div className="h-screen overflow-hidden bg-white lg:grid lg:grid-cols-2">
+    // Full screen column: white top bar + tinted main area underneath
+    <div className="flex min-h-screen flex-col bg-white">
 
-      {/* ===== LEFT: form ===== */}
-      <main className="flex h-full flex-col">
-        {/* Logo */}
-        <header className="px-6 py-4 sm:px-10">
-          <span className="text-xl font-bold text-fuchsia-700">Libraria</span>
-        </header>
+      {/* Transparent header (no bg-white or shadow border) */}
+      <header className="flex items-center justify-between px-6 py-5 sm:px-12">
+        {/* Left: Brand logo + name (clicks back to Landing Page) */}
+        <Link to="/" className="flex items-center gap-2.5">
+          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#251E36] text-white">
+            <BookOpenIcon className="h-5 w-5" />
+          </div>
+          <div className="leading-none">
+            <span className="block text-base font-bold text-[#251E36]">LIBRARIA</span>
+            <span className="block text-[9px] font-semibold tracking-[0.2em] uppercase text-[#4E426D]">
+              CCS Library
+            </span>
+          </div>
+        </Link>
 
-        {/* Form, centered. max-w-xs keeps it compact */}
-        <div className="flex flex-1 items-center justify-center px-6 py-4">
-          <div className="w-full max-w-xs space-y-4">
+        {/* Right side: Back to Home (transparent background) */}
+        <Link
+          to="/"
+          className="inline-flex items-center gap-2 rounded-full text-xs font-semibold text-[#251E36] transition hover:border-[#4E426D] hover:text-[#4E426D]"
+        >
+          <ArrowLeftIcon className="h-3.5 w-3.5" />
+          <span>Back to Home</span>
+        </Link>
+      </header>
 
-            {/* Heading */}
-            <div className="space-y-1">
-              <p className="text-xs font-medium uppercase tracking-wider text-gray-500">Welcome back</p>
-              <h1 className="text-xl font-bold text-gray-900">
-                Sign in to <em className="font-normal text-fuchsia-700">Libraria.</em>
-              </h1>
-            </div>
+      {/* ===== MAIN AREA (Pulled up to true center with -mt-8, tighter max-w-4xl) ===== */}
+      <main className="flex flex-1 items-center justify-center px-6 pb-12 pt-2 sm:px-12 -mt-6">
+        <div className="mx-auto grid w-full max-w-4xl items-center gap-8 lg:grid-cols-2">
 
-            <form onSubmit={handleSubmit} className="space-y-3">
-              {/* Email */}
-              <div className="space-y-1">
-                <label htmlFor="email" className="text-[10px] font-medium uppercase tracking-wider text-gray-700">
+          {/* ----- LEFT COLUMN: Login Form ----- */}
+          <div className="mx-auto w-full max-w-sm">
+            {/* Centered heading */}
+            <h1 className="mb-7 text-center text-3xl font-semibold text-[#251E36]">
+              Log in
+            </h1>
+
+            <form onSubmit={handleSubmit} className="space-y-4">
+              {/* Email field */}
+              <div className="space-y-1.5">
+                <label htmlFor="email" className="block pl-2 text-xs font-medium text-[#251E36]">
                   Email
                 </label>
                 <input
                   id="email"
                   type="email"
-                  placeholder="you@school.edu.ph"
+                  placeholder="Enter your email address"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   disabled={isLoading}
-                  className="h-9 w-full rounded-lg border-2 border-gray-300 px-3 text-xs focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/50"
+                  className="h-11 w-full rounded-2xl bg-white px-4 text-xs text-[#251E36] placeholder:text-[#8E8EA0] shadow-2xs focus:outline-none focus:ring-2 focus:ring-[#4E426D]"
                 />
               </div>
 
-              {/* Password */}
-              <div className="space-y-1">
-                <label htmlFor="password" className="text-[10px] font-medium uppercase tracking-wider text-gray-700">
+              {/* Password field with custom eye toggle */}
+              <div className="space-y-1.5">
+                <label htmlFor="password" className="block pl-2 text-xs font-medium text-[#251E36]">
                   Password
                 </label>
-                <input
-                  id="password"
-                  type="password"
-                  placeholder="••••••••"
-                  value={password}
-                  onChange={(e) => setPassword(e.target.value)}
-                  disabled={isLoading}
-                  className="h-9 w-full rounded-lg border-2 border-gray-300 px-3 text-xs focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/50"
-                />
+                <div className="relative">
+                  <input
+                    id="password"
+                    type={showPassword ? 'text' : 'password'}
+                    placeholder="Enter your password"
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                    disabled={isLoading}
+                    className="h-11 w-full rounded-2xl border border-gray-200 bg-white pl-4 pr-10 text-xs text-[#251E36] placeholder:text-[#8E8EA0] focus:border-[#4E426D] focus:outline-none focus:ring-2 focus:ring-[#4E426D]/20"
+                  />
+                  <button
+                    type="button"
+                    tabIndex={-1}
+                    onClick={() => setShowPassword(!showPassword)}
+                    className="absolute inset-y-0 right-3 flex items-center text-[#8E8EA0] hover:text-[#251E36]"
+                  >
+                    {showPassword ? <EyeSlashIcon className="h-4 w-4" /> : <EyeIcon className="h-4 w-4" />}
+                  </button>
+                </div>
               </div>
 
-              {/* Error box (only shows if there's an error) */}
+              {/* Remember me checkbox + Forgot password link */}
+              <div className="flex items-center justify-between px-1 pt-1 text-xs">
+                <label className="flex cursor-pointer items-center gap-2 font-semibold text-[#251E36]">
+                  <input
+                    type="checkbox"
+                    className="h-4 w-4 rounded border-[#4E426D] accent-[#4E426D]"
+                  />
+                  <span>Remember me</span>
+                </label>
+
+                <button
+                  type="button"
+                  className="font-semibold text-[#251E36] transition hover:text-[#4E426D] hover:underline"
+                >
+                  Forgot password?
+                </button>
+              </div>
+
+              {/* Error box */}
               {error && (
-                <p className="rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-xs text-red-600">
+                <p className="rounded-2xl border border-red-200 bg-red-50 px-4 py-2 text-xs text-red-600">
                   {error}
                 </p>
               )}
 
-              {/* Log in button */}
+              {/* Pill submit button */}
               <button
                 type="submit"
                 disabled={isLoading}
-                className="flex h-9 w-full items-center justify-center rounded-full bg-amber-600 text-xs font-medium text-white hover:bg-amber-700 disabled:opacity-50"
+                className="mt-2 h-12 w-full rounded-full bg-[#4E426D] text-sm font-bold text-white shadow-sm transition hover:bg-[#3E3457] disabled:opacity-50"
               >
-                {isLoading ? 'Logging in...' : (
-                  <>
-                    Log in <ArrowRightIcon className="ml-2 h-4 w-4" />
-                  </>
-                )}
+                {isLoading ? 'Logging in...' : 'Login'}
               </button>
             </form>
 
-            {/* "or" divider */}
-            <div className="flex items-center gap-3">
-              <div className="h-px flex-1 bg-gray-200" />
-              <span className="text-xs uppercase tracking-wider text-gray-400">or</span>
-              <div className="h-px flex-1 bg-gray-200" />
-            </div>
+            {/* Continue as Guest (transparent background) */}
+            <button
+              type="button"
+              onClick={handleGuest}
+              className="mt-3 h-12 w-full rounded-full border-2 border-[#4E426D]/30 bg-transparent text-xs font-semibold text-[#251E36] transition hover:border-[#4E426D] hover:text-[#4E426D]"
+            >
+              Continue as Guest
+            </button>
 
-            {/* Guest button */}
-            <div className="space-y-2">
-              <button
-                onClick={handleGuest}
-                className="h-9 w-full rounded-full border-2 border-gray-300 text-xs font-medium text-gray-700 hover:bg-gray-50"
-              >
-                Continue as Guest
-              </button>
-              <p className="text-center text-xs text-gray-500">
-                Guests can chat, but conversations aren't saved.
-              </p>
-            </div>
-
-            {/* No account yet? Go to the sign up page */}
-            <p className="text-center text-xs text-gray-500">
-              No account yet?{' '}
-              <Link to="/signup" className="font-medium text-fuchsia-700 hover:underline">
-                Sign up
+            {/* Centered bottom Sign Up link */}
+            <p className="mt-6 text-center text-xs font-semibold text-[#251E36]">
+              Don&apos;t have an account?{' '}
+              <Link to="/signup" className="font-bold text-[#4E426D] hover:underline">
+                Sign Up
               </Link>
             </p>
           </div>
-        </div>
 
-        {/* Footer */}
-        <footer className="px-6 py-4 text-[11px] uppercase tracking-wider text-gray-400 sm:px-10">
-          © {new Date().getFullYear()} Libraria
-        </footer>
+          {/* ----- RIGHT COLUMN: Custom Image (hidden on small phones) ----- */}
+          <div className="hidden items-center justify-center lg:flex">
+            <img
+              src="/book_vector.png"
+              alt="Library books illustration"
+              className="w-[520px] max-w-none object-contain"
+            />
+          </div>
+        
+
+        </div>
       </main>
 
-      {/* ===== RIGHT: branded panel (big screens only) ===== */}
-      <aside className="hidden h-full p-6 lg:block">
-        <div className="relative flex h-full flex-col justify-center overflow-hidden rounded-3xl bg-fuchsia-950 p-12 text-white">
-          {/* Glowing color blobs in the background */}
-          <div className="absolute -right-20 -top-32 h-[460px] w-[460px] rounded-full bg-fuchsia-500/30 blur-[120px]" />
-          <div className="absolute -bottom-20 -left-10 h-[320px] w-[420px] rounded-full bg-amber-400/20 blur-[140px]" />
-
-          {/* Content (z-10 keeps it above the blobs) */}
-          <div className="relative z-10 max-w-md space-y-6">
-            <span className="inline-flex items-center gap-2 rounded-full border border-white/20 px-3 py-1 text-xs">
-              <SparklesIcon className="h-3 w-3" />
-              AI Book Assistant for CCS Students
-            </span>
-
-            <h2 className="text-5xl font-bold leading-tight">
-              Find your next book <em className="font-normal text-amber-300">in seconds.</em>
-            </h2>
-
-            <ul className="space-y-3 pt-4">
-              {HIGHLIGHTS.map((line) => (
-                <li key={line} className="flex items-center gap-3 text-sm text-white/85">
-                  <span className="h-1.5 w-1.5 rounded-full bg-amber-300" />
-                  {line}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </aside>
     </div>
   );
 };
