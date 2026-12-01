@@ -130,7 +130,7 @@ const BookForm = ({ book, courses, onSave, onClose }) => {
               onClick={onClose}
               className="flex h-8 w-8 items-center justify-center rounded-lg text-[#8E8EA0] hover:bg-gray-100 hover:text-[#251E36]"
             >
-              âœ•
+              <XMarkIcon className="h-5 w-5" />
             </button>
           </div>
 
