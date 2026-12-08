@@ -466,9 +466,6 @@ export default function LandingPage() {
       {/* ================= BOTTOM CALL-TO-ACTION BANNER ================= */}
       <section className="px-4 py-16 sm:px-8">
         <div className="mx-auto max-w-7xl rounded-3xl border-2 border-[#251E36] bg-[#F9F9FB] p-10 text-center shadow-[0_6px_0_#251E36] sm:p-14">
-          <span className="clay-pill inline-block bg-[#EFEAFC] px-4 py-1 text-xs font-bold text-[#4E426D]">
-            Ready to Start?
-          </span>
           <h2 className="mt-4 text-3xl font-extrabold text-[#251E36] sm:text-4xl">
             Join Libraria &amp; Study With Confidence
           </h2>
