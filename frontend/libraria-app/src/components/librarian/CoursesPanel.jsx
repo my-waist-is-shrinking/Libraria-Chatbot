@@ -191,7 +191,7 @@ const CoursesPanel = ({ courses, books, onChanged, showMessage }) => {
 
           <div className="flex flex-wrap items-center gap-2.5">
             {/* Search input */}
-            <div className="flex h-10 w-72 items-center rounded-xl bg-white px-3 ring-1 ring-gray-200 focus-within:ring-[#4E426D]">
+            <div className="flex h-10 w-72 items-center rounded-full bg-white px-3 ring-1 ring-gray-200 focus-within:ring-[#4E426D]">
               <MagnifyingGlassIcon className="h-4 w-4 shrink-0 text-[#8E8EA0]" />
               <input
                 value={search}

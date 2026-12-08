@@ -1,6 +1,6 @@
 import { useState, useRef } from 'react';
 import { Menu, MenuButton, MenuItem, MenuItems } from '@headlessui/react';
-import { ArrowUpTrayIcon, PhotoIcon, XMarkIcon } from '@heroicons/react/24/outline';
+import { ArrowUpTrayIcon, PhotoIcon, XMarkIcon, ChevronDownIcon } from '@heroicons/react/24/outline';
 import AlertText from '../common/AlertText';
 
 const INPUT =
@@ -231,8 +231,8 @@ const BookForm = ({ book, courses, onSave, onClose }) => {
                   </label>
                   <Menu as="div" className="relative">
                     <MenuButton className="flex h-10 w-full items-center justify-between rounded-xl border border-gray-200 bg-white px-3 text-xs text-[#251E36] hover:bg-gray-50 focus:border-[#4E426D] focus:outline-none">
-                      <span>{form.format}</span>
-                      <span className="text-[10px] text-[#8E8EA0]">â–¾</span>
+                      <span className="truncate">{form.format}</span>
+                      <ChevronDownIcon className="h-3.5 w-3.5 shrink-0 text-[#8E8EA0]" />
                     </MenuButton>
 
                     <MenuItems className="absolute left-0 top-full z-50 mt-1.5 w-full space-y-0.5 rounded-2xl border border-gray-200 bg-white p-1.5 shadow-lg focus:outline-none">
