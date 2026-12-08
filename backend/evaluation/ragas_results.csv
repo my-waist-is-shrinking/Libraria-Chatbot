@@ -1,65 +1,60 @@
 user_input,retrieved_contexts,response,reference,faithfulness,answer_relevancy,context_precision,context_recall
-I want to learn HTML,"['Title: Basic Computer Coding: HTML\nPublisher: 3G E-learning\nEdition: 2nd Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: CCS 005.7 B311\nStatus: Available (1 copies)', ""Title: Learning Java: An Introduction to Real-World Programming with Java\nAuthor: Marc Loy, Patrick Niemeyer, and Daniel Leuck\nPublisher: O'Reilly Media Inc.\nEdition: 6th Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: Ref. 005.133 L956\nStatus: Available (1 copies)"", 'Title: Basic Computer Coding: JavaScript\nPublisher: 3G E-learning\nEdition: 2nd Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: CCS 006.7 B311\nStatus: Available (1 copies)', 'Title: Web engineering\nAuthor: Iqra Ameer\nPublisher: Toronto Academic Press\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Learn C programming from Scratch : A step-by-step methodology with problem solving approach\nAuthor: Mohammad Saleem Mir\nPublisher: BPB Publications\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)']","### Recommended Books:
+I want to learn HTML,"['Title: Basic Computer Coding: HTML\nPublisher: 3G E-learning\nEdition: 2nd Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: CCS 005.7 B311\nStatus: Available (1 copies)', ""Title: Learning Java: An Introduction to Real-World Programming with Java\nAuthor: Marc Loy, Patrick Niemeyer, and Daniel Leuck\nPublisher: O'Reilly Media Inc.\nEdition: 6th Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: Ref. 005.133 L956\nStatus: Available (1 copies)"", 'Title: Basic Computer Coding: JavaScript\nPublisher: 3G E-learning\nEdition: 2nd Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: CCS 006.7 B311\nStatus: Available (1 copies)', 'Title: Web engineering\nAuthor: Iqra Ameer\nPublisher: Toronto Academic Press\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Learn C programming from Scratch : A step-by-step methodology with problem solving approach\nAuthor: Mohammad Saleem Mir\nPublisher: BPB Publications\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Certainly! I can help you with that. Based on our library holdings, we have a resource specifically for HTML:
+
+### Recommended Books:
 
 **1. Basic Computer Coding: HTML**
 - **Author**: 3G E-learning
 - **Location**: CCS 005.7 B311
-- **Why it helps**: This book provides a foundational guide specifically tailored for beginners in HTML.
+- **Why it helps**: This book provides a foundational guide to understanding HTML and its role in web development.
 
----","Relevant CCS library books:
+---
+
+If you would like me to explain any specific concepts regarding HTML tags, structure, or how it integrates with other technologies, feel free to ask!","Relevant CCS library books:
 
 Title: Basic Computer Coding: HTML
 Publisher: 3G E-learning
 Edition: 2nd Edition
 Courses: CC-COMPROG11 Computer Programming 1
 Location: CCS 005.7 B311
-Status: Available (1 copies)",0.25,0.8721907769803032,0.9999999999,1.0
-beginner books for Python programming,"['Title: Python made easy: a first course in computer programming using Python\nAuthor: Kevin Wilson\nPublisher: Elluminet Press\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Python : an introduction to programming\nAuthor: James R. Parker\nPublisher: Packt Publishing\nEdition: Second Edition\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: A Common-Sense Guide to Data Structures and Algorithms in Python, Volume 1: Level Up Your Core Programming Skills\nAuthor: Jay Wengrow\nPublisher: The Pragmatic Programmers\nEdition: 1st Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: Ref. 005.73 W485\nStatus: Available (1 copies)', 'Title: Programming techniques using python : have fun and play with basic & advanced core python\nAuthor: Saurabh Chandrakar and Nilesh Bhaskarrao Bahadure\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Python programming for students : explore python in multiple dimensions with project-oriented approach\nAuthor: Nidhi Grover Raheja\nPublisher: BPB Publications\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I'd be happy to help you get started with Python. Since you're looking for beginner-friendly resources, here are the books from our library holdings that are perfect for someone starting their programming journey:
+Status: Available (1 copies)",0.25,0.8835753506074638,0.9999999999,1.0
+beginner books for Python programming,"['Title: Python made easy: a first course in computer programming using Python\nAuthor: Kevin Wilson\nPublisher: Elluminet Press\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Python : an introduction to programming\nAuthor: James R. Parker\nPublisher: Packt Publishing\nEdition: Second Edition\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: A Common-Sense Guide to Data Structures and Algorithms in Python, Volume 1: Level Up Your Core Programming Skills\nAuthor: Jay Wengrow\nPublisher: The Pragmatic Programmers\nEdition: 1st Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: Ref. 005.73 W485\nStatus: Available (1 copies)', 'Title: Programming techniques using python : have fun and play with basic & advanced core python\nAuthor: Saurabh Chandrakar and Nilesh Bhaskarrao Bahadure\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Python programming for students : explore python in multiple dimensions with project-oriented approach\nAuthor: Nidhi Grover Raheja\nPublisher: BPB Publications\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I would be happy to help you find some beginner-friendly resources for Python programming. Here are the most suitable books from our library holdings to get you started:
 
 ### Recommended Books:
 
 **1. Python made easy: a first course in computer programming using Python**
 - **Author**: Kevin Wilson
 - **Location**: E-Book (online)
-- **Why it helps**: This book is designed specifically for beginners, making it an excellent starting point for learning the fundamentals of Python.
+- **Why it helps**: This book is specifically designed as a first course, making it perfect for someone just starting their journey with Python.
 
 ---
 
 **2. Python : an introduction to programming**
 - **Author**: James R. Parker
 - **Location**: E-Book (online)
-- **Why it helps**: It provides a clear and structured introduction to programming concepts using Python as the primary language.
+- **Why it helps**: This provides a clear, foundational introduction to programming concepts using Python.
 
 ---
 
 **3. Programming techniques using python : have fun and play with basic & advanced core python**
 - **Author**: Saurabh Chandrakar and Nilesh Bhaskarrao Bahadure
 - **Location**: E-Book (online)
-- **Why it helps**: This resource helps you understand both basic and advanced core Python through a fun, hands-on approach.
+- **Why it helps**: This book covers both basic and advanced core Python, allowing you to build your skills progressively.
 
 ---
 
 **4. Python programming for students : explore python in multiple dimensions with project-oriented approach**
 - **Author**: Nidhi Grover Raheja
 - **Location**: E-Book (online)
-- **Why it helps**: It uses a project-oriented approach, which is great for students who learn better by building actual applications.
+- **Why it helps**: Its project-oriented approach is excellent for beginners who want to learn by applying Python to practical tasks.
 
----
-
-Let me know if you need help accessing these or if you have any other questions!","Relevant CCS library books:
+Let me know if you need help accessing these e-books or if you have any other questions!","Relevant CCS library books:
 
 Title: Python made easy: a first course in computer programming using Python
 Author: Kevin Wilson
 Publisher: Elluminet Press
 Courses: CC-COMPROG12 Computer Programming 2
 Location: E-Book (online)
-Status: Available (1 copies)
-
-Title: Readings from Programming with Python
-Author: Kyla McMullen, Elizabeth Matthews, and June Jamrich Parsons
-Publisher: Cengage Learning, Inc.
-Courses: CC-COMPROG12 Computer Programming 2
-Location: Ref. 005.133 M4599
 Status: Available (1 copies)
 
 Title: Python : an introduction to programming
@@ -83,43 +78,43 @@ Author: Nidhi Grover Raheja
 Publisher: BPB Publications
 Courses: CC-COMPROG12 Computer Programming 2
 Location: E-Book (online)
-Status: Available (1 copies)",0.5294117647058824,0.88640345686053,0.0,0.6666666666666666
-books for data structures and algorithms,"['Title: Data Structures and Algorithms\nAuthor: Shubham Gupta\nPublisher: Toronto Academic Press\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: Ref. 005.73 G9592\nStatus: Available (1 copies)', 'Title: Data structures and algorithms with go\nAuthor: Stojanović Dušan\nPublisher: BPB Publications\nEdition: 1st Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: E-Book (online)\nStatus: Available (1 copies)', ""Title: Data Structures & Algorithms in Python (Developer's Library)\nAuthor: John Canning, Alan Broder, and Robert Lafore\nPublisher: Addison-Wesley\nEdition: 1st Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: Ref. 005.133 C1643\nStatus: Available (1 copies)"", 'Title: Data structure and algorithm\nAuthor: Raza Khan Nikhat [and three others]\nPublisher: Arcler Press\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Comprehensive Data structures and Algorithms in Java\nAuthor: Suresh Kumar Srivastava and Deepali Srivastava\nPublisher: BPB Publications\nEdition: 1st Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I can certainly help you find resources for your Data Structures and Algorithms course. Here are the books available in our library:
+Status: Available (1 copies)",0.6111111111111112,0.920662377036981,0.0,0.8
+books for data structures and algorithms,"['Title: Data Structures and Algorithms\nAuthor: Shubham Gupta\nPublisher: Toronto Academic Press\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: Ref. 005.73 G9592\nStatus: Available (1 copies)', 'Title: Data structures and algorithms with go\nAuthor: Stojanović Dušan\nPublisher: BPB Publications\nEdition: 1st Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: E-Book (online)\nStatus: Available (1 copies)', ""Title: Data Structures & Algorithms in Python (Developer's Library)\nAuthor: John Canning, Alan Broder, and Robert Lafore\nPublisher: Addison-Wesley\nEdition: 1st Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: Ref. 005.133 C1643\nStatus: Available (1 copies)"", 'Title: Data structure and algorithm\nAuthor: Raza Khan Nikhat [and three others]\nPublisher: Arcler Press\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Comprehensive Data structures and Algorithms in Java\nAuthor: Suresh Kumar Srivastava and Deepali Srivastava\nPublisher: BPB Publications\nEdition: 1st Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Certainly! We have several excellent resources available in our library to help you with your study of Data Structures and Algorithms. Here are the relevant titles:
 
 ### Recommended Books:
 
 **1. Data Structures and Algorithms**
 - **Author**: Shubham Gupta
 - **Location**: Ref. 005.73 G9592
-- **Why it helps**: This provides a solid foundational overview of core data structures and algorithm design principles.
+- **Why it helps**: This provides a foundational overview of core data structures and algorithm design principles.
 
 ---
 
 **2. Data structures and algorithms with go**
 - **Author**: Stojanović Dušan
 - **Location**: E-Book (online)
-- **Why it helps**: This is a great choice if you want to implement these concepts specifically using the Go programming language.
+- **Why it helps**: This is a great resource if you want to implement these concepts using the Go programming language.
 
 ---
 
 **3. Data Structures & Algorithms in Python (Developer's Library)**
 - **Author**: John Canning, Alan Broder, and Robert Lafore
 - **Location**: Ref. 005.133 C1643
-- **Why it helps**: This book is excellent for understanding how to apply data structures and algorithms using Python syntax.
+- **Why it helps**: This text is ideal for understanding how to apply these concepts specifically within the Python environment.
 
 ---
 
 **4. Data structure and algorithm**
 - **Author**: Raza Khan Nikhat [and three others]
 - **Location**: E-Book (online)
-- **Why it helps**: This offers a comprehensive look at the subject, suitable for reinforcing your general understanding of the topic.
+- **Why it helps**: This provides a comprehensive look at the theoretical and practical aspects of the subject.
 
 ---
 
 **5. Comprehensive Data structures and Algorithms in Java**
 - **Author**: Suresh Kumar Srivastava and Deepali Srivastava
 - **Location**: E-Book (online)
-- **Why it helps**: This is highly recommended if your coursework or preference involves implementing algorithms using Java.","Relevant CCS library books:
+- **Why it helps**: This book is highly recommended if you are focusing on implementing data structures using Java.","Relevant CCS library books:
 
 Title: Comprehensive Data structures and Algorithms in Java
 Author: Suresh Kumar Srivastava and Deepali Srivastava
@@ -187,43 +182,45 @@ Publisher: BPB Publications
 Edition: English Edition
 Courses: CC-DASTRUC21 Data Structures & Algorithms
 Location: E-Book (online)
-Status: Available (1 copies)",0.6666666666666666,0.9036697226082395,0.0,0.5
-"I'm taking Information Security, what should I read?","['Title: Principles of information security\nAuthor: Michael E. Whitman and Herbert J. Mattord\nPublisher: Cengage Learning\nEdition: 7th Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: CCS 005.8 W614\nStatus: Available (1 copies)', 'Title: Managing Risk in Information Systems (Information Systems Security & Assurance)\nAuthor: Darril Gibson and Andy Igonor\nPublisher: Jones & Bartlett Learning\nEdition: 3rd Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005.8 G3571\nStatus: Available (1 copies)', 'Title: Cybersecurity and Risk Management\nAuthor: Lydia Bell\nPublisher: 3G E-learning\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005.8 B4131\nStatus: Available (1 copies)', 'Title: Security Policies and Implementation Issues (Information Systems Security & Assurance)\nAuthor: Robert Johnson and Chuck Easttom\nPublisher: Jones & Bartlett Learning\nEdition: 3rd Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005.8 J6301\nStatus: Available (1 copies)', 'Title: Security strategies in windows platforms and applications\nAuthor: Robert Shimonski and Michael G. Solomon\nPublisher: Jones & Bartlett Learning\nEdition: 4th Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005.8 Sh629\nStatus: Available (1 copies)']","Hello! It's great to see you diving into Information Security. Since you are taking CS-INFOSEC32, here are some excellent resources from our library that cover the core concepts of the course:
+Status: Available (1 copies)",0.625,0.9206130657020719,0.0,0.5
+"I'm taking CS-INFOSEC32 Information Security, what should I read?","['Title: Principles of information security\nAuthor: Michael E. Whitman and Herbert J. Mattord\nPublisher: Cengage Learning\nEdition: 7th Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: CCS 005.8 W614\nStatus: Available (1 copies)', 'Title: Managing Risk in Information Systems (Information Systems Security & Assurance)\nAuthor: Darril Gibson and Andy Igonor\nPublisher: Jones & Bartlett Learning\nEdition: 3rd Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005.8 G3571\nStatus: Available (1 copies)', 'Title: Cybersecurity and Risk Management\nAuthor: Lydia Bell\nPublisher: 3G E-learning\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005.8 B4131\nStatus: Available (1 copies)', 'Title: Security Policies and Implementation Issues (Information Systems Security & Assurance)\nAuthor: Robert Johnson and Chuck Easttom\nPublisher: Jones & Bartlett Learning\nEdition: 3rd Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005.8 J6301\nStatus: Available (1 copies)', 'Title: Security strategies in windows platforms and applications\nAuthor: Robert Shimonski and Michael G. Solomon\nPublisher: Jones & Bartlett Learning\nEdition: 4th Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005.8 Sh629\nStatus: Available (1 copies)']","Hello! It's great to meet you. Since you are taking CS-INFOSEC32 Information Assurance & Security, I have selected the most relevant titles from our collection to help you with your studies.
 
 ### Recommended Books:
 
 **1. Principles of information security**
 - **Author**: Michael E. Whitman and Herbert J. Mattord
 - **Location**: CCS 005.8 W614
-- **Why it helps**: It provides a comprehensive foundation on the core principles and management aspects of information security.
+- **Why it helps**: This book provides a comprehensive foundation for understanding the core concepts of information security and assurance.
 
 ---
 
 **2. Managing Risk in Information Systems (Information Systems Security & Assurance)**
 - **Author**: Darril Gibson and Andy Igonor
 - **Location**: Ref. 005.8 G3571
-- **Why it helps**: This book is essential for understanding how to identify, assess, and mitigate risks within an organization's IT infrastructure.
+- **Why it helps**: It focuses on the critical aspect of risk management, which is essential for any security professional.
 
 ---
 
 **3. Cybersecurity and Risk Management**
 - **Author**: Lydia Bell
 - **Location**: Ref. 005.8 B4131
-- **Why it helps**: It offers a focused look at the intersection of cybersecurity practices and strategic risk management.
+- **Why it helps**: This text offers a clear overview of how to integrate cybersecurity practices within a risk management framework.
 
 ---
 
 **4. Security Policies and Implementation Issues (Information Systems Security & Assurance)**
 - **Author**: Robert Johnson and Chuck Easttom
 - **Location**: Ref. 005.8 J6301
-- **Why it helps**: This is perfect for learning how to develop, implement, and maintain effective security policies in a professional environment.
+- **Why it helps**: It is highly useful for understanding how to translate security theory into actual organizational policies and real-world implementation.
 
 ---
 
 **5. Security strategies in windows platforms and applications**
 - **Author**: Robert Shimonski and Michael G. Solomon
 - **Location**: Ref. 005.8 Sh629
-- **Why it helps**: It provides specific, technical guidance on securing Windows-based systems and applications against common threats.","Relevant CCS library books:
+- **Why it helps**: This is an excellent resource if you want to dive into the technical specifics of securing Windows-based environments.
+
+Let me know if you would like me to explain any specific concepts from these books!","Relevant CCS library books:
 
 Title: Managing Risk in Information Systems (Information Systems Security & Assurance)
 Author: Darril Gibson and Andy Igonor
@@ -239,14 +236,6 @@ Publisher: Jones & Bartlett Learning
 Edition: 3rd Edition
 Courses: CS-INFOSEC32 Information Assurance & Security
 Location: Ref. 005.8 J6301
-Status: Available (1 copies)
-
-Title: Security in Computing
-Author: Charles Pfleeger, Shari Pfleeger, and Lizzie Coles-Kemp
-Publisher: Addison-Wesley Professional
-Edition: 6th Edition
-Courses: CC-PROFIS10 Professional Issues in Computing
-Location: Ref. 005.8 P483
 Status: Available (1 copies)
 
 Title: Security strategies in windows platforms and applications
@@ -302,29 +291,33 @@ Publisher: Cengage Learning
 Edition: 7th Edition
 Courses: CS-INFOSEC32 Information Assurance & Security
 Location: CCS 005.8 W614
-Status: Available (1 copies)",0.5555555555555556,0.5907166134137883,0.0,0.5454545454545454
-books about ethical hacking or penetration testing,"['Title: Ethical hacking: techniques, tools, and counter measure\nAuthor: Michael G. Solomon\nPublisher: Jones & Bartlett Learning\nEdition: 4th Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005. 8 So471\nStatus: Available (1 copies)', 'Title: Advanced Penetration Testing with Kali Linux: Unlocking industry-oriented VAPT tactics\nAuthor: Ummed Meel\nPublisher: BPB Online\nEdition: English Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005.8 M471\nStatus: Available (1 copies)', 'Title: Ethics and Law in Computing: Exploring Legal Issues and Ethical Concerns in 21st-Century Technology\nAuthor: Fred Geldon\nPublisher: Cognella Academic Publishing\nEdition: 1st Edition\nCourses: CC-PROFIS10 Professional Issues in Computing\nLocation: Ref. 174.9004 G2813\nStatus: Available (1 copies)', 'Title: Python for Cybersecurity Cookbook 80+ Practical Recipes for Detecting, Defending, and Responding to Cyber Threats\nAuthor: Nishant Krishna\nPublisher: BPB Online\nEdition: English Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005.8 K897\nStatus: Available (1 copies)', 'Title: Introduction to confidential computing : a comprehensive guide to understanding and exploring confidential computing\nAuthor: Praveenraj R, Desai Krishna\nPublisher: BPB Publications\nEdition: 1st Edition\nCourses: CC-INTCOM11 Introduction to Computing\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I can certainly help you with that. Here are the available library holdings related to ethical hacking and penetration testing:
+Status: Available (1 copies)",0.5263157894736842,0.8860126510596873,0.0,0.6
+books about ethical hacking or penetration testing,"['Title: Ethical hacking: techniques, tools, and counter measure\nAuthor: Michael G. Solomon\nPublisher: Jones & Bartlett Learning\nEdition: 4th Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005. 8 So471\nStatus: Available (1 copies)', 'Title: Advanced Penetration Testing with Kali Linux: Unlocking industry-oriented VAPT tactics\nAuthor: Ummed Meel\nPublisher: BPB Online\nEdition: English Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005.8 M471\nStatus: Available (1 copies)', 'Title: Ethics and Law in Computing: Exploring Legal Issues and Ethical Concerns in 21st-Century Technology\nAuthor: Fred Geldon\nPublisher: Cognella Academic Publishing\nEdition: 1st Edition\nCourses: CC-PROFIS10 Professional Issues in Computing\nLocation: Ref. 174.9004 G2813\nStatus: Available (1 copies)', 'Title: Python for Cybersecurity Cookbook 80+ Practical Recipes for Detecting, Defending, and Responding to Cyber Threats\nAuthor: Nishant Krishna\nPublisher: BPB Online\nEdition: English Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005.8 K897\nStatus: Available (1 copies)', 'Title: Introduction to confidential computing : a comprehensive guide to understanding and exploring confidential computing\nAuthor: Praveenraj R, Desai Krishna\nPublisher: BPB Publications\nEdition: 1st Edition\nCourses: CC-INTCOM11 Introduction to Computing\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I would be happy to help you find resources for your studies in ethical hacking and penetration testing. Based on our current library holdings, here are the books available for those topics:
 
 ### Recommended Books:
 
 **1. Ethical hacking: techniques, tools, and counter measure**
 - **Author**: Michael G. Solomon
 - **Location**: Ref. 005. 8 So471
-- **Why it helps**: This provides a comprehensive overview of the methodologies and tools used in ethical hacking.
+- **Why it helps**: This book provides a foundational overview of the methodologies, tools, and defensive strategies used in ethical hacking.
 
 ---
 
 **2. Advanced Penetration Testing with Kali Linux: Unlocking industry-oriented VAPT tactics**
 - **Author**: Ummed Meel
 - **Location**: Ref. 005.8 M471
-- **Why it helps**: This focuses on practical, industry-standard VAPT (Vulnerability Assessment and Penetration Testing) tactics using Kali Linux.
+- **Why it helps**: This resource focuses on practical, industry-standard VAPT (Vulnerability Assessment and Penetration Testing) tactics using the Kali Linux platform.
 
 ---
 
 **3. Python for Cybersecurity Cookbook 80+ Practical Recipes for Detecting, Defending, and Responding to Cyber Threats**
 - **Author**: Nishant Krishna
 - **Location**: Ref. 005.8 K897
-- **Why it helps**: This offers practical code recipes to automate security tasks and respond to threats using Python.","Relevant CCS library books:
+- **Why it helps**: This book offers hands-on recipes for using Python to automate security tasks, which is an essential skill for modern penetration testers.
+
+---
+
+Please let me know if you would like to borrow any of these or if you need assistance with anything else!","Relevant CCS library books:
 
 Title: Ethical hacking: techniques, tools, and counter measure
 Author: Michael G. Solomon
@@ -340,43 +333,45 @@ Publisher: BPB Online
 Edition: English Edition
 Courses: CS-INFOSEC32 Information Assurance & Security
 Location: Ref. 005.8 M471
-Status: Available (1 copies)",0.7692307692307693,0.9275536589712082,0.0,1.0
-operating systems reference,"['Title: Guide to operating systems\nAuthor: Greg Tomsho\nPublisher: Cengage Learning\nEdition: 6th Edition\nCourses: CS-OPSYS41 Operating System\nLocation: CCS 005.43 T662\nStatus: Available (1 copies)', 'Title: Modern Operating System\nAuthor: Andrew S. Tanenbaum and Herbert Bos\nPublisher: Pearson Education\nEdition: 5th Edition\nCourses: CS-OPSYS41 Operating System\nLocation: Ref. 005.43 T155\nStatus: Available (1 copies)', 'Title: Introductory guide to operating systems\nAuthor: Jocelyn O. Padallan\nPublisher: Arcler Press\nCourses: CS-OPSYS41 Operating System\nLocation: Ref. 005.43 P13\nStatus: Available (1 copies)', 'Title: Operating Systems\nAuthor: Nastaran Nazar Zadeh\nPublisher: Toronto Academic Press\nCourses: CS-OPSYS41 Operating System\nLocation: Ref. 005.43 Z12\nStatus: Available (1 copies)', 'Title: Operating Systems Essentials\nAuthor: Reid Barnes\nPublisher: Clanrye International\nCourses: CS-OPSYS41 Operating System\nLocation: Ref. 005.43 B2611\nStatus: Available (1 copies)']","Hello! I can certainly help you with that. Since you are looking for references for your Operating Systems course, here are the available titles in our library:
+Status: Available (1 copies)",0.5384615384615384,0.9488027343859267,0.0,1.0
+operating systems reference books,"['Title: Modern Operating System\nAuthor: Andrew S. Tanenbaum and Herbert Bos\nPublisher: Pearson Education\nEdition: 5th Edition\nCourses: CS-OPSYS41 Operating System\nLocation: Ref. 005.43 T155\nStatus: Available (1 copies)', 'Title: Introductory guide to operating systems\nAuthor: Jocelyn O. Padallan\nPublisher: Arcler Press\nCourses: CS-OPSYS41 Operating System\nLocation: Ref. 005.43 P13\nStatus: Available (1 copies)', 'Title: Guide to operating systems\nAuthor: Greg Tomsho\nPublisher: Cengage Learning\nEdition: 6th Edition\nCourses: CS-OPSYS41 Operating System\nLocation: CCS 005.43 T662\nStatus: Available (1 copies)', 'Title: Operating Systems\nAuthor: Nastaran Nazar Zadeh\nPublisher: Toronto Academic Press\nCourses: CS-OPSYS41 Operating System\nLocation: Ref. 005.43 Z12\nStatus: Available (1 copies)', 'Title: Operating Systems Essentials\nAuthor: Reid Barnes\nPublisher: Clanrye International\nCourses: CS-OPSYS41 Operating System\nLocation: Ref. 005.43 B2611\nStatus: Available (1 copies)']","Hello! I am Libraria, your CCS library assistant. I would be happy to help you find reference materials for your Operating Systems studies. Here are the available books in our library that cover this topic:
 
 ### Recommended Books:
 
-**1. Guide to operating systems**
-- **Author**: Greg Tomsho
-- **Location**: CCS 005.43 T662
-- **Why it helps**: This provides a comprehensive, hands-on approach to understanding various operating systems and their configurations.
-
----
-
-**2. Modern Operating System**
+**1. Modern Operating System**
 - **Author**: Andrew S. Tanenbaum and Herbert Bos
 - **Location**: Ref. 005.43 T155
-- **Why it helps**: This is a classic, in-depth text that covers the fundamental concepts and advanced design principles of modern operating systems.
+- **Why it helps**: This is a comprehensive text that provides an in-depth look at the design and implementation of modern operating systems.
 
 ---
 
-**3. Introductory guide to operating systems**
+**2. Introductory guide to operating systems**
 - **Author**: Jocelyn O. Padallan
 - **Location**: Ref. 005.43 P13
-- **Why it helps**: This serves as a great starting point for grasping the basic functions and architecture of operating systems.
+- **Why it helps**: This book offers a foundational overview, making it perfect for grasping the basic concepts of operating systems.
+
+---
+
+**3. Guide to operating systems**
+- **Author**: Greg Tomsho
+- **Location**: CCS 005.43 T662
+- **Why it helps**: This guide provides a practical approach to understanding how different operating systems function and are managed.
 
 ---
 
 **4. Operating Systems**
 - **Author**: Nastaran Nazar Zadeh
 - **Location**: Ref. 005.43 Z12
-- **Why it helps**: This book offers a clear overview of operating system theories and their practical applications.
+- **Why it helps**: This title covers core principles of operating systems, serving as a solid reference for your coursework.
 
 ---
 
 **5. Operating Systems Essentials**
 - **Author**: Reid Barnes
 - **Location**: Ref. 005.43 B2611
-- **Why it helps**: This text focuses on the core concepts, making it ideal for a concise review of essential OS topics.","Relevant CCS library books:
+- **Why it helps**: This book focuses on the essential components and functions of operating systems, ideal for quick review.
+
+Please let me know if you need help locating these in the library or if you have questions about specific operating system concepts!","Relevant CCS library books:
 
 Title: Operating Systems Essentials
 Author: Reid Barnes
@@ -420,43 +415,40 @@ Publisher: Cengage Learning
 Edition: 6th Edition
 Courses: CS-OPSYS41 Operating System
 Location: CCS 005.43 T662
-Status: Available (1 copies)",0.631578947368421,0.7284329302702576,0.0,0.8571428571428571
-books about databases and SQL,"['Title: Fundamentals of database systems\nAuthor: Kaitlyn Salter\nPublisher: Toronto Academic Press\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.74 Sa373\nStatus: Available (1 copies)', 'Title: The creation and management of database systems\nAuthor: Edited by Adele Kuzmiakova\nPublisher: Arcler Press\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Advanced database systems\nAuthor: Edited by Ahmed Wagas\nPublisher: Toronto Academic Press\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Data warehouse and data mining: concepts, techniques and real life applications\nAuthor: Jugnesh Kumar\nPublisher: BPB Online\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.74 K960\nStatus: Available (1 copies)', 'Title: The MySQL Workshop: A Practical Guide to Working with Data and Managing Databases with MySQL\nAuthor: Thomas Pettit and Scott Cosentino\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.756 P455\nStatus: Available (1 copies)']","Hello! I can definitely help you with that. We have several resources available in the library that cover database systems and SQL. Here are the books you can check out:
+Status: Available (1 copies)",0.55,0.8575638330211792,0.0,0.8571428571428571
+books about databases and SQL,"['Title: Fundamentals of database systems\nAuthor: Kaitlyn Salter\nPublisher: Toronto Academic Press\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.74 Sa373\nStatus: Available (1 copies)', 'Title: The creation and management of database systems\nAuthor: Edited by Adele Kuzmiakova\nPublisher: Arcler Press\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Advanced database systems\nAuthor: Edited by Ahmed Wagas\nPublisher: Toronto Academic Press\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Data warehouse and data mining: concepts, techniques and real life applications\nAuthor: Jugnesh Kumar\nPublisher: BPB Online\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.74 K960\nStatus: Available (1 copies)', 'Title: The MySQL Workshop: A Practical Guide to Working with Data and Managing Databases with MySQL\nAuthor: Thomas Pettit and Scott Cosentino\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.756 P455\nStatus: Available (1 copies)']","Hello! I can certainly help you find resources for databases and SQL. Based on our library holdings, here are the books that cover these topics:
 
 ### Recommended Books:
 
 **1. Fundamentals of database systems**
 - **Author**: Kaitlyn Salter
 - **Location**: Ref. 005.74 Sa373
-- **Why it helps**: This provides a solid foundation for understanding the core principles of database systems.
+- **Why it helps**: This book provides a solid foundation in the core concepts and principles of database systems.
 
 ---
 
 **2. The creation and management of database systems**
 - **Author**: Edited by Adele Kuzmiakova
 - **Location**: E-Book (online)
-- **Why it helps**: This covers the essential processes involved in designing and maintaining effective database systems.
+- **Why it helps**: It covers essential practices for designing and maintaining effective database structures.
 
 ---
 
 **3. Advanced database systems**
 - **Author**: Edited by Ahmed Wagas
 - **Location**: E-Book (online)
-- **Why it helps**: This is perfect if you want to explore more complex topics beyond the basics.
+- **Why it helps**: This is ideal if you are looking to move beyond basics and explore more complex database architectures.
 
 ---
 
-**4. Data warehouse and data mining: concepts, techniques and real life applications**
-- **Author**: Jugnesh Kumar
-- **Location**: Ref. 005.74 K960
-- **Why it helps**: This book bridges the gap between database theory and practical applications in data mining and warehousing.
-
----
-
-**5. The MySQL Workshop: A Practical Guide to Working with Data and Managing Databases with MySQL**
+**4. The MySQL Workshop: A Practical Guide to Working with Data and Managing Databases with MySQL**
 - **Author**: Thomas Pettit and Scott Cosentino
 - **Location**: Ref. 005.756 P455
-- **Why it helps**: This is a hands-on guide that will help you gain practical experience with SQL using MySQL.","Relevant CCS library books:
+- **Why it helps**: This is a highly practical guide specifically focused on using MySQL for database management and SQL operations.
+
+---
+
+Let me know if you need help locating these or if you would like me to explain any specific database concepts!","Relevant CCS library books:
 
 Title: The MySQL Workshop: A Practical Guide to Working with Data and Managing Databases with MySQL
 Author: Thomas Pettit and Scott Cosentino
@@ -508,22 +500,26 @@ Publisher: Packt Publishing, Limited
 Edition: 1st Edition
 Courses: CS-IMDBSYS31 Information Management (DB Sys. 1)
 Location: Ref. 005.3 R4487
-Status: Available (1 copies)",0.7058823529411765,0.8828726270531444,0.0,0.625
-do you have PostgreSQL books?,"['Title: PostgreSQL 14 Administration Cookbook: Over 175 Proven Recipes for Database Administrators to Manage Enterprise Databases Effectively\nAuthor: Simon Riggs and Gianni Ciolli\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.3 R4487\nStatus: Available (1 copies)', 'Title: Mastering PostgreSQL 15: Advanced Techniques to Build and Manage Scalable, Reliable, and Fault-Tolerant Database Applications\nAuthor: Hans-Jürgen Schönig\nPublisher: Packt Publishing, Limited\nEdition: 5th Edition\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.74 Sch59\nStatus: Available (1 copies)', 'Title: The MySQL Workshop: A Practical Guide to Working with Data and Managing Databases with MySQL\nAuthor: Thomas Pettit and Scott Cosentino\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.756 P455\nStatus: Available (1 copies)', 'Title: Data structures and algorithms with go\nAuthor: Stojanović Dušan\nPublisher: BPB Publications\nEdition: 1st Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: A Common-Sense Guide to Data Structures and Algorithms in Python, Volume 1: Level Up Your Core Programming Skills\nAuthor: Jay Wengrow\nPublisher: The Pragmatic Programmers\nEdition: 1st Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: Ref. 005.73 W485\nStatus: Available (1 copies)']","Yes, we have a few books available in the library that cover PostgreSQL. Here are the titles you can check out:
+Status: Available (1 copies)",0.6875,0.947445759766948,0.0,0.625
+do you have PostgreSQL books?,"['Title: PostgreSQL 14 Administration Cookbook: Over 175 Proven Recipes for Database Administrators to Manage Enterprise Databases Effectively\nAuthor: Simon Riggs and Gianni Ciolli\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.3 R4487\nStatus: Available (1 copies)', 'Title: Mastering PostgreSQL 15: Advanced Techniques to Build and Manage Scalable, Reliable, and Fault-Tolerant Database Applications\nAuthor: Hans-Jürgen Schönig\nPublisher: Packt Publishing, Limited\nEdition: 5th Edition\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.74 Sch59\nStatus: Available (1 copies)', 'Title: The MySQL Workshop: A Practical Guide to Working with Data and Managing Databases with MySQL\nAuthor: Thomas Pettit and Scott Cosentino\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.756 P455\nStatus: Available (1 copies)', 'Title: Data structures and algorithms with go\nAuthor: Stojanović Dušan\nPublisher: BPB Publications\nEdition: 1st Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: A Common-Sense Guide to Data Structures and Algorithms in Python, Volume 1: Level Up Your Core Programming Skills\nAuthor: Jay Wengrow\nPublisher: The Pragmatic Programmers\nEdition: 1st Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: Ref. 005.73 W485\nStatus: Available (1 copies)']","Yes, we have a few books available in the library that cover PostgreSQL. Here are the titles currently in our collection:
 
 ### Recommended Books:
 
 **1. PostgreSQL 14 Administration Cookbook: Over 175 Proven Recipes for Database Administrators to Manage Enterprise Databases Effectively**
 - **Author**: Simon Riggs and Gianni Ciolli
 - **Location**: Ref. 005.3 R4487
-- **Why it helps**: It provides practical, step-by-step recipes specifically for managing enterprise databases.
+- **Why it helps**: It provides a practical, recipe-based approach for database administrators to manage enterprise-level databases.
 
 ---
 
 **2. Mastering PostgreSQL 15: Advanced Techniques to Build and Manage Scalable, Reliable, and Fault-Tolerant Database Applications**
 - **Author**: Hans-Jürgen Schönig
 - **Location**: Ref. 005.74 Sch59
-- **Why it helps**: This is excellent for learning advanced techniques to build scalable and reliable database applications.","Relevant CCS library books:
+- **Why it helps**: This book focuses on advanced techniques for building scalable and reliable database applications.
+
+---
+
+Is there anything specific about PostgreSQL you would like to learn about, or would you like assistance with another topic?","Relevant CCS library books:
 
 Title: Mastering PostgreSQL 15: Advanced Techniques to Build and Manage Scalable, Reliable, and Fault-Tolerant Database Applications
 Author: Hans-Jürgen Schönig
@@ -539,43 +535,45 @@ Publisher: Packt Publishing, Limited
 Edition: 1st Edition
 Courses: CS-IMDBSYS31 Information Management (DB Sys. 1)
 Location: Ref. 005.3 R4487
-Status: Available (1 copies)",0.9090909090909091,0.9388753809335048,0.0,1.0
-human computer interaction books,"['Title: Introduction to human-computer interaction\nAuthor: Teodoro F. Revano Jr.\nPublisher: Mindshapers Co., Inc.\nCourses: CC-HC131 Human Computer Interaction\nLocation: Fil. 004.019 R32\nStatus: Available (1 copies)', 'Title: Interaction Design: Beyond Human-Computer Interaction\nAuthor: Yvonne Rogers\nPublisher: Oxford University Press\nEdition: 6th Edition\nCourses: CC-HC131 Human Computer Interaction\nLocation: Ref. 004.019 R6311\nStatus: Available (1 copies)', 'Title: Human-Computer Interaction: An Empirical Research Perspective\nAuthor: I. Scott Mackenzie\nPublisher: Morgan Kaufman Publishers\nEdition: 2nd Edition\nCourses: CC-HC131 Human Computer Interaction\nLocation: Ref. 0040.019 M992\nStatus: Available (1 copies)', 'Title: Human-Centered AI\nAuthor: Ben Shneiderman\nPublisher: Oxford University Press\nCourses: CC-HC131 Human Computer Interaction\nLocation: Ref. 006.3 Sh699\nStatus: Available (1 copies)', 'Title: Force estimation and control in human-robot interaction\nAuthor: Adriano Scibilia\nPublisher: World Scientific Publishing Co. Pte. Ltd.\nCourses: CC-HC131 Human Computer Interaction\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I'd be happy to help you find resources for your Human-Computer Interaction studies. Here are the books available in our library:
+Status: Available (1 copies)",0.8181818181818182,0.932646215672747,0.0,1.0
+human computer interaction books,"['Title: Introduction to human-computer interaction\nAuthor: Teodoro F. Revano Jr.\nPublisher: Mindshapers Co., Inc.\nCourses: CC-HC131 Human Computer Interaction\nLocation: Fil. 004.019 R32\nStatus: Available (1 copies)', 'Title: Interaction Design: Beyond Human-Computer Interaction\nAuthor: Yvonne Rogers\nPublisher: Oxford University Press\nEdition: 6th Edition\nCourses: CC-HC131 Human Computer Interaction\nLocation: Ref. 004.019 R6311\nStatus: Available (1 copies)', 'Title: Human-Computer Interaction: An Empirical Research Perspective\nAuthor: I. Scott Mackenzie\nPublisher: Morgan Kaufman Publishers\nEdition: 2nd Edition\nCourses: CC-HC131 Human Computer Interaction\nLocation: Ref. 0040.019 M992\nStatus: Available (1 copies)', 'Title: Human-Centered AI\nAuthor: Ben Shneiderman\nPublisher: Oxford University Press\nCourses: CC-HC131 Human Computer Interaction\nLocation: Ref. 006.3 Sh699\nStatus: Available (1 copies)', 'Title: Force estimation and control in human-robot interaction\nAuthor: Adriano Scibilia\nPublisher: World Scientific Publishing Co. Pte. Ltd.\nCourses: CC-HC131 Human Computer Interaction\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I would be happy to help you find resources for Human-Computer Interaction. Based on our current library holdings, here are the books available for your studies:
 
 ### Recommended Books:
 
 **1. Introduction to human-computer interaction**
 - **Author**: Teodoro F. Revano Jr.
 - **Location**: Fil. 004.019 R32
-- **Why it helps**: Provides a foundational overview of HCI principles suitable for introductory coursework.
+- **Why it helps**: This book provides a foundational overview of HCI principles suitable for introductory study.
 
 ---
 
 **2. Interaction Design: Beyond Human-Computer Interaction**
 - **Author**: Yvonne Rogers
 - **Location**: Ref. 004.019 R6311
-- **Why it helps**: Offers a comprehensive guide on designing interactive products that support the way people communicate and interact.
+- **Why it helps**: It covers the broader scope of interaction design, focusing on how to create effective user experiences.
 
 ---
 
 **3. Human-Computer Interaction: An Empirical Research Perspective**
 - **Author**: I. Scott Mackenzie
 - **Location**: Ref. 0040.019 M992
-- **Why it helps**: Focuses on the scientific and empirical methods used to evaluate and research HCI systems.
+- **Why it helps**: This text is excellent for understanding the scientific and empirical methods used to evaluate HCI systems.
 
 ---
 
 **4. Human-Centered AI**
 - **Author**: Ben Shneiderman
 - **Location**: Ref. 006.3 Sh699
-- **Why it helps**: Explores the intersection of AI and HCI, focusing on how to design systems that keep humans in control.
+- **Why it helps**: It explores the intersection of AI and HCI, focusing on how to design intelligent systems that remain under human control.
 
 ---
 
 **5. Force estimation and control in human-robot interaction**
 - **Author**: Adriano Scibilia
 - **Location**: E-Book (online)
-- **Why it helps**: Covers specialized technical aspects of physical interaction between humans and robotic systems.","Relevant CCS library books:
+- **Why it helps**: This resource focuses on the specialized technical aspects of physical interaction between humans and robotic systems.
+
+Please let me know if you need help locating these in the library or if you have questions about specific HCI concepts!","Relevant CCS library books:
 
 Title: Human-Computer Interaction: An Empirical Research Perspective
 Author: I. Scott Mackenzie
@@ -605,43 +603,38 @@ Author: Ben Shneiderman
 Publisher: Oxford University Press
 Courses: CC-HC131 Human Computer Interaction
 Location: Ref. 006.3 Sh699
-Status: Available (1 copies)",0.5882352941176471,0.8850686602301144,0.0,1.0
-discrete mathematics for computer science,"['Title: Practical Discrete Mathematics: Discover math principles that fuel algorithms for computer science and machine learning with Python\nAuthor: Ryan T. White, and Archana Tikayat Ray\nPublisher: Packt Publishing\nCourses: CC-DISCRET12 Discrete Structures 1, CC-DISCRET21 Discrete Structures 2\nLocation: Ref. 510 W5821\nStatus: Available (1 copies)', 'Title: Discrete Mathematics for Computer Science\nAuthor: Pomde N.P.\nPublisher: Arcler Press\nCourses: CC-DISCRET12 Discrete Structures 1, CC-DISCRET21 Discrete Structures 2\nLocation: Ref. 510 D6315\nStatus: Available (1 copies)', 'Title: Introduction to discrete mathematics : for computer science, information technology, and information systems\nAuthor: Winston S. Sirug\nPublisher: Mindshapers Co., Inc.\nCourses: CC-DISCRET12 Discrete Structures 1, CC-DISCRET21 Discrete Structures 2\nLocation: Fil. 510 Si79\nStatus: Available (1 copies)', 'Title: Discrete mathematics\nPublisher: 3G E-Learning\nEdition: 3rd Edition\nCourses: CC-DISCRET12 Discrete Structures 1, CC-DISCRET21 Discrete Structures 2\nLocation: Ref. 510.5 D6315\nStatus: Available (1 copies)', 'Title: Elements of digital gemoetry, mathematical morphology, and discrete optimization\nAuthor: Kiselman Christer Oscar\nPublisher: World Scientific Publishing Co. Pte. Ltd.\nCourses: CC-DISCRET12 Discrete Structures 1, CC-DISCRET21 Discrete Structures 2\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I can definitely help you find resources for your Discrete Mathematics subjects. Here are the books available in our library:
+Status: Available (1 copies)",0.5238095238095238,0.8990442961379026,0.0,1.0
+discrete mathematics for computer science,"['Title: Practical Discrete Mathematics: Discover math principles that fuel algorithms for computer science and machine learning with Python\nAuthor: Ryan T. White, and Archana Tikayat Ray\nPublisher: Packt Publishing\nCourses: CC-DISCRET12 Discrete Structures 1, CC-DISCRET21 Discrete Structures 2\nLocation: Ref. 510 W5821\nStatus: Available (1 copies)', 'Title: Discrete Mathematics for Computer Science\nAuthor: Pomde N.P.\nPublisher: Arcler Press\nCourses: CC-DISCRET12 Discrete Structures 1, CC-DISCRET21 Discrete Structures 2\nLocation: Ref. 510 D6315\nStatus: Available (1 copies)', 'Title: Introduction to discrete mathematics : for computer science, information technology, and information systems\nAuthor: Winston S. Sirug\nPublisher: Mindshapers Co., Inc.\nCourses: CC-DISCRET12 Discrete Structures 1, CC-DISCRET21 Discrete Structures 2\nLocation: Fil. 510 Si79\nStatus: Available (1 copies)', 'Title: Discrete mathematics\nPublisher: 3G E-Learning\nEdition: 3rd Edition\nCourses: CC-DISCRET12 Discrete Structures 1, CC-DISCRET21 Discrete Structures 2\nLocation: Ref. 510.5 D6315\nStatus: Available (1 copies)', 'Title: Elements of digital gemoetry, mathematical morphology, and discrete optimization\nAuthor: Kiselman Christer Oscar\nPublisher: World Scientific Publishing Co. Pte. Ltd.\nCourses: CC-DISCRET12 Discrete Structures 1, CC-DISCRET21 Discrete Structures 2\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Certainly! We have several excellent resources available in the library that cover Discrete Mathematics specifically tailored for computer science. Here are the most relevant titles from our collection:
 
 ### Recommended Books:
 
 **1. Practical Discrete Mathematics: Discover math principles that fuel algorithms for computer science and machine learning with Python**
 - **Author**: Ryan T. White, and Archana Tikayat Ray
 - **Location**: Ref. 510 W5821
-- **Why it helps**: It bridges the gap between theory and practice by showing how math principles fuel algorithms and machine learning using Python.
+- **Why it helps**: It provides a hands-on approach by connecting mathematical principles directly to algorithms and Python programming.
 
 ---
 
 **2. Discrete Mathematics for Computer Science**
 - **Author**: Pomde N.P.
 - **Location**: Ref. 510 D6315
-- **Why it helps**: It provides a focused approach to discrete math concepts specifically tailored for computer science applications.
+- **Why it helps**: This text is specifically curated to cover the core mathematical foundations required for computer science curricula.
 
 ---
 
 **3. Introduction to discrete mathematics : for computer science, information technology, and information systems**
 - **Author**: Winston S. Sirug
 - **Location**: Fil. 510 Si79
-- **Why it helps**: This is a great introductory text that covers foundational topics for IT and information systems students.
+- **Why it helps**: This is a great introductory resource that bridges the gap between discrete math and its practical applications in IT and information systems.
 
 ---
 
 **4. Discrete mathematics**
 - **Author**: 3G E-Learning
 - **Location**: Ref. 510.5 D6315
-- **Why it helps**: This 3rd edition offers a comprehensive overview of discrete structures essential for your coursework.
+- **Why it helps**: This provides a comprehensive overview of discrete structures, which is essential for understanding logic and set theory in computing.
 
----
-
-**5. Elements of digital gemoetry, mathematical morphology, and discrete optimization**
-- **Author**: Kiselman Christer Oscar
-- **Location**: E-Book (online)
-- **Why it helps**: This is a useful resource if you want to explore more advanced topics like discrete optimization and digital geometry.","Relevant CCS library books:
+Please let me know if you would like to know more about a specific concept within these books, or if you need help locating them in the library!","Relevant CCS library books:
 
 Title: Discrete Mathematics: An Open Introduction
 Author: Oscar Levin
@@ -677,43 +670,43 @@ Author: Ryan T. White, and Archana Tikayat Ray
 Publisher: Packt Publishing
 Courses: CC-DISCRET12 Discrete Structures 1, CC-DISCRET21 Discrete Structures 2
 Location: Ref. 510 W5821
-Status: Available (1 copies)",0.7272727272727273,0.7331694092840731,0.0,0.8333333333333334
-books for Software Engineering,"['Title: Modern software engineering guidebook: practical solutions to efficient and economical software management\nAuthor: Shakti Kundu\nPublisher: BPB Publications\nEdition: 1st Edition\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Software Engineering for Internet Applications\nAuthor: Henry Knox\nPublisher: Vintage Press, Ltd.\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: Ref. 005.1 K77\nStatus: Available (1 copies)', 'Title: Essentials of Software Engineering\nAuthor: Frank Tsui, Orlando Karam, Barbara Bernal\nPublisher: Jones & Bartlett Learning\nEdition: 5th Edition\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: Ref. 005.1 T7894\nStatus: Available (1 copies)', 'Title: Modern Software Engineering: Doing What Works to Build Better Software Faster\nAuthor: David Farley\nPublisher: Pearson Education Inc.\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: Ref. 005.1 F2291\nStatus: Available (1 copies)', 'Title: Hands-on software engineering with Python: move beyond basic programming to design, maintain, and deploy extensible Python systems\nAuthor: Brian Allbee\nPublisher: Packt Publishing\nEdition: 2nd Edition\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I can certainly help you find resources for your Software Engineering course. Here are the books available in our library:
+Status: Available (1 copies)",0.3125,0.8498303453331212,0.0,0.8333333333333334
+books for Software Engineering,"['Title: Modern software engineering guidebook: practical solutions to efficient and economical software management\nAuthor: Shakti Kundu\nPublisher: BPB Publications\nEdition: 1st Edition\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Software Engineering for Internet Applications\nAuthor: Henry Knox\nPublisher: Vintage Press, Ltd.\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: Ref. 005.1 K77\nStatus: Available (1 copies)', 'Title: Essentials of Software Engineering\nAuthor: Frank Tsui, Orlando Karam, Barbara Bernal\nPublisher: Jones & Bartlett Learning\nEdition: 5th Edition\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: Ref. 005.1 T7894\nStatus: Available (1 copies)', 'Title: Modern Software Engineering: Doing What Works to Build Better Software Faster\nAuthor: David Farley\nPublisher: Pearson Education Inc.\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: Ref. 005.1 F2291\nStatus: Available (1 copies)', 'Title: Hands-on software engineering with Python: move beyond basic programming to design, maintain, and deploy extensible Python systems\nAuthor: Brian Allbee\nPublisher: Packt Publishing\nEdition: 2nd Edition\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I am Libraria, your CCS library assistant. I would be happy to help you find resources for your Software Engineering studies. Here are the relevant books available in our library:
 
 ### Recommended Books:
 
 **1. Modern software engineering guidebook: practical solutions to efficient and economical software management**
 - **Author**: Shakti Kundu
 - **Location**: E-Book (online)
-- **Why it helps**: It provides practical strategies for managing software projects efficiently and economically.
+- **Why it helps**: It provides practical, real-world solutions for managing software projects efficiently.
 
 ---
 
 **2. Software Engineering for Internet Applications**
 - **Author**: Henry Knox
 - **Location**: Ref. 005.1 K77
-- **Why it helps**: This book focuses on the specific challenges and methodologies involved in building software for internet-based systems.
+- **Why it helps**: This book focuses on the specific challenges and architectures involved in developing software for the internet.
 
 ---
 
 **3. Essentials of Software Engineering**
 - **Author**: Frank Tsui, Orlando Karam, Barbara Bernal
 - **Location**: Ref. 005.1 T7894
-- **Why it helps**: It covers the fundamental concepts and life cycle models necessary for understanding software development.
+- **Why it helps**: It covers the fundamental concepts and life cycle phases essential for any software engineering student.
 
 ---
 
 **4. Modern Software Engineering: Doing What Works to Build Better Software Faster**
 - **Author**: David Farley
 - **Location**: Ref. 005.1 F2291
-- **Why it helps**: It emphasizes modern approaches and techniques to improve the speed and quality of software delivery.
+- **Why it helps**: It offers a modern perspective on engineering practices to improve both the speed and quality of software development.
 
 ---
 
 **5. Hands-on software engineering with Python: move beyond basic programming to design, maintain, and deploy extensible Python systems**
 - **Author**: Brian Allbee
 - **Location**: E-Book (online)
-- **Why it helps**: It is ideal if you want to apply software engineering principles specifically within a Python development environment.","Relevant CCS library books:
+- **Why it helps**: This is an excellent choice if you want to apply software engineering principles specifically using the Python language.","Relevant CCS library books:
 
 Title: Platform engineering and security: security and compliance integration in software development lifecycle using platform engineering
 Author: Kuldeep Singh Tomar
@@ -772,38 +765,36 @@ Author: David Farley
 Publisher: Pearson Education Inc.
 Courses: CS-SOFTENG31 Software Engineering 1
 Location: Ref. 005.1 F2291
-Status: Available (1 copies)",0.7058823529411765,0.883046640528061,0.0,0.5555555555555556
-how to write a thesis,"['Title: How to Structure a Thesis, Report or Paper: A Guide for Students\nAuthor: Robert P. Ormrod\nPublisher: Routledge\nEdition: 1st Edition\nCourses: CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2\nLocation: Ref. 808.0663 Or59\nStatus: Available (1 copies)', 'Title: Research and Thesis Writing: With Tips in Oral Presentation\nAuthor: Juliet Cui-Lagrimas and Kim Joshua Cui Lagrimas\nPublisher: Mindshapers Co., Inc.\nCourses: CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2\nLocation: Fil. 001.42 L138\nStatus: Available (1 copies)', 'Title: How to write a research paper : a handbook for international students\nAuthor: Barjesteh Hamed, Azizmohammadi Fereshteh, and Heidarzadi Mohamad\nPublisher: Society Publishing\nCourses: CC-TWRITE21 Technical Writing & Presentation Skills in IT, CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Research and Statistics with Thesis and Dissertation Writing\nAuthor: Dr. Mariano M. Ariola\nPublisher: Unlimited Books Library Services & Publishing Inc.\nEdition: Revised Edition\nCourses: CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2\nLocation: Fil. 001.42 Ar43\nStatus: Available (1 copies)', 'Title: Outcomes-Based Practical Guide To Thesis And Capstone Project Writing In Computing\nAuthor: Charlemagne Garcia Laviña\nPublisher: Mindshapers Co., Inc.\nCourses: CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2\nLocation: Fil. 658.404 L394\nStatus: Available (1 copies)']","Writing a thesis is a major milestone in your academic journey, especially in the College of Computer Studies. It requires a systematic approach to ensure your research is rigorous and well-documented. Here is a breakdown of how to approach the process:
+Status: Available (1 copies)",0.6111111111111112,0.9098565820519766,0.0,0.5555555555555556
+how to write a thesis or research paper,"['Title: How to write a research paper : a handbook for international students\nAuthor: Barjesteh Hamed, Azizmohammadi Fereshteh, and Heidarzadi Mohamad\nPublisher: Society Publishing\nCourses: CC-TWRITE21 Technical Writing & Presentation Skills in IT, CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: How to Structure a Thesis, Report or Paper: A Guide for Students\nAuthor: Robert P. Ormrod\nPublisher: Routledge\nEdition: 1st Edition\nCourses: CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2\nLocation: Ref. 808.0663 Or59\nStatus: Available (1 copies)', 'Title: Research and Thesis Writing: With Tips in Oral Presentation\nAuthor: Juliet Cui-Lagrimas and Kim Joshua Cui Lagrimas\nPublisher: Mindshapers Co., Inc.\nCourses: CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2\nLocation: Fil. 001.42 L138\nStatus: Available (1 copies)', 'Title: How to Design and Evaluate Research in Education\nAuthor: Helen H. Hyun, Jack R. Fraenkel, and Norman Wallen\nPublisher: McGraw Hill LLC\nCourses: CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2\nLocation: Ref. 370.72 H999\nStatus: Available (1 copies)', 'Title: Research and Statistics with Thesis and Dissertation Writing\nAuthor: Dr. Mariano M. Ariola\nPublisher: Unlimited Books Library Services & Publishing Inc.\nEdition: Revised Edition\nCourses: CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2\nLocation: Fil. 001.42 Ar43\nStatus: Available (1 copies)']","Writing a thesis or research paper is a systematic process that involves several key stages to ensure your work is academic, coherent, and well-supported. Here is a breakdown of the general process:
 
-### 1. Identify Your Research Problem
-Before you start writing, you need a clear, focused problem statement. In computing, this often involves identifying a gap in existing technology, a performance issue, or a need for a new system or application. Your problem should be specific, measurable, and relevant to your field.
+### 1. Choosing and Refining Your Topic
+*   **Identify a Gap:** Look for areas in your field (e.g., software engineering, data science, or cybersecurity) where existing research is limited or where a new problem has emerged.
+*   **Narrow the Scope:** A common mistake is choosing a topic that is too broad. Focus on a specific problem statement that you can realistically address within your timeframe.
 
-### 2. Conduct a Literature Review
-You must survey existing studies to understand what has already been done. This helps you avoid ""reinventing the wheel"" and allows you to justify why your specific approach or solution is necessary. Focus on recent journals, conference proceedings, and established textbooks.
+### 2. Literature Review
+*   **Gather Sources:** Use academic databases to find peer-reviewed journals, conference proceedings, and reputable technical reports.
+*   **Synthesize, Don't Just Summarize:** Group your sources by themes or methodologies. Explain how different authors agree or disagree, and identify how your research fits into the current landscape.
 
-### 3. Define Your Methodology
-This is the ""how"" of your thesis. You need to explain the tools, frameworks, and algorithms you will use to solve the problem.
-*   **For Software Development:** Detail your System Development Life Cycle (SDLC) model (e.g., Agile, Waterfall, or Scrum).
-*   **For Data Science/Analytics:** Explain your data collection, preprocessing, and the models or algorithms used for analysis.
-*   **For Networking/Security:** Describe your testbed environment, simulation tools, and evaluation metrics.
+### 3. Methodology
+*   **Define Your Approach:** Are you using a quantitative approach (e.g., performance testing, statistical analysis of data) or a qualitative approach (e.g., case studies, interviews with industry experts)?
+*   **Justification:** Explain why your chosen methods are the most effective for answering your research questions.
 
-### 4. Implementation and Testing
-Once your design is set, you proceed to the development phase. Crucially, you must document your testing process. Whether it is unit testing, integration testing, or user acceptance testing (UAT), your thesis needs to prove that your solution actually works and meets the requirements you set out in the beginning.
+### 4. Structuring Your Paper
+Most technical theses follow a standard structure:
+*   **Introduction:** State the problem, your objectives, and the significance of the study.
+*   **Related Work:** Discuss existing solutions or theories.
+*   **System Design/Methodology:** Detail the architecture, algorithms, or experimental setup.
+*   **Results and Discussion:** Present your findings using clear visualizations (charts, tables) and interpret what those results mean in the context of your initial problem.
+*   **Conclusion:** Summarize your contributions and suggest areas for future work.
 
-### 5. Analysis and Discussion
-Don't just present your results; interpret them. Compare your findings with the literature you reviewed earlier. Did your algorithm perform better than existing ones? Did your system improve efficiency? Explain the ""why"" behind your results.
-
-### 6. Structuring the Document
-A standard thesis usually follows this structure:
-*   **Introduction:** Background, problem statement, and objectives.
-*   **Review of Related Literature (RRL):** Synthesis of existing knowledge.
-*   **Methodology:** Technical design and development process.
-*   **Results and Discussion:** Presentation of data and analysis.
-*   **Conclusion and Recommendations:** Summary of findings and suggestions for future work.
+### 5. Writing and Iteration
+*   **Drafting:** Don't aim for perfection in the first draft. Focus on getting your arguments and data organized.
+*   **Refining:** Pay close attention to your technical writing style—keep it objective, formal, and concise. Ensure that all citations follow the required format (e.g., IEEE or APA).
 
 ***
 
-If you would like to see specific resources available in our library to help you with the writing and formatting process, please let me know!","Relevant CCS library books:
+If you would like to see our available resources to help you with the writing and formatting process, please let me know and I would be happy to recommend some books from our library collection!","Relevant CCS library books:
 
 Title: Research and Statistics with Thesis and Dissertation Writing
 Author: Dr. Mariano M. Ariola
@@ -840,43 +831,45 @@ Author: Barjesteh Hamed, Azizmohammadi Fereshteh, and Heidarzadi Mohamad
 Publisher: Society Publishing
 Courses: CC-TWRITE21 Technical Writing & Presentation Skills in IT, CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2
 Location: E-Book (online)
-Status: Available (1 copies)",0.0,0.8019216020676568,0.19999999998,1.0
-calculus books,"['Title: Calculus: early transcendentals (metric version)\nAuthor: James Stewart, Daniel Clegg and Saleem Watson\nPublisher: Cengage Learning, Inc.\nCourses: CS-INTCALC22 Integral Calculus\nLocation: Ref. 515 St491\nStatus: Available (1 copies)', 'Title: Basic Calculus\nAuthor: Ma. Felisa A. Molina (and two others)\nPublisher: Unlimited Books Library Services & Publishing Inc.\nCourses: CS-INTCALC22 Integral Calculus\nLocation: Fil. 515 M7332\nStatus: Available (1 copies)', ""Title: Thomas' calculus : early transcendental\nAuthor: George B. Thomas [and five others]\nPublisher: Pearson Education Limited\nEdition: 15th Edition\nCourses: CS-INTCALC22 Integral Calculus\nLocation: Ref. 515 T3631\nStatus: Available (1 copies)"", 'Title: G.Calculus: formulations and solutions with Python\nAuthor: G.R. Liu\nPublisher: World Scientific Publishing Co. Pte. Ltd.\nCourses: CS-DIFFCAL21 Differential Calculus, CS-INTCALC22 Integral Calculus\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Stieltjes Differential Calculus with Applications\nAuthor: Svetlin G. Georgiev and Sanket Tikare\nPublisher: World Scientific Publishing Co. Pte. Ltd.\nCourses: CS-DIFFCAL21 Differential Calculus\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I can certainly help you find resources for your Calculus subjects. Here are the books available in our library:
+Status: Available (1 copies)",0.0,0.8614571289601365,0.9999999999,0.8333333333333334
+calculus books,"['Title: Calculus: early transcendentals (metric version)\nAuthor: James Stewart, Daniel Clegg and Saleem Watson\nPublisher: Cengage Learning, Inc.\nCourses: CS-INTCALC22 Integral Calculus\nLocation: Ref. 515 St491\nStatus: Available (1 copies)', 'Title: Basic Calculus\nAuthor: Ma. Felisa A. Molina (and two others)\nPublisher: Unlimited Books Library Services & Publishing Inc.\nCourses: CS-INTCALC22 Integral Calculus\nLocation: Fil. 515 M7332\nStatus: Available (1 copies)', ""Title: Thomas' calculus : early transcendental\nAuthor: George B. Thomas [and five others]\nPublisher: Pearson Education Limited\nEdition: 15th Edition\nCourses: CS-INTCALC22 Integral Calculus\nLocation: Ref. 515 T3631\nStatus: Available (1 copies)"", 'Title: G.Calculus: formulations and solutions with Python\nAuthor: G.R. Liu\nPublisher: World Scientific Publishing Co. Pte. Ltd.\nCourses: CS-DIFFCAL21 Differential Calculus, CS-INTCALC22 Integral Calculus\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Stieltjes Differential Calculus with Applications\nAuthor: Svetlin G. Georgiev and Sanket Tikare\nPublisher: World Scientific Publishing Co. Pte. Ltd.\nCourses: CS-DIFFCAL21 Differential Calculus\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I am Libraria, your CCS library assistant. I would be happy to help you find resources for your calculus studies. Here are the available library holdings that match your request:
 
 ### Recommended Books:
 
 **1. Calculus: early transcendentals (metric version)**
 - **Author**: James Stewart, Daniel Clegg and Saleem Watson
 - **Location**: Ref. 515 St491
-- **Why it helps**: This is a comprehensive textbook widely used for mastering integral calculus concepts.
+- **Why it helps**: This is a comprehensive textbook widely used for covering both differential and integral calculus concepts.
 
 ---
 
 **2. Basic Calculus**
 - **Author**: Ma. Felisa A. Molina (and two others)
 - **Location**: Fil. 515 M7332
-- **Why it helps**: This book provides a foundational approach suitable for students starting their calculus journey.
+- **Why it helps**: This book provides a foundational approach to understanding calculus principles.
 
 ---
 
 **3. Thomas' calculus : early transcendental**
 - **Author**: George B. Thomas [and five others]
 - **Location**: Ref. 515 T3631
-- **Why it helps**: A classic reference that offers in-depth explanations and a wide variety of practice problems.
+- **Why it helps**: A standard reference text that offers rigorous explanations and a wide variety of practice problems.
 
 ---
 
 **4. G.Calculus: formulations and solutions with Python**
 - **Author**: G.R. Liu
 - **Location**: E-Book (online)
-- **Why it helps**: This is perfect if you want to bridge mathematical theory with programming by using Python to solve calculus problems.
+- **Why it helps**: This is an excellent resource if you want to bridge mathematical theory with practical programming using Python.
 
 ---
 
 **5. Stieltjes Differential Calculus with Applications**
 - **Author**: Svetlin G. Georgiev and Sanket Tikare
 - **Location**: E-Book (online)
-- **Why it helps**: This provides advanced insights into differential calculus and its practical applications.","Relevant CCS library books:
+- **Why it helps**: This text focuses on advanced differential calculus concepts and their specific applications.
+
+Please let me know if you need help finding these in the library or if you have any other questions!","Relevant CCS library books:
 
 Title: Basic Calculus
 Author: Ma. Felisa A. Molina (and two others)
@@ -919,43 +912,47 @@ Author: Edited by Olga Moreira
 Publisher: Arcler Press
 Courses: CS-DIFFCAL21 Differential Calculus
 Location: E-Book (online)
-Status: Available (1 copies)",0.7058823529411765,0.8618928773546806,0.0,0.7142857142857143
-computer networks and data communication,"['Title: Data communication and networking : understanding network architecture, design, and management\nAuthor: Singh Brahampal\nPublisher: BPB Publications\nCourses: CC-DATACOM22 Data Communications\nLocation: E-Book (online)\nStatus: Available (1 copies)', ""Title: Data Communication and Computer Networks: A Business User's Approach\nAuthor: Jill West\nPublisher: Cengage Learning\nEdition: 9th Edition\nCourses: CC-DATACOM22 Data Communications\nLocation: Ref. 001.64404 W5201\nStatus: Available (1 copies)"", 'Title: Data and Computer Communications\nAuthor: Nastaran Nazar Zadeh\nPublisher: Toronto Academic Press\nCourses: CC-DATACOM22 Data Communications\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: ISE Data Communications and Networking with TCP/IP Protocol Suite\nAuthor: Behrouz A. Forouzan\nPublisher: McGraw Hill\nEdition: 6th Edition\nCourses: CC-DATACOM22 Data Communications\nLocation: Ref. 004.6 F769\nStatus: Available (1 copies)', 'Title: Fundamentals of Digital Communication Systems\nAuthor: Tolga M. Duman\nPublisher: Cambridge University Press\nCourses: CC-DATACOM22 Data Communications\nLocation: Ref. 004.6 D89\nStatus: Available (1 copies)']","Hello! I'm Libraria, your CCS library assistant. I can certainly help you find resources regarding computer networks and data communication. Here are the available materials in our library:
+Status: Available (1 copies)",0.5263157894736842,0.7809026303737898,0.0,0.7142857142857143
+computer networks and data communication,"['Title: Data communication and networking : understanding network architecture, design, and management\nAuthor: Singh Brahampal\nPublisher: BPB Publications\nCourses: CC-DATACOM22 Data Communications\nLocation: E-Book (online)\nStatus: Available (1 copies)', ""Title: Data Communication and Computer Networks: A Business User's Approach\nAuthor: Jill West\nPublisher: Cengage Learning\nEdition: 9th Edition\nCourses: CC-DATACOM22 Data Communications\nLocation: Ref. 001.64404 W5201\nStatus: Available (1 copies)"", 'Title: Data and Computer Communications\nAuthor: Nastaran Nazar Zadeh\nPublisher: Toronto Academic Press\nCourses: CC-DATACOM22 Data Communications\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: ISE Data Communications and Networking with TCP/IP Protocol Suite\nAuthor: Behrouz A. Forouzan\nPublisher: McGraw Hill\nEdition: 6th Edition\nCourses: CC-DATACOM22 Data Communications\nLocation: Ref. 004.6 F769\nStatus: Available (1 copies)', 'Title: Fundamentals of Digital Communication Systems\nAuthor: Tolga M. Duman\nPublisher: Cambridge University Press\nCourses: CC-DATACOM22 Data Communications\nLocation: Ref. 004.6 D89\nStatus: Available (1 copies)']","Hello! I am Libraria, your intelligent AI library assistant for the College of Computer Studies. I would be happy to help you find resources for your study of computer networks and data communication.
+
+Here are the relevant books available in our library:
 
 ### Recommended Books:
 
 **1. Data communication and networking : understanding network architecture, design, and management**
 - **Author**: Singh Brahampal
 - **Location**: E-Book (online)
-- **Why it helps**: It provides a comprehensive overview of network architecture and design principles.
+- **Why it helps**: It provides a comprehensive overview of network architecture and design principles essential for understanding data communication.
 
 ---
 
 **2. Data Communication and Computer Networks: A Business User's Approach**
 - **Author**: Jill West
 - **Location**: Ref. 001.64404 W5201
-- **Why it helps**: It offers a practical perspective on how data communication is applied in business environments.
+- **Why it helps**: This text offers a practical perspective on how computer networks function within a business environment.
 
 ---
 
 **3. Data and Computer Communications**
 - **Author**: Nastaran Nazar Zadeh
 - **Location**: E-Book (online)
-- **Why it helps**: It covers the foundational concepts of how data is transmitted across computer networks.
+- **Why it helps**: It covers the foundational concepts of data transmission and communication protocols.
 
 ---
 
 **4. ISE Data Communications and Networking with TCP/IP Protocol Suite**
 - **Author**: Behrouz A. Forouzan
 - **Location**: Ref. 004.6 F769
-- **Why it helps**: This is a standard reference for understanding the TCP/IP protocol suite and networking layers.
+- **Why it helps**: This is a standard reference that provides an in-depth look at the TCP/IP protocol suite and networking standards.
 
 ---
 
 **5. Fundamentals of Digital Communication Systems**
 - **Author**: Tolga M. Duman
 - **Location**: Ref. 004.6 D89
-- **Why it helps**: It focuses on the underlying digital communication systems that power modern networks.","Relevant CCS library books:
+- **Why it helps**: It focuses on the underlying digital systems and signal processing techniques used in modern communication.
+
+Please let me know if you would like me to explain any specific concepts from these topics!","Relevant CCS library books:
 
 Title: Fundamentals of Digital Communication Systems
 Author: Tolga M. Duman
@@ -1008,19 +1005,38 @@ Publisher: Springer
 Edition: 2nd Edition
 Courses: CC-DATACOM22 Data Communications
 Location: Ref. 384.5 Sp324
-Status: Available (1 copies)",0.5882352941176471,0.8330558106207637,0.0,0.75
-object-oriented programming,"['Title: Deciphering object-oriented programming with C++ : a practical, in-depth guide to implementing object-oriented design principles to create robust code\nAuthor: Dorothy R. Kirk\nPublisher: Packt Publishing\nCourses: CS-OOPROG21 Object Oriented Programming\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Object Oriented Programming\nAuthor: Motopeda Oluyide\nPublisher: Toronto Academic Press\nCourses: CS-OOPROG21 Object Oriented Programming\nLocation: Ref. 005.13 O19\nStatus: Available (1 copies)', 'Title: Python Object-Oriented Programming: Build robust and maintainable object-oriented Python applications and libraries\nAuthor: Steven F. Lott, and Dusty Phillips\nPublisher: Packt Publishing, Limited\nEdition: 4th Edition\nCourses: CS-OOPROG21 Object Oriented Programming\nLocation: Ref. 005.133 L916\nStatus: Available (1 copies)', 'Title: Real-world implementation of C# design patterns : overcome daily programming challenges using elements of reusable object-oriented software\nAuthor: Bruce M. Van Horn II\nPublisher: Packt Publishing\nCourses: CS-OOPROG21 Object Oriented Programming\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Decoding JavaScript design patterns : build scalable applications with object-oriented programming and advanced pattern techniques\nAuthor: Rushabh Mulraj Shah\nPublisher: BPB Publications\nCourses: CS-OOPROG21 Object Oriented Programming\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Object-oriented programming (OOP) is a programming paradigm based on the concept of ""objects,"" which can contain data in the form of fields (often called attributes or properties) and code in the form of procedures (often called methods).
+Status: Available (1 copies)",0.5263157894736842,0.7753835621932622,0.0,0.75
+"object-oriented programming in C++, C#, or Python","['Title: Deciphering object-oriented programming with C++ : a practical, in-depth guide to implementing object-oriented design principles to create robust code\nAuthor: Dorothy R. Kirk\nPublisher: Packt Publishing\nCourses: CS-OOPROG21 Object Oriented Programming\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Python Object-Oriented Programming: Build robust and maintainable object-oriented Python applications and libraries\nAuthor: Steven F. Lott, and Dusty Phillips\nPublisher: Packt Publishing, Limited\nEdition: 4th Edition\nCourses: CS-OOPROG21 Object Oriented Programming\nLocation: Ref. 005.133 L916\nStatus: Available (1 copies)', 'Title: Real-world implementation of C# design patterns : overcome daily programming challenges using elements of reusable object-oriented software\nAuthor: Bruce M. Van Horn II\nPublisher: Packt Publishing\nCourses: CS-OOPROG21 Object Oriented Programming\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Object Oriented Programming\nAuthor: Motopeda Oluyide\nPublisher: Toronto Academic Press\nCourses: CS-OOPROG21 Object Oriented Programming\nLocation: Ref. 005.13 O19\nStatus: Available (1 copies)', 'Title: Python programming for students : explore python in multiple dimensions with project-oriented approach\nAuthor: Nidhi Grover Raheja\nPublisher: BPB Publications\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I would be happy to help you find resources for object-oriented programming. Based on our library holdings, here are the books available for C++, C#, and Python:
 
-The goal of OOP is to increase the modularity and reusability of code by organizing software design around data, or objects, rather than functions and logic. Here are the four fundamental pillars of OOP:
+### Recommended Books:
 
-1.  **Encapsulation**: This involves bundling the data (attributes) and the methods that operate on that data into a single unit or class. It also restricts direct access to some of an object's components, which is a means of preventing unintended interference and misuse of the data.
-2.  **Abstraction**: This concept focuses on hiding the complex implementation details and showing only the necessary features of an object. It helps reduce programming complexity and effort.
-3.  **Inheritance**: This allows a class (subclass) to derive properties and behavior from another class (superclass). It promotes code reusability by allowing you to create new classes based on existing ones.
-4.  **Polymorphism**: This allows objects to be treated as instances of their parent class rather than their actual class. It enables a single interface to represent different underlying forms (data types).
+**1. Deciphering object-oriented programming with C++ : a practical, in-depth guide to implementing object-oriented design principles to create robust code**
+- **Author**: Dorothy R. Kirk
+- **Location**: E-Book (online)
+- **Why it helps**: This book provides a practical, in-depth guide to implementing object-oriented design principles specifically for C++.
 
-By using these principles, developers can create systems that are easier to maintain, scale, and debug.
+---
 
-If you would like to see our available library holdings for this topic to help you with your studies, please let me know!","Relevant CCS library books:
+**2. Python Object-Oriented Programming: Build robust and maintainable object-oriented Python applications and libraries**
+- **Author**: Steven F. Lott, and Dusty Phillips
+- **Location**: Ref. 005.133 L916
+- **Why it helps**: This text focuses on building robust and maintainable object-oriented applications using Python.
+
+---
+
+**3. Real-world implementation of C# design patterns : overcome daily programming challenges using elements of reusable object-oriented software**
+- **Author**: Bruce M. Van Horn II
+- **Location**: E-Book (online)
+- **Why it helps**: This book helps you apply object-oriented software principles to solve daily programming challenges using C#.
+
+---
+
+**4. Object Oriented Programming**
+- **Author**: Motopeda Oluyide
+- **Location**: Ref. 005.13 O19
+- **Why it helps**: This is a foundational text covering general concepts of object-oriented programming.
+
+Let me know if you need help understanding any of these concepts or if you are looking for something else!","Relevant CCS library books:
 
 Title: Decoding JavaScript design patterns : build scalable applications with object-oriented programming and advanced pattern techniques
 Author: Rushabh Mulraj Shah
@@ -1056,88 +1072,43 @@ Publisher: Packt Publishing, Limited
 Edition: 4th Edition
 Courses: CS-OOPROG21 Object Oriented Programming
 Location: Ref. 005.133 L916
-Status: Available (1 copies)",0.045454545454545456,0.8377245139742263,0.0,1.0
-computer graphics,"['Title: Computer graphics with multimedia: basic and fundamental concepts\nAuthor: Kumhar Dharamdas, and Kumar Avanis\nPublisher: Arcler Press\nCourses: CS-GRAPHICS32 Graphics and Visual Computing\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Computer graphics\nAuthor: Zubair Hamza\nPublisher: Toronto Academic Press\nCourses: CS-GRAPHICS32 Graphics and Visual Computing\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Exploration of computer graphics\nAuthor: Edited by Adele Kuzmiakova\nPublisher: Arcler Press\nCourses: CS-GRAPHICS32 Graphics and Visual Computing\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Basic Computer Coding: Ruby\nPublisher: 3G E-learning\nEdition: 2nd Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: CCS/IT 005.1 B311\nStatus: Available (1 copies)', 'Title: Basic Computer Coding: HTML\nPublisher: 3G E-learning\nEdition: 2nd Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: CCS 005.7 B311\nStatus: Available (1 copies)']","Hello! I can certainly help you with resources for your Computer Graphics studies. Here are the books available in our library:
+Status: Available (1 copies)",0.7894736842105263,0.8800086760313558,0.249999999975,0.8333333333333334
+books on automata theory and theory of computation,"['Title: Aspects of computation and automata theory with applications\nAuthor: Edited by Noam Greenberg [and six others]\nPublisher: World Scientific\nCourses: CS-AUTOLAN32 Automata & Language Theory\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Theory of computation simplified : simulate real-world computing machines and problems with strong principles of computation\nAuthor: Dr. Varsha H. Patil [and three others]\nPublisher: BPB Publications\nCourses: CS-AUTOLAN32 Automata & Language Theory\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Introduction to Automata Theory, Languages, and Computation\nAuthor: Mauricio Alberto Ortega Ruiz\nCourses: CS-AUTOLAN32 Automata & Language Theory\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Automata : theory, trends, and applications\nAuthor: Alexander Meduna and Tomas Kozar\nPublisher: World Scientific\nCourses: CS-AUTOLAN32 Automata & Language Theory\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Programming language theory and formal methods\nAuthor: Zoran Gacovski\nPublisher: Arcler Press\nCourses: CS-AUTOLAN32 Automata & Language Theory\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Certainly! We have several excellent resources available in our library collection that cover Automata Theory and the Theory of Computation. Here are the relevant titles:
 
 ### Recommended Books:
 
-**1. Computer graphics with multimedia: basic and fundamental concepts**
-- **Author**: Kumhar Dharamdas, and Kumar Avanis
-- **Location**: E-Book (online)
-- **Why it helps**: This book provides a solid foundation on the core principles and fundamental concepts of computer graphics.
-
----
-
-**2. Computer graphics**
-- **Author**: Zubair Hamza
-- **Location**: E-Book (online)
-- **Why it helps**: This resource offers a comprehensive look at standard computer graphics techniques and theories.
-
----
-
-**3. Exploration of computer graphics**
-- **Author**: Edited by Adele Kuzmiakova
-- **Location**: E-Book (online)
-- **Why it helps**: It provides an exploratory approach to understanding various aspects of the field, useful for broadening your perspective.
-
----
-
-Let me know if you need help with any specific concepts or if there is anything else I can assist you with!","Relevant CCS library books:
-
-Title: Computer graphics
-Author: Zubair Hamza
-Publisher: Toronto Academic Press
-Courses: CS-GRAPHICS32 Graphics and Visual Computing
-Location: E-Book (online)
-Status: Available (1 copies)
-
-Title: Computer graphics with multimedia: basic and fundamental concepts
-Author: Kumhar Dharamdas, and Kumar Avanis
-Publisher: Arcler Press
-Courses: CS-GRAPHICS32 Graphics and Visual Computing
-Location: E-Book (online)
-Status: Available (1 copies)
-
-Title: Exploration of computer graphics
-Author: Edited by Adele Kuzmiakova
-Publisher: Arcler Press
-Courses: CS-GRAPHICS32 Graphics and Visual Computing
-Location: E-Book (online)
-Status: Available (1 copies)",0.6666666666666666,0.7751715622973471,,1.0
-automata theory,"['Title: Aspects of computation and automata theory with applications\nAuthor: Edited by Noam Greenberg [and six others]\nPublisher: World Scientific\nCourses: CS-AUTOLAN32 Automata & Language Theory\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Automata : theory, trends, and applications\nAuthor: Alexander Meduna and Tomas Kozar\nPublisher: World Scientific\nCourses: CS-AUTOLAN32 Automata & Language Theory\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Introduction to Automata Theory, Languages, and Computation\nAuthor: Mauricio Alberto Ortega Ruiz\nCourses: CS-AUTOLAN32 Automata & Language Theory\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Theory of computation simplified : simulate real-world computing machines and problems with strong principles of computation\nAuthor: Dr. Varsha H. Patil [and three others]\nPublisher: BPB Publications\nCourses: CS-AUTOLAN32 Automata & Language Theory\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Programming language theory and formal methods\nAuthor: Zoran Gacovski\nPublisher: Arcler Press\nCourses: CS-AUTOLAN32 Automata & Language Theory\nLocation: E-Book (online)\nStatus: Available (1 copies)']","### Recommended Books:
-
-**1. Aspects of computation and automata theory with applications**
-- **Author**: Edited by Noam Greenberg [and six others]
-- **Location**: E-Book (online)
-- **Why it helps**: This book provides a comprehensive look at the theoretical foundations of computation and their practical applications.
-
----
-
-**2. Automata : theory, trends, and applications**
-- **Author**: Alexander Meduna and Tomas Kozar
-- **Location**: E-Book (online)
-- **Why it helps**: It covers both fundamental theory and modern trends in the field, making it useful for understanding current developments.
-
----
-
-**3. Introduction to Automata Theory, Languages, and Computation**
-- **Author**: Mauricio Alberto Ortega Ruiz
-- **Location**: E-Book (online)
-- **Why it helps**: This is a great starting point for grasping the core concepts of formal languages and computational models.
-
----
-
-**4. Theory of computation simplified : simulate real-world computing machines and problems with strong principles of computation**
+**1. Theory of computation simplified : simulate real-world computing machines and problems with strong principles of computation**
 - **Author**: Dr. Varsha H. Patil [and three others]
 - **Location**: E-Book (online)
-- **Why it helps**: It breaks down complex principles of computation into more manageable, real-world examples.
+- **Why it helps**: This book provides a simplified approach to understanding complex computing machines and the fundamental principles of computation.
+
+---
+
+**2. Introduction to Automata Theory, Languages, and Computation**
+- **Author**: Mauricio Alberto Ortega Ruiz
+- **Location**: E-Book (online)
+- **Why it helps**: This is a foundational text that covers the essential concepts of formal languages, automata, and the theoretical limits of computation.
+
+---
+
+**3. Automata : theory, trends, and applications**
+- **Author**: Alexander Meduna and Tomas Kozar
+- **Location**: E-Book (online)
+- **Why it helps**: It explores both the theoretical underpinnings of automata and their modern trends and practical applications.
+
+---
+
+**4. Aspects of computation and automata theory with applications**
+- **Author**: Edited by Noam Greenberg [and six others]
+- **Location**: E-Book (online)
+- **Why it helps**: This collection offers a broad look at various aspects of computation and automata theory, including their real-world applications.
 
 ---
 
 **5. Programming language theory and formal methods**
 - **Author**: Zoran Gacovski
 - **Location**: E-Book (online)
-- **Why it helps**: This title connects automata theory to the design and analysis of programming languages through formal methods.","Relevant CCS library books:
+- **Why it helps**: This book bridges the gap between formal methods and the theoretical structures that govern programming languages.","Relevant CCS library books:
 
 Title: Aspects of computation and automata theory with applications
 Author: Edited by Noam Greenberg [and six others]
@@ -1164,261 +1135,96 @@ Title: Introduction to Automata Theory, Languages, and Computation
 Author: Mauricio Alberto Ortega Ruiz
 Courses: CS-AUTOLAN32 Automata & Language Theory
 Location: E-Book (online)
-Status: Available (1 copies)",0.625,0.7974082457198763,,
-technical writing,"['Title: Technical writing for software developers: enhance communication, improve collaboration, and leverage AI tools for software development\nAuthor: Chinchilla Chris\nPublisher: Packt Publishing Ltd.\nCourses: CC-TWRITE21 Technical Writing & Presentation Skills in IT\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Professional communication and technical writing skills: a short Guide\nAuthor: Punam Pandey and Vipin Kumar Pandey\nPublisher: NIPA\nCourses: CC-TWRITE21 Technical Writing & Presentation Skills in IT\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: How to write a research paper : a handbook for international students\nAuthor: Barjesteh Hamed, Azizmohammadi Fereshteh, and Heidarzadi Mohamad\nPublisher: Society Publishing\nCourses: CC-TWRITE21 Technical Writing & Presentation Skills in IT, CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Business communication\nAuthor: Rexcel Lagare\nPublisher: Toronto Academic Press\nCourses: CC-TWRITE21 Technical Writing & Presentation Skills in IT\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Research and Thesis Writing: With Tips in Oral Presentation\nAuthor: Juliet Cui-Lagrimas and Kim Joshua Cui Lagrimas\nPublisher: Mindshapers Co., Inc.\nCourses: CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2\nLocation: Fil. 001.42 L138\nStatus: Available (1 copies)']","Hello! I can certainly help you with resources for technical writing. Whether you are working on your CC-TWRITE21 requirements or preparing for your thesis, we have several materials available in our library.
+Status: Available (1 copies)",0.625,0.9454706434698185,0.0,0.8
+computer architecture and organization,"['Title: Modern computer architecture and organization : learn x86, ARM, and RISC-V architectures and the design of smartphones, PCs, and cloud servers\nAuthor: Jim Ledin\nPublisher: Packt Publishing Ltd.\nEdition: 2nd Edition\nCourses: CS-COMORG32 Comp. Organization & Assembly Lang.\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: High performance computer architecture\nAuthor: Edited by Vishnu Prasad\nPublisher: Random publications\nCourses: CS-COMORG32 Comp. Organization & Assembly Lang.\nLocation: Ref. 004.22 H5371\nStatus: Available (1 copies)', 'Title: Computer architecture with Python and ARM: learn how computers work, program your own, and explore assembly language on Raspberry Pi\nAuthor: Alan Clements\nPublisher: Packt Publishing\nEdition: 1st Edition\nCourses: CS-COMORG32 Comp. Organization & Assembly Lang.\nLocation: E-Book (online)\nStatus: Available (1 copies)', ""Title: Computer Systems & Architecture\nPublisher: 3G E-Learning\nEdition: 2nd Edition\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: Eng'rg 001.64 C738\nStatus: Available (1 copies)"", 'Title: Computer Systems: Digital Design, Fundamentals of Computer Architecture and ARM Assembly Language\nAuthor: Ata Elahi\nPublisher: Springer\nEdition: 2nd Edition\nCourses: CC-DIGILOG22 Digital Logic Design\nLocation: Ref. 621.39 EI121\nStatus: Available (1 copies)']","Certainly! I can help you with books on computer architecture and organization. Based on our current library holdings, here are the most relevant resources for your studies:
 
 ### Recommended Books:
 
-**1. Technical writing for software developers: enhance communication, improve collaboration, and leverage AI tools for software development**
-- **Author**: Chinchilla Chris
+**1. Modern computer architecture and organization : learn x86, ARM, and RISC-V architectures and the design of smartphones, PCs, and cloud servers**
+- **Author**: Jim Ledin
 - **Location**: E-Book (online)
-- **Why it helps**: This book is perfect for learning how to bridge the gap between complex code and clear documentation using modern AI tools.
+- **Why it helps**: This book provides a comprehensive look at modern processor architectures like x86, ARM, and RISC-V, making it excellent for understanding current hardware design.
 
 ---
 
-**2. Professional communication and technical writing skills: a short Guide**
-- **Author**: Punam Pandey and Vipin Kumar Pandey
+**2. High performance computer architecture**
+- **Author**: Edited by Vishnu Prasad
+- **Location**: Ref. 004.22 H5371
+- **Why it helps**: This resource focuses on the principles of high-performance systems, which is essential for advanced studies in computer organization.
+
+---
+
+**3. Computer architecture with Python and ARM: learn how computers work, program your own, and explore assembly language on Raspberry Pi**
+- **Author**: Alan Clements
 - **Location**: E-Book (online)
-- **Why it helps**: It provides a concise overview of essential communication techniques required in professional IT environments.
+- **Why it helps**: This is a great hands-on guide if you want to explore assembly language and computer architecture using the Raspberry Pi platform.
 
 ---
 
-**3. Business communication**
-- **Author**: Rexcel Lagare
-- **Location**: E-Book (online)
-- **Why it helps**: This resource covers the fundamentals of effective business correspondence, which is a key component of technical writing.
+**4. Computer Systems: Digital Design, Fundamentals of Computer Architecture and ARM Assembly Language**
+- **Author**: Ata Elahi
+- **Location**: Ref. 621.39 EI121
+- **Why it helps**: This book bridges the gap between digital logic design and computer architecture, providing a strong foundation for understanding how systems are built.","Relevant CCS library books:
 
----
-
-**4. How to write a research paper : a handbook for international students**
-- **Author**: Barjesteh Hamed, Azizmohammadi Fereshteh, and Heidarzadi Mohamad
-- **Location**: E-Book (online)
-- **Why it helps**: This is a great guide if you need help structuring your technical research papers for your thesis courses.
-
----
-
-**5. Research and Thesis Writing: With Tips in Oral Presentation**
-- **Author**: Juliet Cui-Lagrimas and Kim Joshua Cui Lagrimas
-- **Location**: Fil. 001.42 L138
-- **Why it helps**: This book is specifically tailored for students needing help with both the writing process and the oral defense of their thesis.","Relevant CCS library books:
-
-Title: Professional communication and technical writing skills: a short Guide
-Author: Punam Pandey and Vipin Kumar Pandey
-Publisher: NIPA
-Courses: CC-TWRITE21 Technical Writing & Presentation Skills in IT
-Location: E-Book (online)
-Status: Available (1 copies)
-
-Title: Technical writing for software developers: enhance communication, improve collaboration, and leverage AI tools for software development
-Author: Chinchilla Chris
-Publisher: Packt Publishing Ltd.
-Courses: CC-TWRITE21 Technical Writing & Presentation Skills in IT
-Location: E-Book (online)
-Status: Available (1 copies)",,,,
-do you have a book by Tanenbaum?,"['Title: Modern Operating System\nAuthor: Andrew S. Tanenbaum and Herbert Bos\nPublisher: Pearson Education\nEdition: 5th Edition\nCourses: CS-OPSYS41 Operating System\nLocation: Ref. 005.43 T155\nStatus: Available (1 copies)', 'Title: Professionals and careers in computer science and technology\nAuthor: Adele Kuzmiakova\nPublisher: Arcler Press\nCourses: CC-PRACT40 Practicum\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: A Common-Sense Guide to Data Structures and Algorithms in Python, Volume 1: Level Up Your Core Programming Skills\nAuthor: Jay Wengrow\nPublisher: The Pragmatic Programmers\nEdition: 1st Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: Ref. 005.73 W485\nStatus: Available (1 copies)', 'Title: Key dynamics in computer programming\nAuthor: Adele Kuzmiakova\nPublisher: Arcler Press\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Calculus: early transcendentals (metric version)\nAuthor: James Stewart, Daniel Clegg and Saleem Watson\nPublisher: Cengage Learning, Inc.\nCourses: CS-INTCALC22 Integral Calculus\nLocation: Ref. 515 St491\nStatus: Available (1 copies)']","Yes, we have a book by Andrew S. Tanenbaum in our library. Here are the details:
-
-### Recommended Books:
-
-**1. Modern Operating System**
-- **Author**: Andrew S. Tanenbaum and Herbert Bos
-- **Location**: Ref. 005.43 T155
-- **Why it helps**: This book provides a comprehensive overview of operating system concepts, which is essential for your CS-OPSYS41 course.","Relevant CCS library books:
-
-Title: Modern Operating System
-Author: Andrew S. Tanenbaum and Herbert Bos
-Publisher: Pearson Education
-Edition: 5th Edition
-Courses: CS-OPSYS41 Operating System
-Location: Ref. 005.43 T155
-Status: Available (1 copies)",,,,
-statistics and probability,"['Title: The application of probability theory\nAuthor: Edited by Olga Moreira\nPublisher: Arcler Press\nCourses: CC-QUAMETH22 Quantitative Methods w/ Prob. Stat.\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Probability, information, and physics : problems with quantum mechanics in the context of a novel probability theory\nAuthor: Paolo Rocchi\nPublisher: World Scientific\nCourses: CC-QUAMETH22 Quantitative Methods w/ Prob. Stat.\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Doing Statistical Analysis: A Student’s Guide to Quantitative Research\nAuthor: Christer Thrane\nPublisher: Routledge\nEdition: 1st Edition\nCourses: CC-QUAMETH22 Quantitative Methods w/ Prob. Stat.\nLocation: Ref. 519.5 T412\nStatus: Available (1 copies)', 'Title: Methods for the Analysis of Asymmetric Proximity Data (Behaviormetrics: Quantitative Approaches to Human Behavior)\nAuthor: Bove Giuseppe\nPublisher: Springer\nEdition: 1st Edition\nCourses: CC-QUAMETH22 Quantitative Methods w/ Prob. Stat.\nLocation: Ref. 519.5 B6698\nStatus: Available (1 copies)', 'Title: Quantitative Methodologies using Multi-Methods: Models for Social Science and Information Technology Research\nAuthor: Sergey Samoilenko, Kweku-Muata Osei-Bryson\nPublisher: Routledge\nEdition: 1st Edition\nCourses: CC-QUAMETH22 Quantitative Methods w/ Prob. Stat.\nLocation: Ref. 001.42 Sa46\nStatus: Available (1 copies)']","Hello! I can certainly help you with your inquiry regarding statistics and probability for your CC-QUAMETH22 course.
-
-### Recommended Books:
-
-**1. The application of probability theory**
-- **Author**: Edited by Olga Moreira
-- **Location**: E-Book (online)
-- **Why it helps**: This book provides a focused look at how probability theory is applied in various contexts.
-
----
-
-**2. Probability, information, and physics : problems with quantum mechanics in the context of a novel probability theory**
-- **Author**: Paolo Rocchi
-- **Location**: E-Book (online)
-- **Why it helps**: This resource explores advanced theoretical frameworks involving probability and information.
-
----
-
-**3. Doing Statistical Analysis: A Student’s Guide to Quantitative Research**
-- **Author**: Christer Thrane
-- **Location**: Ref. 519.5 T412
-- **Why it helps**: It serves as a practical guide for students conducting quantitative research and performing statistical analysis.
-
----
-
-**4. Methods for the Analysis of Asymmetric Proximity Data (Behaviormetrics: Quantitative Approaches to Human Behavior)**
-- **Author**: Bove Giuseppe
-- **Location**: Ref. 519.5 B6698
-- **Why it helps**: This book covers specialized quantitative methods for analyzing specific types of data.
-
----
-
-**5. Quantitative Methodologies using Multi-Methods: Models for Social Science and Information Technology Research**
-- **Author**: Sergey Samoilenko, Kweku-Muata Osei-Bryson
-- **Location**: Ref. 001.42 Sa46
-- **Why it helps**: It offers insights into using multi-method quantitative approaches, which is highly relevant for IT research.","Relevant CCS library books:
-
-Title: Research and Statistics with Thesis and Dissertation Writing
-Author: Dr. Mariano M. Ariola
-Publisher: Unlimited Books Library Services & Publishing Inc.
-Edition: Revised Edition
-Courses: CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2
-Location: Fil. 001.42 Ar43
-Status: Available (1 copies)
-
-Title: The application of probability theory
-Author: Edited by Olga Moreira
-Publisher: Arcler Press
-Courses: CC-QUAMETH22 Quantitative Methods w/ Prob. Stat.
-Location: E-Book (online)
-Status: Available (1 copies)
-
-Title: Doing Statistical Analysis: A Student’s Guide to Quantitative Research
-Author: Christer Thrane
-Publisher: Routledge
-Edition: 1st Edition
-Courses: CC-QUAMETH22 Quantitative Methods w/ Prob. Stat.
-Location: Ref. 519.5 T412
-Status: Available (1 copies)",,,,
-books for CC-COMPROG12,"['Title: Learn C programming from Scratch : A step-by-step methodology with problem solving approach\nAuthor: Mohammad Saleem Mir\nPublisher: BPB Publications\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Basic Computer Coding: HTML\nPublisher: 3G E-learning\nEdition: 2nd Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: CCS 005.7 B311\nStatus: Available (1 copies)', 'Title: Basic Computer Coding: SQL\nPublisher: 3G E-learning\nEdition: 2nd Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: CCS 005.75 B31 1\nStatus: Available (1 copies)', 'Title: Python for programmers\nAuthor: Oswald Campesato\nPublisher: Packt Publishing\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Readings from Programming with Python\nAuthor: Kyla McMullen, Elizabeth Matthews, and June Jamrich Parsons\nPublisher: Cengage Learning, Inc.\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: Ref. 005.133 M4599\nStatus: Available (1 copies)']","Hello! I can certainly help you with that. Since you are looking for resources for CC-COMPROG12, here are the available books in our library:
-
-### Recommended Books:
-
-**1. Learn C programming from Scratch : A step-by-step methodology with problem solving approach**
-- **Author**: Mohammad Saleem Mir
-- **Location**: E-Book (online)
-- **Why it helps**: This provides a structured, step-by-step approach to mastering C programming, which is essential for your coursework.
-
----
-
-**2. Python for programmers**
-- **Author**: Oswald Campesato
-- **Location**: E-Book (online)
-- **Why it helps**: This book is tailored for those who already have some programming background and want to dive deeper into Python development.
-
----
-
-**3. Readings from Programming with Python**
-- **Author**: Kyla McMullen, Elizabeth Matthews, and June Jamrich Parsons
-- **Location**: Ref. 005.133 M4599
-- **Why it helps**: This serves as a great reference material to reinforce your understanding of Python concepts and syntax.","Relevant CCS library books:
-
-Title: Learn C programming from Scratch : A step-by-step methodology with problem solving approach
-Author: Mohammad Saleem Mir
-Publisher: BPB Publications
-Courses: CC-COMPROG12 Computer Programming 2
-Location: E-Book (online)
-Status: Available (1 copies)
-
-Title: Python made easy: a first course in computer programming using Python
-Author: Kevin Wilson
-Publisher: Elluminet Press
-Courses: CC-COMPROG12 Computer Programming 2
-Location: E-Book (online)
-Status: Available (1 copies)
-
-Title: Key dynamics in computer programming
-Author: Adele Kuzmiakova
-Publisher: Arcler Press
-Courses: CC-COMPROG12 Computer Programming 2
-Location: E-Book (online)
-Status: Available (1 copies)
-
-Title: Solid Geometry with MATLAB Programming
-Author: Nita H. Shah
-Publisher: River Publishers
-Courses: CC-COMPROG12 Computer Programming 2
-Location: Educ. 516.23028 5536 Sh136
-Status: Available (1 copies)
-
-Title: Readings from Programming with Python
-Author: Kyla McMullen, Elizabeth Matthews, and June Jamrich Parsons
-Publisher: Cengage Learning, Inc.
-Courses: CC-COMPROG12 Computer Programming 2
-Location: Ref. 005.133 M4599
-Status: Available (1 copies)
-
-Title: Code: The Hidden Language of Computer Hardware and Software
-Author: Charles Petzold
-Publisher: Pearson Education
+Title: Computer Systems & Architecture
+Publisher: 3G E-Learning
 Edition: 2nd Edition
-Courses: CC-COMPROG12 Computer Programming 2
-Location: Ref. 005.72 P459
+Courses: CS-SOFTENG31 Software Engineering 1
+Location: Eng'rg 001.64 C738
 Status: Available (1 copies)
 
-Title: Practical Python Programming For Data Scientists
-Author: A. Suresh [and 2 others]
-Publisher: Arcler Press
-Courses: CC-COMPROG12 Computer Programming 2
-Location: CCS 005.133 Su77
+Title: Computer Systems: Digital Design, Fundamentals of Computer Architecture and ARM Assembly Language
+Author: Ata Elahi
+Publisher: Springer
+Edition: 2nd Edition
+Courses: CC-DIGILOG22 Digital Logic Design
+Location: Ref. 621.39 EI121
 Status: Available (1 copies)
 
-Title: Python for programmers
-Author: Oswald Campesato
+Title: Computer architecture with Python and ARM: learn how computers work, program your own, and explore assembly language on Raspberry Pi
+Author: Alan Clements
 Publisher: Packt Publishing
-Courses: CC-COMPROG12 Computer Programming 2
+Edition: 1st Edition
+Courses: CS-COMORG32 Comp. Organization & Assembly Lang.
 Location: E-Book (online)
 Status: Available (1 copies)
 
-Title: Programming techniques using python : have fun and play with basic & advanced core python
-Author: Saurabh Chandrakar and Nilesh Bhaskarrao Bahadure
-Courses: CC-COMPROG12 Computer Programming 2
+Title: Modern computer architecture and organization : learn x86, ARM, and RISC-V architectures and the design of smartphones, PCs, and cloud servers
+Author: Jim Ledin
+Publisher: Packt Publishing Ltd.
+Edition: 2nd Edition
+Courses: CS-COMORG32 Comp. Organization & Assembly Lang.
 Location: E-Book (online)
 Status: Available (1 copies)
 
-Title: Python : an introduction to programming
-Author: James R. Parker
-Publisher: Packt Publishing
-Edition: Second Edition
-Courses: CC-COMPROG12 Computer Programming 2
-Location: E-Book (online)
+Title: Computer Oganization
+Publisher: 3G E-Learning
+Edition: 3rd Edition
+Courses: CS-COMORG32 Comp. Organization & Assembly Lang.
+Location: CCS 621.381 C738
 Status: Available (1 copies)
 
-Title: Python programming for students : explore python in multiple dimensions with project-oriented approach
-Author: Nidhi Grover Raheja
-Publisher: BPB Publications
-Courses: CC-COMPROG12 Computer Programming 2
-Location: E-Book (online)
-Status: Available (1 copies)",,,,
-Java programming books,"['Title: Java programming exercises: volume two : java standard library\nAuthor: Christian Ullenboom\nPublisher: CRC Press\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: Ref. 005.133 Ul41\nStatus: Available (1 copies)', ""Title: Learning Java: An Introduction to Real-World Programming with Java\nAuthor: Marc Loy, Patrick Niemeyer, and Daniel Leuck\nPublisher: O'Reilly Media Inc.\nEdition: 6th Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: Ref. 005.133 L956\nStatus: Available (1 copies)"", 'Title: Practical Design Patterns for Java Developers: Hone Your Software Design Skills by Implementing Popular Design Patterns in Java\nAuthor: Miroslav Wengner and Bruno Souza\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CS-DAALGO22 Design and Analysis of Algorithms\nLocation: Ref. 005.133 W485\nStatus: Available (1 copies)', 'Title: Comprehensive Data structures and Algorithms in Java\nAuthor: Suresh Kumar Srivastava and Deepali Srivastava\nPublisher: BPB Publications\nEdition: 1st Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Decoding JavaScript design patterns : build scalable applications with object-oriented programming and advanced pattern techniques\nAuthor: Rushabh Mulraj Shah\nPublisher: BPB Publications\nCourses: CS-OOPROG21 Object Oriented Programming\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I can certainly help you find resources for Java programming. Here are the books available in our library collection that cover Java:
+Title: High performance computer architecture
+Author: Edited by Vishnu Prasad
+Publisher: Random publications
+Courses: CS-COMORG32 Comp. Organization & Assembly Lang.
+Location: Ref. 004.22 H5371
+Status: Available (1 copies)",0.5882352941176471,0.8477359259038229,0.0,0.8571428571428571
+how to learn Java programming,"[""Title: Learning Java: An Introduction to Real-World Programming with Java\nAuthor: Marc Loy, Patrick Niemeyer, and Daniel Leuck\nPublisher: O'Reilly Media Inc.\nEdition: 6th Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: Ref. 005.133 L956\nStatus: Available (1 copies)"", 'Title: Practical Design Patterns for Java Developers: Hone Your Software Design Skills by Implementing Popular Design Patterns in Java\nAuthor: Miroslav Wengner and Bruno Souza\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CS-DAALGO22 Design and Analysis of Algorithms\nLocation: Ref. 005.133 W485\nStatus: Available (1 copies)', 'Title: Java programming exercises: volume two : java standard library\nAuthor: Christian Ullenboom\nPublisher: CRC Press\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: Ref. 005.133 Ul41\nStatus: Available (1 copies)', 'Title: Comprehensive Data structures and Algorithms in Java\nAuthor: Suresh Kumar Srivastava and Deepali Srivastava\nPublisher: BPB Publications\nEdition: 1st Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Decoding JavaScript design patterns : build scalable applications with object-oriented programming and advanced pattern techniques\nAuthor: Rushabh Mulraj Shah\nPublisher: BPB Publications\nCourses: CS-OOPROG21 Object Oriented Programming\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I'm glad you're interested in learning Java programming. Let's dive into the resources available at the library to help you get started.
 
-### Recommended Books:
+From the library holdings, we have a few options that can guide you through Java programming:
 
-**1. Java programming exercises: volume two : java standard library**
-- **Author**: Christian Ullenboom
-- **Location**: Ref. 005.133 Ul41
-- **Why it helps**: This book provides hands-on exercises specifically focused on the Java standard library to improve your coding skills.
+1. **Learning Java: An Introduction to Real-World Programming with Java**
+   - **Author**: Marc Loy, Patrick Niemeyer, and Daniel Leuck
+   - **Location**: Ref. 005.133 L956
+   - **Why it helps**: This book provides a comprehensive introduction to Java, covering both the basics and real-world applications.
 
----
+2. **Java programming exercises: volume two : java standard library**
+   - **Author**: Christian Ullenboom
+   - **Location**: Ref. 005.133 Ul41
+   - **Why it helps**: This book focuses on practical exercises and the Java standard library, which can help you apply what you've learned in a hands-on manner.
 
-**2. Learning Java: An Introduction to Real-World Programming with Java**
-- **Author**: Marc Loy, Patrick Niemeyer, and Daniel Leuck
-- **Location**: Ref. 005.133 L956
-- **Why it helps**: This is an excellent introductory text for those starting their journey in real-world Java programming.
-
----
-
-**3. Practical Design Patterns for Java Developers: Hone Your Software Design Skills by Implementing Popular Design Patterns in Java**
-- **Author**: Miroslav Wengner and Bruno Souza
-- **Location**: Ref. 005.133 W485
-- **Why it helps**: This book helps you advance your software design skills by implementing popular design patterns using Java.
-
----
-
-**4. Comprehensive Data structures and Algorithms in Java**
-- **Author**: Suresh Kumar Srivastava and Deepali Srivastava
-- **Location**: E-Book (online)
-- **Why it helps**: This resource is essential for understanding how to implement data structures and algorithms effectively using Java.","Relevant CCS library books:
+Would you like more information on these books or help with accessing them?","Relevant CCS library books:
 
 Title: Comprehensive Data structures and Algorithms in Java
 Author: Suresh Kumar Srivastava and Deepali Srivastava
@@ -1449,19 +1255,459 @@ Publisher: O'Reilly Media Inc.
 Edition: 6th Edition
 Courses: CC-COMPROG11 Computer Programming 1
 Location: Ref. 005.133 L956
+Status: Available (1 copies)",0.5384615384615384,0.8510090339231634,0.94999999997625,1.0
+JavaScript and web development books,"['Title: Decoding JavaScript design patterns : build scalable applications with object-oriented programming and advanced pattern techniques\nAuthor: Rushabh Mulraj Shah\nPublisher: BPB Publications\nCourses: CS-OOPROG21 Object Oriented Programming\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Web engineering\nAuthor: Iqra Ameer\nPublisher: Toronto Academic Press\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Basic Computer Coding: JavaScript\nPublisher: 3G E-learning\nEdition: 2nd Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: CCS 006.7 B311\nStatus: Available (1 copies)', 'Title: Building End-to-End Apps with C# 11 and .NET 7: The complete guide to building web, desktop, and mobile apps\nAuthor: Arun Gupta\nPublisher: BPB Online\nEdition: English Edition\nCourses: CC-APPSDEV22 Applications Development & Emerging Technology\nLocation: Ref. 005.133 G959\nStatus: Available (1 copies)', 'Title: Software Engineering for Internet Applications\nAuthor: Henry Knox\nPublisher: Vintage Press, Ltd.\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: Ref. 005.1 K77\nStatus: Available (1 copies)']","Certainly! Here are the available library holdings that cover JavaScript and web development:
+
+### Recommended Books:
+
+**1. Decoding JavaScript design patterns : build scalable applications with object-oriented programming and advanced pattern techniques**
+- **Author**: Rushabh Mulraj Shah
+- **Location**: E-Book (online)
+- **Why it helps**: This book is excellent for learning how to structure your JavaScript code using professional design patterns to build scalable applications.
+
+---
+
+**2. Basic Computer Coding: JavaScript**
+- **Author**: 3G E-learning
+- **Location**: CCS 006.7 B311
+- **Why it helps**: This is a great foundational resource if you are just starting out with JavaScript programming.
+
+---
+
+**3. Web engineering**
+- **Author**: Iqra Ameer
+- **Location**: E-Book (online)
+- **Why it helps**: This book covers the broader principles of web engineering, which is essential for understanding the lifecycle and architecture of web applications.
+
+---
+
+**4. Software Engineering for Internet Applications**
+- **Author**: Henry Knox
+- **Location**: Ref. 005.1 K77
+- **Why it helps**: This title provides insights into the engineering practices required to develop robust applications for the internet.","Relevant CCS library books:
+
+Title: Decoding JavaScript design patterns : build scalable applications with object-oriented programming and advanced pattern techniques
+Author: Rushabh Mulraj Shah
+Publisher: BPB Publications
+Courses: CS-OOPROG21 Object Oriented Programming
+Location: E-Book (online)
+Status: Available (1 copies)
+
+Title: Software Engineering for Internet Applications
+Author: Henry Knox
+Publisher: Vintage Press, Ltd.
+Courses: CS-SOFTENG31 Software Engineering 1
+Location: Ref. 005.1 K77
+Status: Available (1 copies)
+
+Title: Web engineering
+Author: Iqra Ameer
+Publisher: Toronto Academic Press
+Courses: CS-SOFTENG31 Software Engineering 1
+Location: E-Book (online)
+Status: Available (1 copies)
+
+Title: Basic Computer Coding: JavaScript
+Publisher: 3G E-learning
+Edition: 2nd Edition
+Courses: CC-COMPROG11 Computer Programming 1
+Location: CCS 006.7 B311
+Status: Available (1 copies)
+
+Title: Basic Computer Coding: HTML
+Publisher: 3G E-learning
+Edition: 2nd Edition
+Courses: CC-COMPROG11 Computer Programming 1
+Location: CCS 005.7 B311
+Status: Available (1 copies)",0.5714285714285714,0.9004591233063823,0.0,0.8333333333333334
+books about MySQL,"['Title: The MySQL Workshop: A Practical Guide to Working with Data and Managing Databases with MySQL\nAuthor: Thomas Pettit and Scott Cosentino\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.756 P455\nStatus: Available (1 copies)', 'Title: The creation and management of database systems\nAuthor: Edited by Adele Kuzmiakova\nPublisher: Arcler Press\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Fundamentals of database systems\nAuthor: Kaitlyn Salter\nPublisher: Toronto Academic Press\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.74 Sa373\nStatus: Available (1 copies)', 'Title: PostgreSQL 14 Administration Cookbook: Over 175 Proven Recipes for Database Administrators to Manage Enterprise Databases Effectively\nAuthor: Simon Riggs and Gianni Ciolli\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.3 R4487\nStatus: Available (1 copies)', 'Title: Mastering PostgreSQL 15: Advanced Techniques to Build and Manage Scalable, Reliable, and Fault-Tolerant Database Applications\nAuthor: Hans-Jürgen Schönig\nPublisher: Packt Publishing, Limited\nEdition: 5th Edition\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.74 Sch59\nStatus: Available (1 copies)']","Hello! I would be happy to help you find resources for MySQL. Based on our current library holdings, here is the relevant book available:
+
+### Recommended Books:
+
+**1. The MySQL Workshop: A Practical Guide to Working with Data and Managing Databases with MySQL**
+- **Author**: Thomas Pettit and Scott Cosentino
+- **Location**: Ref. 005.756 P455
+- **Why it helps**: This book provides a hands-on, practical approach to managing databases and working with data specifically using MySQL.
+
+---
+
+Please let me know if you need help with any other database-related topics or if you would like to explore other resources!","Relevant CCS library books:
+
+Title: The MySQL Workshop: A Practical Guide to Working with Data and Managing Databases with MySQL
+Author: Thomas Pettit and Scott Cosentino
+Publisher: Packt Publishing, Limited
+Edition: 1st Edition
+Courses: CS-IMDBSYS31 Information Management (DB Sys. 1)
+Location: Ref. 005.756 P455
+Status: Available (1 copies)",0.625,0.9107129312193045,0.9999999999,1.0
+digital logic design and VHDL,"['Title: Fundamentals of Digital Logic with VHDL Design\nAuthor: Stephen Brown and Zvonko Vranesic\nPublisher: McGraw-Hill LLC\nEdition: 4th Edition\nCourses: CC-DIGILOG22 Digital Logic Design\nLocation: Ref. 621.395 B8121\nStatus: Available (1 copies)', 'Title: Digital logic design\nAuthor: Lowan Murray\nPublisher: Vintage Press Ltd.\nEdition: 1st Edition\nCourses: CC-DIGILOG22 Digital Logic Design\nLocation: Ref. 621.38153 M961\nStatus: Available (1 copies)', 'Title: Computer Systems: Digital Design, Fundamentals of Computer Architecture and ARM Assembly Language\nAuthor: Ata Elahi\nPublisher: Springer\nEdition: 2nd Edition\nCourses: CC-DIGILOG22 Digital Logic Design\nLocation: Ref. 621.39 EI121\nStatus: Available (1 copies)', 'Title: Programming logic and design\nAuthor: Joyce Farrell\nPublisher: Cengage\nEdition: 10th Edition\nCourses: CC-DIGILOG22 Digital Logic Design\nLocation: Ref. 005.1 F2475\nStatus: Available (1 copies)', 'Title: Logical foundations of computer science\nAuthor: Peter A. Fejer and Dan A. Simovici\nPublisher: World Scientific Publishing Co. Pte. Ltd.\nCourses: CC-DIGILOG22 Digital Logic Design\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Certainly! Here are the available library holdings that cover digital logic design and VHDL:
+
+### Recommended Books:
+
+**1. Fundamentals of Digital Logic with VHDL Design**
+- **Author**: Stephen Brown and Zvonko Vranesic
+- **Location**: Ref. 621.395 B8121
+- **Why it helps**: This book provides a comprehensive introduction to digital logic circuits and specifically covers the use of VHDL for hardware design.
+
+---
+
+**2. Digital logic design**
+- **Author**: Lowan Murray
+- **Location**: Ref. 621.38153 M961
+- **Why it helps**: This text offers a foundational overview of the principles and methodologies used in digital logic design.
+
+---
+
+**3. Computer Systems: Digital Design, Fundamentals of Computer Architecture and ARM Assembly Language**
+- **Author**: Ata Elahi
+- **Location**: Ref. 621.39 EI121
+- **Why it helps**: This book bridges the gap between digital design fundamentals and computer architecture, providing a broader context for how logic circuits function within a system.
+
+---
+
+**4. Logical foundations of computer science**
+- **Author**: Peter A. Fejer and Dan A. Simovici
+- **Location**: E-Book (online)
+- **Why it helps**: This resource explores the theoretical and logical underpinnings necessary for understanding complex digital systems.","Relevant CCS library books:
+
+Title: Fundamentals of Digital Logic with VHDL Design
+Author: Stephen Brown and Zvonko Vranesic
+Publisher: McGraw-Hill LLC
+Edition: 4th Edition
+Courses: CC-DIGILOG22 Digital Logic Design
+Location: Ref. 621.395 B8121
+Status: Available (1 copies)
+
+Title: Computer Systems: Digital Design, Fundamentals of Computer Architecture and ARM Assembly Language
+Author: Ata Elahi
+Publisher: Springer
+Edition: 2nd Edition
+Courses: CC-DIGILOG22 Digital Logic Design
+Location: Ref. 621.39 EI121
+Status: Available (1 copies)
+
+Title: Logical foundations of computer science
+Author: Peter A. Fejer and Dan A. Simovici
+Publisher: World Scientific Publishing Co. Pte. Ltd.
+Courses: CC-DIGILOG22 Digital Logic Design
+Location: E-Book (online)
+Status: Available (1 copies)
+
+Title: Digital logic design
+Author: Lowan Murray
+Publisher: Vintage Press Ltd.
+Edition: 1st Edition
+Courses: CC-DIGILOG22 Digital Logic Design
+Location: Ref. 621.38153 M961
+Status: Available (1 copies)",0.6,0.8563696777872206,0.0,1.0
+computer graphics and data visualization,"['Title: Managing and Visualizing Your BIM Data : Understand the Fundamentals of Computer Science for Data Visualization Using Autodesk Dynamo, Revit, and Microsoft Power BI\nAuthor: Ernesto Pellegrino [and four others]\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CS-GRAPHICS32 Graphics and Visual Computing\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Exploration of computer graphics\nAuthor: Edited by Adele Kuzmiakova\nPublisher: Arcler Press\nCourses: CS-GRAPHICS32 Graphics and Visual Computing\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Computer graphics with multimedia: basic and fundamental concepts\nAuthor: Kumhar Dharamdas, and Kumar Avanis\nPublisher: Arcler Press\nCourses: CS-GRAPHICS32 Graphics and Visual Computing\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: The Tableau Workshop : A Practical Guide to the Art of Data Visualization with Tableau\nAuthor: Sumit Gupta [and four others]\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CS-GRAPHICS32 Graphics and Visual Computing\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Computer graphics\nAuthor: Zubair Hamza\nPublisher: Toronto Academic Press\nCourses: CS-GRAPHICS32 Graphics and Visual Computing\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Certainly! Here are the available library holdings that cover computer graphics and data visualization:
+
+### Recommended Books:
+
+**1. Managing and Visualizing Your BIM Data : Understand the Fundamentals of Computer Science for Data Visualization Using Autodesk Dynamo, Revit, and Microsoft Power BI**
+- **Author**: Ernesto Pellegrino [and four others]
+- **Location**: E-Book (online)
+- **Why it helps**: This book provides a practical approach to applying computer science fundamentals to data visualization using industry-standard tools.
+
+---
+
+**2. Exploration of computer graphics**
+- **Author**: Edited by Adele Kuzmiakova
+- **Location**: E-Book (online)
+- **Why it helps**: This text offers a broad exploration of the core principles and techniques used in computer graphics.
+
+---
+
+**3. Computer graphics with multimedia: basic and fundamental concepts**
+- **Author**: Kumhar Dharamdas, and Kumar Avanis
+- **Location**: E-Book (online)
+- **Why it helps**: This book covers the essential building blocks and fundamental concepts required to understand modern computer graphics and multimedia systems.
+
+---
+
+**4. The Tableau Workshop : A Practical Guide to the Art of Data Visualization with Tableau**
+- **Author**: Sumit Gupta [and four others]
+- **Location**: E-Book (online)
+- **Why it helps**: This is a hands-on guide focused specifically on the art and technical implementation of data visualization using Tableau.
+
+---
+
+**5. Computer graphics**
+- **Author**: Zubair Hamza
+- **Location**: E-Book (online)
+- **Why it helps**: This resource provides a comprehensive overview of the field of computer graphics.","Relevant CCS library books:
+
+Title: Computer graphics
+Author: Zubair Hamza
+Publisher: Toronto Academic Press
+Courses: CS-GRAPHICS32 Graphics and Visual Computing
+Location: E-Book (online)
+Status: Available (1 copies)
+
+Title: Computer graphics with multimedia: basic and fundamental concepts
+Author: Kumhar Dharamdas, and Kumar Avanis
+Publisher: Arcler Press
+Courses: CS-GRAPHICS32 Graphics and Visual Computing
+Location: E-Book (online)
+Status: Available (1 copies)
+
+Title: Exploration of computer graphics
+Author: Edited by Adele Kuzmiakova
+Publisher: Arcler Press
+Courses: CS-GRAPHICS32 Graphics and Visual Computing
+Location: E-Book (online)
+Status: Available (1 copies)
+
+Title: The Tableau Workshop : A Practical Guide to the Art of Data Visualization with Tableau
+Author: Sumit Gupta [and four others]
+Publisher: Packt Publishing, Limited
+Edition: 1st Edition
+Courses: CS-GRAPHICS32 Graphics and Visual Computing
+Location: E-Book (online)
+Status: Available (1 copies)
+
+Title: Managing and Visualizing Your BIM Data : Understand the Fundamentals of Computer Science for Data Visualization Using Autodesk Dynamo, Revit, and Microsoft Power BI
+Author: Ernesto Pellegrino [and four others]
+Publisher: Packt Publishing, Limited
+Edition: 1st Edition
+Courses: CS-GRAPHICS32 Graphics and Visual Computing
+Location: E-Book (online)
+Status: Available (1 copies)",0.7058823529411765,0.8670273223114235,0.0,1.0
+programming languages and building compilers,"['Title: Build your own programming language: a programmer’s guide to designing compilers, interpreters, and DSLs for solving modern computing problems\nAuthor: Clinton L. Jeffery\nPublisher: Packt Publishing\nCourses: CS-PROGLAN31 Programming Languages\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Programming Languages: Concepts and Implementation\nAuthor: Saverio Perugini\nPublisher: Jones & Bartlett Learning\nCourses: CS-PROGLAN31 Programming Languages\nLocation: Ref. 005.13 P4356\nStatus: Available (1 copies)', 'Title: Concepts of programming languages\nAuthor: Gracie McKenzie\nPublisher: Clanrye International\nCourses: CS-PROGLAN31 Programming Languages\nLocation: CCS 005.13 M478\nStatus: Available (1 copies)', 'Title: Computer Programming Languages\nAuthor: Gordon Hurley\nPublisher: Willford Press\nCourses: CS-PROGLAN31 Programming Languages\nLocation: Ref. 658.8 H9391\nStatus: Available (1 copies)', 'Title: Computer architecture with Python and ARM: learn how computers work, program your own, and explore assembly language on Raspberry Pi\nAuthor: Alan Clements\nPublisher: Packt Publishing\nEdition: 1st Edition\nCourses: CS-COMORG32 Comp. Organization & Assembly Lang.\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Certainly! If you are interested in the study of programming languages and the process of building compilers, here are the relevant resources available in our library:
+
+### Recommended Books:
+
+**1. Build your own programming language: a programmer’s guide to designing compilers, interpreters, and DSLs for solving modern computing problems**
+- **Author**: Clinton L. Jeffery
+- **Location**: E-Book (online)
+- **Why it helps**: This guide provides a hands-on approach to designing and implementing your own compilers and interpreters.
+
+---
+
+**2. Programming Languages: Concepts and Implementation**
+- **Author**: Saverio Perugini
+- **Location**: Ref. 005.13 P4356
+- **Why it helps**: It covers the fundamental concepts behind how programming languages are structured and implemented.
+
+---
+
+**3. Concepts of programming languages**
+- **Author**: Gracie McKenzie
+- **Location**: CCS 005.13 M478
+- **Why it helps**: This book offers a comprehensive overview of the core principles and design paradigms of various programming languages.
+
+---
+
+**4. Computer Programming Languages**
+- **Author**: Gordon Hurley
+- **Location**: Ref. 658.8 H9391
+- **Why it helps**: It provides a broader context on the evolution and functionality of different computer programming languages.","Relevant CCS library books:
+
+Title: Programming Language Theory
+Author: Alvin Albuero De Luna
+Publisher: Arcler Press
+Courses: CS-PROGLAN31 Programming Languages
+Location: E-Book (online)
+Status: Available (1 copies)
+
+Title: Concepts of programming languages
+Author: Gracie McKenzie
+Publisher: Clanrye International
+Courses: CS-PROGLAN31 Programming Languages
+Location: CCS 005.13 M478
+Status: Available (1 copies)
+
+Title: Programming Languages: Concepts and Implementation
+Author: Saverio Perugini
+Publisher: Jones & Bartlett Learning
+Courses: CS-PROGLAN31 Programming Languages
+Location: Ref. 005.13 P4356
+Status: Available (1 copies)
+
+Title: Computer Programming Languages
+Author: Gordon Hurley
+Publisher: Willford Press
+Courses: CS-PROGLAN31 Programming Languages
+Location: Ref. 658.8 H9391
+Status: Available (1 copies)
+
+Title: Build your own programming language: a programmer’s guide to designing compilers, interpreters, and DSLs for solving modern computing problems
+Author: Clinton L. Jeffery
+Publisher: Packt Publishing
+Courses: CS-PROGLAN31 Programming Languages
+Location: E-Book (online)
+Status: Available (1 copies)",0.6923076923076923,0.8025681445008056,0.0,0.6666666666666666
+technical writing for software developers,"['Title: Technical writing for software developers: enhance communication, improve collaboration, and leverage AI tools for software development\nAuthor: Chinchilla Chris\nPublisher: Packt Publishing Ltd.\nCourses: CC-TWRITE21 Technical Writing & Presentation Skills in IT\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Professional communication and technical writing skills: a short Guide\nAuthor: Punam Pandey and Vipin Kumar Pandey\nPublisher: NIPA\nCourses: CC-TWRITE21 Technical Writing & Presentation Skills in IT\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: How to write a research paper : a handbook for international students\nAuthor: Barjesteh Hamed, Azizmohammadi Fereshteh, and Heidarzadi Mohamad\nPublisher: Society Publishing\nCourses: CC-TWRITE21 Technical Writing & Presentation Skills in IT, CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Modern Software Engineering: Doing What Works to Build Better Software Faster\nAuthor: David Farley\nPublisher: Pearson Education Inc.\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: Ref. 005.1 F2291\nStatus: Available (1 copies)', 'Title: Software Engineering for Internet Applications\nAuthor: Henry Knox\nPublisher: Vintage Press, Ltd.\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: Ref. 005.1 K77\nStatus: Available (1 copies)']","Certainly! If you are looking for resources to improve your technical writing specifically for software development, I have two excellent titles available in our library holdings that cover this topic:
+
+### Recommended Books:
+
+**1. Technical writing for software developers: enhance communication, improve collaboration, and leverage AI tools for software development**
+- **Author**: Chinchilla Chris
+- **Location**: E-Book (online)
+- **Why it helps**: It provides a comprehensive guide on bridging the gap between technical work and effective communication, including the use of modern AI tools.
+
+---
+
+**2. Professional communication and technical writing skills: a short Guide**
+- **Author**: Punam Pandey and Vipin Kumar Pandey
+- **Location**: E-Book (online)
+- **Why it helps**: This guide offers a concise overview of essential professional communication standards required in the IT industry.
+
+---
+
+If you need help with specific concepts like documentation standards or how to structure your technical reports, feel free to ask!","Relevant CCS library books:
+
+Title: Professional communication and technical writing skills: a short Guide
+Author: Punam Pandey and Vipin Kumar Pandey
+Publisher: NIPA
+Courses: CC-TWRITE21 Technical Writing & Presentation Skills in IT
+Location: E-Book (online)
+Status: Available (1 copies)
+
+Title: Technical writing for software developers: enhance communication, improve collaboration, and leverage AI tools for software development
+Author: Chinchilla Chris
+Publisher: Packt Publishing Ltd.
+Courses: CC-TWRITE21 Technical Writing & Presentation Skills in IT
+Location: E-Book (online)
+Status: Available (1 copies)
+
+Title: How to write a research paper : a handbook for international students
+Author: Barjesteh Hamed, Azizmohammadi Fereshteh, and Heidarzadi Mohamad
+Publisher: Society Publishing
+Courses: CC-TWRITE21 Technical Writing & Presentation Skills in IT, CS-THESIS41 Thesis 1, CS-THESIS42 Thesis 2
+Location: E-Book (online)
+Status: Available (1 copies)",0.6363636363636364,0.8216841636573525,0.0,1.0
+ethics and law in computing,"['Title: Ethics and Law in Computing: Exploring Legal Issues and Ethical Concerns in 21st-Century Technology\nAuthor: Fred Geldon\nPublisher: Cognella Academic Publishing\nEdition: 1st Edition\nCourses: CC-PROFIS10 Professional Issues in Computing\nLocation: Ref. 174.9004 G2813\nStatus: Available (1 copies)', 'Title: The Evolving Landscape of Ethical Digital Technology\nAuthor: Simon Rogerson\nPublisher: CRC Press\nEdition: 1st Edition\nCourses: CC-PROFIS10 Professional Issues in Computing\nLocation: Ref. 303.4833 R6338\nStatus: Available (1 copies)', 'Title: Ethical hacking: techniques, tools, and counter measure\nAuthor: Michael G. Solomon\nPublisher: Jones & Bartlett Learning\nEdition: 4th Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005. 8 So471\nStatus: Available (1 copies)', 'Title: The Cambridge Handbook of Information Technology, Life Sciences and Human Rights\nAuthor: Marcello Ienca (Editor)[and 4 other editors]\nPublisher: Cambridge University Press\nCourses: CC-PROFIS10 Professional Issues in Computing\nLocation: Ref. 344.095 C1441\nStatus: Available (1 copies)', 'Title: Security in Computing\nAuthor: Charles Pfleeger, Shari Pfleeger, and Lizzie Coles-Kemp\nPublisher: Addison-Wesley Professional\nEdition: 6th Edition\nCourses: CC-PROFIS10 Professional Issues in Computing\nLocation: Ref. 005.8 P483\nStatus: Available (1 copies)']","Certainly! For your research on ethics and law in computing, we have several excellent resources available in our library holdings that cover professional issues, legal frameworks, and ethical concerns in technology.
+
+### Recommended Books:
+
+**1. Ethics and Law in Computing: Exploring Legal Issues and Ethical Concerns in 21st-Century Technology**
+- **Author**: Fred Geldon
+- **Location**: Ref. 174.9004 G2813
+- **Why it helps**: This book provides a comprehensive overview of the intersection between modern technology, legal requirements, and ethical decision-making.
+
+---
+
+**2. The Evolving Landscape of Ethical Digital Technology**
+- **Author**: Simon Rogerson
+- **Location**: Ref. 303.4833 R6338
+- **Why it helps**: It explores how ethical considerations must adapt as digital technology continues to evolve in our society.
+
+---
+
+**3. The Cambridge Handbook of Information Technology, Life Sciences and Human Rights**
+- **Author**: Marcello Ienca (Editor) [and 4 other editors]
+- **Location**: Ref. 344.095 C1441
+- **Why it helps**: This text examines the critical relationship between IT advancements, human rights, and the ethical implications within life sciences.
+
+---
+
+Please let me know if you would like me to help you locate these in the library or if you need further assistance with these topics!","Relevant CCS library books:
+
+Title: Ethics and Law in Computing: Exploring Legal Issues and Ethical Concerns in 21st-Century Technology
+Author: Fred Geldon
+Publisher: Cognella Academic Publishing
+Edition: 1st Edition
+Courses: CC-PROFIS10 Professional Issues in Computing
+Location: Ref. 174.9004 G2813
+Status: Available (1 copies)
+
+Title: The Cambridge Handbook of Information Technology, Life Sciences and Human Rights
+Author: Marcello Ienca (Editor)[and 4 other editors]
+Publisher: Cambridge University Press
+Courses: CC-PROFIS10 Professional Issues in Computing
+Location: Ref. 344.095 C1441
+Status: Available (1 copies)
+
+Title: The Evolving Landscape of Ethical Digital Technology
+Author: Simon Rogerson
+Publisher: CRC Press
+Edition: 1st Edition
+Courses: CC-PROFIS10 Professional Issues in Computing
+Location: Ref. 303.4833 R6338
+Status: Available (1 copies)",0.5384615384615384,0.8691871666771073,,1.0
+quantum computing books,"['Title: Quantum computing: The transformative technology of the qubit revolution\nAuthor: Brian Clegg\nPublisher: Icon Book Ltd.\nCourses: CC-INTCOM11 Introduction to Computing\nLocation: G.E. 006.3843 C587\nStatus: Available (1 copies)', ""Title: Essential Mathematics for Quantum Computing: A Beginner's Guide to Just the Math You Need Without Needless Complexities\nAuthor: Leonard S. Woody III\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CC-DISCRET12 Discrete Structures 1, CC-DISCRET21 Discrete Structures 2\nLocation: Ref. 006.38430151 W879\nStatus: Available (1 copies)"", 'Title: Quantum Chemistry and Computing for the Curious: Illustrated with Python and Qiskit® Code\nAuthor: Keeper Layne Sharkey, Alex Khan, and Alain Chancé\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CC-RESCOM31 Methods of Research in Computing\nLocation: Ref. 541.28 Sh233\nStatus: Available (1 copies)', 'Title: Probability, information, and physics : problems with quantum mechanics in the context of a novel probability theory\nAuthor: Paolo Rocchi\nPublisher: World Scientific\nCourses: CC-QUAMETH22 Quantitative Methods w/ Prob. Stat.\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Key principles in computation\nAuthor: Satya Prakash Upadhyay\nPublisher: Arcler Press\nCourses: CC-INTCOM11 Introduction to Computing\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I am Libraria, your CCS library assistant. I can certainly help you find resources on quantum computing from our collection. Here are the books available in our library that cover this topic:
+
+### Recommended Books:
+
+**1. Quantum computing: The transformative technology of the qubit revolution**
+- **Author**: Brian Clegg
+- **Location**: G.E. 006.3843 C587
+- **Why it helps**: This book provides a comprehensive overview of the fundamental concepts and the impact of the qubit revolution.
+
+---
+
+**2. Essential Mathematics for Quantum Computing: A Beginner's Guide to Just the Math You Need Without Needless Complexities**
+- **Author**: Leonard S. Woody III
+- **Location**: Ref. 006.38430151 W879
+- **Why it helps**: It focuses on the specific mathematical foundations required to understand quantum computing without unnecessary complexity.
+
+---
+
+**3. Quantum Chemistry and Computing for the Curious: Illustrated with Python and Qiskit® Code**
+- **Author**: Keeper Layne Sharkey, Alex Khan, and Alain Chancé
+- **Location**: Ref. 541.28 Sh233
+- **Why it helps**: This is an excellent resource if you want to apply your knowledge using Python and Qiskit® code.
+
+---
+
+**4. Probability, information, and physics : problems with quantum mechanics in the context of a novel probability theory**
+- **Author**: Paolo Rocchi
+- **Location**: E-Book (online)
+- **Why it helps**: This text explores the intersection of probability theory and the physics behind quantum mechanics.
+
+Let me know if you would like to learn more about any of these titles or if you need help with other computing topics!","Relevant CCS library books:
+
+Title: Quantum computing: The transformative technology of the qubit revolution
+Author: Brian Clegg
+Publisher: Icon Book Ltd.
+Courses: CC-INTCOM11 Introduction to Computing
+Location: G.E. 006.3843 C587
+Status: Available (1 copies)
+
+Title: Essential Mathematics for Quantum Computing: A Beginner's Guide to Just the Math You Need Without Needless Complexities
+Author: Leonard S. Woody III
+Publisher: Packt Publishing, Limited
+Edition: 1st Edition
+Courses: CC-DISCRET12 Discrete Structures 1, CC-DISCRET21 Discrete Structures 2
+Location: Ref. 006.38430151 W879
+Status: Available (1 copies)
+
+Title: Quantum Chemistry and Computing for the Curious: Illustrated with Python and Qiskit® Code
+Author: Keeper Layne Sharkey, Alex Khan, and Alain Chancé
+Publisher: Packt Publishing, Limited
+Edition: 1st Edition
+Courses: CC-RESCOM31 Methods of Research in Computing
+Location: Ref. 541.28 Sh233
 Status: Available (1 copies)",,,,
-I want to learn C programming,"['Title: Learn C programming from Scratch : A step-by-step methodology with problem solving approach\nAuthor: Mohammad Saleem Mir\nPublisher: BPB Publications\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Basic Computer Coding: Ruby\nPublisher: 3G E-learning\nEdition: 2nd Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: CCS/IT 005.1 B311\nStatus: Available (1 copies)', 'Title: Basic Computer Coding: JavaScript\nPublisher: 3G E-learning\nEdition: 2nd Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: CCS 006.7 B311\nStatus: Available (1 copies)', 'Title: Programming techniques using python : have fun and play with basic & advanced core python\nAuthor: Saurabh Chandrakar and Nilesh Bhaskarrao Bahadure\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Build your own programming language: a programmer’s guide to designing compilers, interpreters, and DSLs for solving modern computing problems\nAuthor: Clinton L. Jeffery\nPublisher: Packt Publishing\nCourses: CS-PROGLAN31 Programming Languages\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I can definitely help you with that. Since you want to learn C programming, here is the resource available in our library that you can use:
+game development with Unreal Engine,"['Title: Game Development with Unreal Engine 5: Learn the Basics of Game Development in Unreal Engine 5\nAuthor: Mitchell Lynn and Cliff Sharif\nPublisher: BPB Online\nEdition: English Edition\nCourses: CC-DIGILOG22 Digital Logic Design\nLocation: Ref. 794.81525 Sh232\nStatus: Available (1 copies)', 'Title: Mastering UX design with effective prototyping: turn your ideas into reality with UX prototyping\nAuthor: Apurvo Ghosh\nPublisher: BPB Online\nCourses: CC-DIGILOG22 Digital Logic Design\nLocation: Ref. 006.7 G3462\nStatus: Available (1 copies)', 'Title: Introduction to Application Development and Emerging Technologies\nAuthor: Jake R. Pomperada\nPublisher: Unlimited Books Library Services & Publishing Inc.\nCourses: CC-APPSDEV22 Applications Development & Emerging Technology\nLocation: Fil. 005.1 P771\nStatus: Available (1 copies)', 'Title: Emerging Technologies and Dynamic Decision Making\nAuthor: Hassan Qudrat-Ullah\nPublisher: World Scientific Publishing Co. Pte. Ltd.\nCourses: CC-APPSDEV22 Applications Development & Emerging Technology\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Emerging Metaverse XR and Video Multimedia Technologies: Modern Streaming and Multimedia Systems and Applications\nAuthor: Jong-Moon Chung\nPublisher: Apress\nEdition: 1st Edition\nCourses: CC-APPSDEV22 Applications Development & Emerging Technology\nLocation: Ref. 006.8 C4721\nStatus: Available (1 copies)']","Certainly! Here is the available library holding that matches your interest in game development with Unreal Engine:
+
+### Recommended Books:
+
+**1. Game Development with Unreal Engine 5: Learn the Basics of Game Development in Unreal Engine 5**
+- **Author**: Mitchell Lynn and Cliff Sharif
+- **Location**: Ref. 794.81525 Sh232
+- **Why it helps**: This book provides a foundational guide to understanding the basics of game development specifically within the Unreal Engine 5 environment.","Relevant CCS library books:
+
+Title: Game Development with Unreal Engine 5: Learn the Basics of Game Development in Unreal Engine 5
+Author: Mitchell Lynn and Cliff Sharif
+Publisher: BPB Online
+Edition: English Edition
+Courses: CC-DIGILOG22 Digital Logic Design
+Location: Ref. 794.81525 Sh232
+Status: Available (1 copies)",,,,
+learn C programming from scratch,"['Title: Learn C programming from Scratch : A step-by-step methodology with problem solving approach\nAuthor: Mohammad Saleem Mir\nPublisher: BPB Publications\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Basic Computer Coding: JavaScript\nPublisher: 3G E-learning\nEdition: 2nd Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: CCS 006.7 B311\nStatus: Available (1 copies)', 'Title: Basic Computer Coding: Ruby\nPublisher: 3G E-learning\nEdition: 2nd Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: CCS/IT 005.1 B311\nStatus: Available (1 copies)', 'Title: Build your own programming language: a programmer’s guide to designing compilers, interpreters, and DSLs for solving modern computing problems\nAuthor: Clinton L. Jeffery\nPublisher: Packt Publishing\nCourses: CS-PROGLAN31 Programming Languages\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Basic Computer Coding: HTML\nPublisher: 3G E-learning\nEdition: 2nd Edition\nCourses: CC-COMPROG11 Computer Programming 1\nLocation: CCS 005.7 B311\nStatus: Available (1 copies)']","Certainly! I can help you with that. Since you are looking to learn C programming, here is the relevant resource available in our library:
 
 ### Recommended Books:
 
 **1. Learn C programming from Scratch : A step-by-step methodology with problem solving approach**
 - **Author**: Mohammad Saleem Mir
 - **Location**: E-Book (online)
-- **Why it helps**: It provides a structured, step-by-step approach to mastering C programming, which is perfect for beginners.
+- **Why it helps**: It provides a structured, step-by-step methodology specifically designed for beginners to master C programming through problem-solving.
 
 ---
 
-Let me know if you need help accessing this e-book or if you have any questions about the concepts inside!","Relevant CCS library books:
+If you have any questions about specific concepts in C, such as pointers, memory management, or loops, feel free to ask and I would be happy to explain them to you!","Relevant CCS library books:
 
 Title: Learn C programming from Scratch : A step-by-step methodology with problem solving approach
 Author: Mohammad Saleem Mir
@@ -1469,13 +1715,95 @@ Publisher: BPB Publications
 Courses: CC-COMPROG12 Computer Programming 2
 Location: E-Book (online)
 Status: Available (1 copies)",,,,
-books about cooking,"['Title: Python for Cybersecurity Cookbook 80+ Practical Recipes for Detecting, Defending, and Responding to Cyber Threats\nAuthor: Nishant Krishna\nPublisher: BPB Online\nEdition: English Edition\nCourses: CS-INFOSEC32 Information Assurance & Security\nLocation: Ref. 005.8 K897\nStatus: Available (1 copies)', 'Title: PostgreSQL 14 Administration Cookbook: Over 175 Proven Recipes for Database Administrators to Manage Enterprise Databases Effectively\nAuthor: Simon Riggs and Gianni Ciolli\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CS-IMDBSYS31 Information Management (DB Sys. 1)\nLocation: Ref. 005.3 R4487\nStatus: Available (1 copies)', 'Title: Agile Model-Based Systems Engineering Cookbook: Improve System Development by Applying Proven Recipes for Effective Agile Systems Engineering\nAuthor: Bruce Powel Douglass and Christian von Holst\nEdition: 2nd Edition\nCourses: CS-DAALGO22 Design and Analysis of Algorithms\nLocation: Ref. 658.05 R96\nStatus: Available (1 copies)', 'Title: Practical Discrete Mathematics: Discover math principles that fuel algorithms for computer science and machine learning with Python\nAuthor: Ryan T. White, and Archana Tikayat Ray\nPublisher: Packt Publishing\nCourses: CC-DISCRET12 Discrete Structures 1, CC-DISCRET21 Discrete Structures 2\nLocation: Ref. 510 W5821\nStatus: Available (1 copies)', 'Title: Effective career development : advice for establishing an enjoyable career\nAuthor: Sarah Cook\nPublisher: ITGP\nCourses: CC-PRACT40 Practicum\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I'm Libraria, your CCS library assistant. 
+scientific computing with Python NumPy and Pandas,"['Title: Scientific Computing with Python: High-Performance Scientific Computing with NumPy, SciPy, and Pandas\nAuthor: Claus Führer, Jan Erik Solem, and Olivier Verdier\nPublisher: Packt Publishing, Limited\nEdition: 2nd Edition\nCourses: CC-RESCOM31 Methods of Research in Computing\nLocation: Ref. 005.133 F439\nStatus: Available (1 copies)', 'Title: Practical Python Programming For Data Scientists\nAuthor: A. Suresh [and 2 others]\nPublisher: Arcler Press\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: CCS 005.133 Su77\nStatus: Available (1 copies)', 'Title: Quantum Chemistry and Computing for the Curious: Illustrated with Python and Qiskit® Code\nAuthor: Keeper Layne Sharkey, Alex Khan, and Alain Chancé\nPublisher: Packt Publishing, Limited\nEdition: 1st Edition\nCourses: CC-RESCOM31 Methods of Research in Computing\nLocation: Ref. 541.28 Sh233\nStatus: Available (1 copies)', 'Title: Applied computational thinking with Python : algorithm design for complex real-world problems\nAuthor: Jesús Sofía D and Martinez Dayrene\nPublisher: Packt Publishing\nEdition: 2nd Edition\nCourses: CC-PROFIS10 Professional Issues in Computing\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Data structures with Python: get familiar with the common Data Structures and Algorithms in Python\nAuthor: Harsh Bhasin\nPublisher: BPB Publications\nEdition: English Edition\nCourses: CC-DASTRUC21 Data Structures & Algorithms\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Certainly! I have found a relevant resource in our library holdings that specifically focuses on scientific computing using those libraries.
 
-I've checked our library holdings, and unfortunately, we don't have any books on culinary cooking. Our collection is focused on Computer Studies, so our ""cookbooks"" are actually technical guides for programming, database management, and systems engineering!
+### Recommended Books:
 
-If you need help with technical topics like Python, PostgreSQL, or algorithms, feel free to ask!",The CCS library catalog does not have any matching books on this topic.,,,,
-romance novels,"['Title: Key dynamics in computer programming\nAuthor: Adele Kuzmiakova\nPublisher: Arcler Press\nCourses: CC-COMPROG12 Computer Programming 2\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Exploration of computer graphics\nAuthor: Edited by Adele Kuzmiakova\nPublisher: Arcler Press\nCourses: CS-GRAPHICS32 Graphics and Visual Computing\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Business communication\nAuthor: Rexcel Lagare\nPublisher: Toronto Academic Press\nCourses: CC-TWRITE21 Technical Writing & Presentation Skills in IT\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Software Engineering for Internet Applications\nAuthor: Henry Knox\nPublisher: Vintage Press, Ltd.\nCourses: CS-SOFTENG31 Software Engineering 1\nLocation: Ref. 005.1 K77\nStatus: Available (1 copies)', 'Title: Data and Computer Communications\nAuthor: Nastaran Nazar Zadeh\nPublisher: Toronto Academic Press\nCourses: CC-DATACOM22 Data Communications\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I'm Libraria, your CCS library assistant. 
+**1. Scientific Computing with Python: High-Performance Scientific Computing with NumPy, SciPy, and Pandas**
+- **Author**: Claus Führer, Jan Erik Solem, and Olivier Verdier
+- **Location**: Ref. 005.133 F439
+- **Why it helps**: This book provides a comprehensive guide to utilizing NumPy, SciPy, and Pandas for high-performance scientific computing tasks.","Relevant CCS library books:
 
-I'm sorry, but our library collection is focused on computer science, information technology, and technical professional development. We do not have any romance novels in our library holdings. 
+Title: Practical Python Programming For Data Scientists
+Author: A. Suresh [and 2 others]
+Publisher: Arcler Press
+Courses: CC-COMPROG12 Computer Programming 2
+Location: CCS 005.133 Su77
+Status: Available (1 copies)
 
-Is there anything related to your studies or technical topics that I can help you with today?",The CCS library catalog does not have any matching books on this topic.,,,,
+Title: Mathematics of machine learning : master linear algebra, calculus, and probability for machine learning
+Author: Tivadar Danka
+Publisher: Packt Publishing
+Courses: CS-INTCALC22 Integral Calculus
+Location: E-Book (online)
+Status: Available (1 copies)
+
+Title: Scientific Computing with Python: High-Performance Scientific Computing with NumPy, SciPy, and Pandas
+Author: Claus Führer, Jan Erik Solem, and Olivier Verdier
+Publisher: Packt Publishing, Limited
+Edition: 2nd Edition
+Courses: CC-RESCOM31 Methods of Research in Computing
+Location: Ref. 005.133 F439
+Status: Available (1 copies)",,,,
+"practicum, internship, and career development in CS","['Title: Effective career development : advice for establishing an enjoyable career\nAuthor: Sarah Cook\nPublisher: ITGP\nCourses: CC-PRACT40 Practicum\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: Your Supervised Practicum and Internship\nAuthor: Lori A. Russell-Chapin, Nancy E. Sherman, Theodore J. Chapin, and Allen E. Ivey\nEdition: 3rd Edition\nCourses: CC-PRACT40 Practicum\nLocation: Ref. 616.8914 C3654\nStatus: Available (1 copies)', 'Title: The Internship, Practicum, and Field Placement Handbook: A Guide for the Helping Professions\nAuthor: Brian N. Baird, and Debra Mollen\nPublisher: Routledge\nEdition: 9th Edition\nCourses: CC-PRACT40 Practicum\nLocation: Ref. 158.3 B162\nStatus: Available (1 copies)', 'Title: Professionals and careers in computer science and technology\nAuthor: Adele Kuzmiakova\nPublisher: Arcler Press\nCourses: CC-PRACT40 Practicum\nLocation: E-Book (online)\nStatus: Available (1 copies)', 'Title: The business analyst’s career master plan : tools, techniques, and strategies for a thriving career in business analysis\nAuthor: Jamie Champagne\nPublisher: Arcler Press\nCourses: CC-PRACT40 Practicum\nLocation: E-Book (online)\nStatus: Available (1 copies)']","Hello! I would be happy to help you find resources for your practicum and career development in the field of Computer Science. Here are the most relevant materials from our library holdings:
+
+### Recommended Books:
+
+**1. Professionals and careers in computer science and technology**
+- **Author**: Adele Kuzmiakova
+- **Location**: E-Book (online)
+- **Why it helps**: This book provides specific insights into the professional landscape and career paths available within the computer science and technology industries.
+
+---
+
+**2. Your Supervised Practicum and Internship**
+- **Author**: Lori A. Russell-Chapin, Nancy E. Sherman, Theodore J. Chapin, and Allen E. Ivey
+- **Location**: Ref. 616.8914 C3654
+- **Why it helps**: This is a comprehensive guide designed to help students navigate the expectations and professional requirements of a supervised practicum or internship.
+
+---
+
+**3. Effective career development : advice for establishing an enjoyable career**
+- **Author**: Sarah Cook
+- **Location**: E-Book (online)
+- **Why it helps**: It offers practical advice on how to build a sustainable and fulfilling career, which is essential as you transition from your practicum into the workforce.
+
+---
+
+If you need any tips on how to prepare for your internship interviews or want to discuss how to document your practicum experience, feel free to ask!","Relevant CCS library books:
+
+Title: Effective career development : advice for establishing an enjoyable career
+Author: Sarah Cook
+Publisher: ITGP
+Courses: CC-PRACT40 Practicum
+Location: E-Book (online)
+Status: Available (1 copies)
+
+Title: Professionals and careers in computer science and technology
+Author: Adele Kuzmiakova
+Publisher: Arcler Press
+Courses: CC-PRACT40 Practicum
+Location: E-Book (online)
+Status: Available (1 copies)
+
+Title: The business analyst’s career master plan : tools, techniques, and strategies for a thriving career in business analysis
+Author: Jamie Champagne
+Publisher: Arcler Press
+Courses: CC-PRACT40 Practicum
+Location: E-Book (online)
+Status: Available (1 copies)
+
+Title: The Internship, Practicum, and Field Placement Handbook: A Guide for the Helping Professions
+Author: Brian N. Baird, and Debra Mollen
+Publisher: Routledge
+Edition: 9th Edition
+Courses: CC-PRACT40 Practicum
+Location: Ref. 158.3 B162
+Status: Available (1 copies)
+
+Title: Your Supervised Practicum and Internship
+Author: Lori A. Russell-Chapin, Nancy E. Sherman, Theodore J. Chapin, and Allen E. Ivey
+Edition: 3rd Edition
+Courses: CC-PRACT40 Practicum
+Location: Ref. 616.8914 C3654
+Status: Available (1 copies)",,,,

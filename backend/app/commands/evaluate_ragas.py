@@ -36,7 +36,7 @@ from app.db.session import SessionLocal
 from app.services import chat as chat_service
 from app.services.book import book_to_text
 
-GOLDEN_FILE = Path("evaluation/golden_dataset.csv")
+GOLDEN_FILE = Path("evaluation/golden_dataset_v2.csv")
 RESULTS_FILE = Path("evaluation/ragas_results.csv")
 
 
