@@ -249,8 +249,8 @@ export default function LandingPage() {
             </h1>
 
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-[#5C5277]">
-              An AI-assisted book retrieval and recommendation platform for CCS—find course-mapped textbooks, check
-              real-time shelf availability, and get suggestions tailored to your skill level and study goals.
+              Your AI study companion for the CCS library—discover course-mapped textbooks, check live shelf availability, 
+              and get book recommendations tailored to your classes and study goals.
             </p>
 
             {/* Primary & Secondary Action Buttons */}
