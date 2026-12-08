@@ -29,10 +29,10 @@ Libraria is an intelligent, full-stack academic library assistant engineered spe
 
 | Role | Capabilities | Primary Interface |
 |---|---|---|
-| **Guest** | Chat with the book assistant without an account (stateless sessions; confirm modal before clearing) | Login page → **Continue as Guest** |
-| **Student** (`user`) | Register, log in, chat with persistent **saved chat history** (pin conversations, rename inline, delete modal), responsive mobile off-canvas drawer, update profile, change password | `/signup`, `/login`, `/chat` |
-| **Librarian** | Everything students can do, plus access to **Library Management**: add/edit/delete books, physical copy tracking, toggle availability, course linkage, batch CSV import, and trigger **Update AI index** | Menu → **Manage books** (`/library`) |
-| **Admin** | Everything librarians can do, plus **User Administration**: provision staff accounts, change user roles, activate/deactivate accounts, and trigger password resets | Menu → **Manage users** (`/admin`) |
+| **Guest** | Browse the public landing & about pages, chat with the book assistant without an account (stateless sessions) | `/`, `/about`, Login page → **Continue as Guest** |
+| **Student** (`user`) | Register, log in, reset password via email (Brevo), chat with persistent **saved chat history** (pin conversations, rename inline, delete modal), responsive mobile off-canvas drawer, update profile, change password | `/signup`, `/login`, `/chat` |
+| **Librarian** | Everything students can do, plus access to **Library Management**: add/edit/delete books, physical copy tracking, toggle availability, course linkage, batch CSV import, trigger **Update AI index**, and view catalog activity logs | Menu → **Manage books** (`/library`) |
+| **Admin** | Everything librarians can do, plus **User Administration**: provision staff accounts, change user roles, activate/deactivate accounts, trigger password resets, and view the **Activity Log** timeline | Menu → **Manage users** (`/admin`) |
 
 ---
 
@@ -109,8 +109,9 @@ Open **`http://localhost:5173`** in your browser.
 
 The system includes a dedicated evaluation harness located in `backend/app/commands/`:
 - **`benchmark_chat.py`**: Measures real-time latency breakdowns across Ollama embedding, Supabase vector retrieval, and LLM generation.
-- **`evaluate_retrieval.py`**: Evaluates precision and recall against the 25-query golden test dataset (`golden_dataset.csv`).
-- **`evaluate_ragas.py`**: Framework for evaluating faithfulness, answer relevancy, and context recall.
+- **`evaluate_retrieval.py`**: Evaluates precision and recall against the golden test dataset (`golden_dataset.csv`).
+- **`evaluate_ragas.py`**: Evaluates faithfulness, answer relevancy, and context recall against `golden_dataset_v2.csv` using Gemini as the judge LLM.
+- **`evaluate_model_comparison.py`**: Benchmarks multiple LLM providers/models side-by-side.
 
 ---
 

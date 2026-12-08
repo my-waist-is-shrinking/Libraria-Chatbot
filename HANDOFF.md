@@ -78,16 +78,28 @@ Libraria is an AI-assisted library discovery and recommendation platform tailore
 ### 5. Infrastructure: ngrok → Cloudflare Tunnel
 - Replaced ngrok with standalone `cloudflared` to eliminate Philippine telco DNS blacklisting (Globe, Smart) and browser interstitial warnings.
 
+### 6. Landing Page, About Page & Guest Experience
+- Added a public `LandingPage` at `/` and `AboutPage` at `/about`.
+- Updated `Sidebar.jsx` to hide account settings for guest users and link the brand logo back to `/`.
+
+### 7. Activity Logs & Brevo Password Reset
+- Added `activity_logs` table (with RLS) and `ActivityLogPanel` in `/admin` and `/library` to track catalog, course, AI index, and user administration events.
+- Integrated Brevo email dispatch for forgot-password / reset-password flows (`ForgotPasswordPage`, `ResetPasswordPage`).
+
+### 8. RAGAS v2 & Model Comparison Evaluation
+- Updated `evaluate_ragas.py` to use `golden_dataset_v2.csv` and `gemini-3.1-flash-lite` as the RAGAS judge LLM.
+- Added `evaluate_model_comparison.py` and `catalog_reference.csv` for side-by-side model benchmarking.
+
 ---
 
 ## Role & Permission Matrix
 
 | Role | Permissions | Navigation |
 |---|---|---|
-| **Guest** | Stateless chat, catalog search, course filtering | `/chat`, `/books`, `/categories` |
-| **Student** (`user`) | Full authenticated chat, persistent history, pinning, inline thread rename, profile management | `/chat`, `/books`, `/categories`, Account Modal |
-| **Librarian** | Everything above + book catalog management (CRUD), copy count tracking, availability toggle, CSV batch import, AI re-indexing | `/library` (Manage Books) |
-| **Admin** | Everything above + staff user provisioning, role adjustments, account activation/deactivation, password reset dispatch | `/admin` (Manage Users) |
+| **Guest** | Stateless chat, catalog search, course filtering, public landing & about pages | `/`, `/about`, `/chat`, `/books`, `/categories` |
+| **Student** (`user`) | Full authenticated chat, persistent history, pinning, inline thread rename, profile management, password reset | `/chat`, `/books`, `/categories`, Account Modal |
+| **Librarian** | Everything above + book catalog management (CRUD), copy count tracking, availability toggle, CSV batch import, AI re-indexing, catalog activity logs | `/library` (Manage Books) |
+| **Admin** | Everything above + staff user provisioning, role adjustments, account activation/deactivation, password reset dispatch, full activity log timeline | `/admin` (Manage Users) |
 
 ---
 
