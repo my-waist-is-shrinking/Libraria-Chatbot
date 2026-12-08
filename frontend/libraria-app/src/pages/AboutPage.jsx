@@ -272,9 +272,9 @@ export default function AboutPage() {
             for CCS students.
           </h1>
           <p className="mt-4 max-w-3xl text-lg leading-relaxed text-[#5C5277]">
-            Developed at the University of Cebu Lapu-Lapu and Mandaue (UCLM) – College of Computer Studies, Libraria is
-            a conversational AI discovery assistant grounded in the CCS library&apos;s bibliographic collection across
-            programming, IT, computer science, algorithms, and emerging technologies.
+            Developed at the University of Cebu Lapu-Lapu and Mandaue (UCLM) – College of Computer Studies, Libraria is a
+            conversational AI discovery assistant connected directly to the CCS library&apos;s computing and technology
+            collection.
           </p>
 
           {/* Mission, Vision, and Role Cards */}
@@ -284,8 +284,8 @@ export default function AboutPage() {
                 Mission
               </span>
               <p className="mt-4 text-sm leading-relaxed text-[#5C5277]">
-                Help students, faculty, and researchers discover relevant computing books in seconds through
-                natural-language search and tailored recommendations.
+                Make computing resources easier to find and explore through intuitive, 
+                conversational book discovery and tailored recommendations.
               </p>
             </div>
 
@@ -294,8 +294,8 @@ export default function AboutPage() {
                 Vision
               </span>
               <p className="mt-4 text-sm leading-relaxed text-[#5C5277]">
-                Works alongside librarians and official catalog records—connecting AI suggestions directly to real
-                books, call numbers, and live shelf availability.
+                Create a modern, accessible library experience where intelligent discovery works hand in hand with librarians 
+                and campus collections.
               </p>
             </div>
 
@@ -304,8 +304,8 @@ export default function AboutPage() {
                 Educational Goal
               </span>
               <p className="mt-4 text-sm leading-relaxed text-[#5C5277]">
-                Eliminate search friction and support academic success by matching library resources to each
-                student&apos;s skill level, coursework, and project scope.
+                Simplify library research and support student learning by connecting learners with the right computing
+                resources through guided, conversational discovery.
               </p>
             </div>
           </div>

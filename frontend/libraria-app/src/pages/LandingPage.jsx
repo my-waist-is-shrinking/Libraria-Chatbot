@@ -20,6 +20,9 @@ import {
 // Backend base URL (defaults to local FastAPI server during development)
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
+// Sample question displayed on the hero preview card
+const CARD_PROMPT = 'Recommend an intermediate book on graph traversal and shortest-path algorithms.';
+
 // Formats exact counts into rounded marketing milestones (e.g., 174 -> "170+")
 const formatStat = (num) => {
   if (!num) return '0';
@@ -303,11 +306,21 @@ export default function LandingPage() {
                 </div>
               </div>
 
+              {/* Ask Prompt Box */}
+              <div className="mt-6 rounded-2xl border-2 border-[#251E36] bg-white/60 px-4 py-3.5 text-left">
+                <p className="text-xs font-extrabold uppercase tracking-wider text-[#4E426D]">
+                  Ask:
+                </p>
+                <p className="mt-1 text-sm font-semibold leading-snug text-[#251E36]">
+                  &ldquo;{CARD_PROMPT}&rdquo;
+                </p>
+              </div>
+
               {/* Card CTA Button */}
               <button
                 type="button"
                 onClick={handleTryGuest}
-                className="clay-button mt-8 w-full cursor-pointer rounded-full bg-[#4E426D] py-4 text-base font-extrabold text-white"
+                className="clay-button mt-6 w-full cursor-pointer rounded-full bg-[#4E426D] py-4 text-base font-extrabold text-white"
               >
                 Ask Libraria
               </button>
