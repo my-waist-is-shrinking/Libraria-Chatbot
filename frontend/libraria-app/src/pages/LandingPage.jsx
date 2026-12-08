@@ -257,7 +257,7 @@ export default function LandingPage() {
                 onClick={handleTryGuest}
                 className="clay-button inline-flex cursor-pointer items-center gap-2.5 rounded-full bg-[#4E426D] px-8 py-4 text-base font-extrabold text-white"
               >
-                Start Learning Free
+                Start Conversation
                 <ArrowRightIcon className="h-4 w-4" />
               </button>
               <button
@@ -265,7 +265,7 @@ export default function LandingPage() {
                 onClick={() => navigate('/books')}
                 className="clay-button cursor-pointer rounded-full bg-[#EFEAFC] px-8 py-4 text-base font-extrabold text-[#251E36]"
               >
-                Browse Catalog
+                Discover
               </button>
             </div>
 
@@ -320,7 +320,7 @@ export default function LandingPage() {
                 onClick={handleTryGuest}
                 className="clay-button mt-8 w-full cursor-pointer rounded-full bg-[#4E426D] py-4 text-base font-extrabold text-white"
               >
-                Ask Libraria AI
+                Ask Libraria
               </button>
 
               {/* Bottom-Left Floating Books Emoji Badge */}
