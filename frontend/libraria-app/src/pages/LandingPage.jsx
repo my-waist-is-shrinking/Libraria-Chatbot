@@ -240,9 +240,9 @@ export default function LandingPage() {
           {/* Left Column: Headline, Description, CTAs & Key Stats */}
           <div className="lg:col-span-6">
             <h1 className="text-5xl font-extrabold leading-[1.08] tracking-tight text-[#251E36] sm:text-6xl">
-              Learn Smarter,{' '}
-              <span className="text-[#F99A4B]">Verify</span>{' '}
-              Faster, Anywhere!
+              Ask Smarter,
+              <br />
+              <span className="text-[#F99A4B]">Retrieve</span> Faster!
             </h1>
 
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-[#5C5277]">

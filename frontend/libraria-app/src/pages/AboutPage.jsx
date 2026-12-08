@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { useAuth } from '../context/AuthContext';
 import {
   AcademicCapIcon,
   AdjustmentsHorizontalIcon,
@@ -168,7 +169,9 @@ const TECH_STACK = [
 ];
 
 export default function AboutPage() {
+  const { user } = useAuth();
   const { hash } = useLocation();
+  const isLoggedIn = user && user.role !== 'guest';
 
   // Smoothly scrolls an in-page section to the vertical center of the viewport
   // so the sticky top navbar never overlaps the section title
@@ -232,18 +235,29 @@ export default function AboutPage() {
 
           {/* Auth Actions (Fully rounded pill buttons) */}
           <div className="flex items-center gap-4">
-            <Link
-              to="/login"
-              className="cursor-pointer rounded-full px-4 py-2 text-sm font-bold text-[#251E36] hover:text-[#4E426D]"
-            >
-              Log In
-            </Link>
-            <Link
-              to="/signup"
-              className="clay-button cursor-pointer rounded-full bg-[#4E426D] px-6 py-2.5 text-sm font-extrabold text-white"
-            >
-              Start Free
-            </Link>
+            {isLoggedIn ? (
+              <Link
+                to="/chat"
+                className="clay-button cursor-pointer rounded-full bg-[#4E426D] px-6 py-2.5 text-sm font-extrabold text-white"
+              >
+                Open App
+              </Link>
+            ) : (
+              <>
+                <Link
+                  to="/login"
+                  className="cursor-pointer rounded-full px-4 py-2 text-sm font-bold text-[#251E36] hover:text-[#4E426D]"
+                >
+                  Log In
+                </Link>
+                <Link
+                  to="/signup"
+                  className="clay-button cursor-pointer rounded-full bg-[#4E426D] px-6 py-2.5 text-sm font-extrabold text-white"
+                >
+                  Start Free
+                </Link>
+              </>
+            )}
           </div>
         </header>
       </div>
@@ -436,10 +450,10 @@ export default function AboutPage() {
           {/* Bottom Call-to-Action (Fully rounded pill button) */}
           <div className="mt-12 text-center">
             <Link
-              to="/signup"
+              to={isLoggedIn ? '/chat' : '/signup'}
               className="clay-button inline-flex cursor-pointer items-center gap-2 rounded-full bg-[#4E426D] px-8 py-4 text-base font-extrabold text-white"
             >
-              Get Started with Libraria
+              {isLoggedIn ? 'Open Libraria Chat' : 'Get Started with Libraria'}
               <ArrowRightIcon className="h-4 w-4" />
             </Link>
           </div>
