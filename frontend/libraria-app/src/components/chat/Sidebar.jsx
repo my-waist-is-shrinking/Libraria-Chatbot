@@ -421,27 +421,28 @@ const Sidebar = ({
           </div>
         </div>
 
-        {/* Bottom settings button */}
-        <div className="border-t border-gray-200 p-2.5">
-          <button
-            onClick={() => {
-              if (user?.role === 'guest') setShowLogin(true);
-              else setAccountTab('settings');
-              setMobileMenuOpen(false);
-            }}
-            title={user?.role === 'guest' ? 'Log in' : 'Settings'}
-            className="flex h-11 w-full items-center rounded-xl px-2.5 text-sm font-semibold text-gray-600 hover:bg-gray-200/70 transition-colors duration-150"
-          >
-            <Cog6ToothIcon className="h-5 w-5 shrink-0" />
-            <span
-              className={`overflow-hidden whitespace-nowrap text-left transition-all duration-300 ease-in-out ${
-                mobileMenuOpen || sidebarOpen ? 'ml-3 max-w-[160px] opacity-100' : 'ml-0 max-w-0 opacity-0 pointer-events-none'
-              }`}
+        {/* Bottom settings button (hidden for guests) */}
+        {user?.role !== 'guest' && (
+          <div className="border-t border-gray-200 p-2.5">
+            <button
+              onClick={() => {
+                setAccountTab('settings');
+                setMobileMenuOpen(false);
+              }}
+              title="Settings"
+              className="flex h-11 w-full items-center rounded-xl px-2.5 text-sm font-semibold text-gray-600 transition-colors duration-150 hover:bg-gray-200/70"
             >
-              Settings
-            </span>
-          </button>
-        </div>
+              <Cog6ToothIcon className="h-5 w-5 shrink-0" />
+              <span
+                className={`overflow-hidden whitespace-nowrap text-left transition-all duration-300 ease-in-out ${
+                  mobileMenuOpen || sidebarOpen ? 'ml-3 max-w-[160px] opacity-100' : 'ml-0 max-w-0 opacity-0 pointer-events-none'
+                }`}
+              >
+                Settings
+              </span>
+            </button>
+          </div>
+        )}
       </aside>
 
       {/* Floating full-title tooltip on hover */}

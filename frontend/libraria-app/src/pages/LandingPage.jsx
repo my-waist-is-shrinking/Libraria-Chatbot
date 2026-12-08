@@ -4,501 +4,554 @@ import fallbackBooks from '../data/fallbackBooks.json';
 import { useAuth } from '../context/AuthContext';
 import {
   AcademicCapIcon,
+  ArrowRightIcon,
   BookOpenIcon,
   CheckBadgeIcon,
-  ChevronLeftIcon,
-  ChevronRightIcon,
+  ClockIcon,
+  CodeBracketIcon,
   CpuChipIcon,
-  LanguageIcon,
+  DevicePhoneMobileIcon,
   MinusIcon,
+  PaintBrushIcon,
   PlusIcon,
-  ShieldCheckIcon,
-  SparklesIcon,
-  StarIcon,
+  UserGroupIcon,
 } from '@heroicons/react/24/solid';
 
-// Where the FastAPI backend runs
+// Backend base URL (defaults to local FastAPI server during development)
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
-// Verified cover images matched by title keyword (works even when Supabase IDs change)
-const COVER_BY_TITLE = [
-  { match: 'common-sense guide to data structures', url: 'https://m.media-amazon.com/images/I/81qqoRH0vYL._SL1315_.jpg' },
-  { match: 'agile model-based systems engineering', url: 'https://m.media-amazon.com/images/I/81HIT6ULyBL._SL1500_.jpg' },
-  { match: 'hidden language of computer hardware', url: 'https://covers.openlibrary.org/b/isbn/9780137909100-L.jpg' },
-  { match: 'modern software engineering: doing what works', url: 'https://covers.openlibrary.org/b/isbn/9780137314911-L.jpg' },
-  { match: 'modern operating system', url: 'https://covers.openlibrary.org/b/isbn/9780133591620-L.jpg' },
-  { match: 'human-centered ai', url: 'https://covers.openlibrary.org/b/isbn/9780192845290-L.jpg' },
-  { match: 'interaction design: beyond', url: 'https://covers.openlibrary.org/b/isbn/9781119901099-L.jpg' },
-  { match: 'learning java', url: 'https://covers.openlibrary.org/b/isbn/9781492056270-L.jpg' },
-  { match: 'mastering postgresql 15', url: 'https://covers.openlibrary.org/b/isbn/9781803248349-L.jpg' },
-  { match: 'essentials of software engineering', url: 'https://covers.openlibrary.org/b/isbn/9781284228991-L.jpg' },
-  { match: 'calculus: early transcendentals', url: 'https://covers.openlibrary.org/b/isbn/9780357113516-L.jpg' },
-  { match: 'data communications and networking', url: 'https://covers.openlibrary.org/b/isbn/9780073376226-L.jpg' },
-];
-
-// Helper to get a book's cover URL by title match or database field
-const getCoverUrl = (book) => {
-  if (!book) return null;
-  const titleLower = (book.title || '').toLowerCase();
-  const found = COVER_BY_TITLE.find((item) => titleLower.includes(item.match));
-  return found ? found.url : book.cover_image;
-};
-
-// Helper to format stats into milestones (e.g. 178 -> 170+, 29 -> 20+)
+// Formats exact counts into rounded marketing milestones (e.g., 174 -> "170+")
 const formatStat = (num) => {
   if (!num) return '0';
   if (num >= 10) return `${Math.floor(num / 10) * 10}+`;
   return `${num}`;
 };
 
-// Reusable Book Cover: shows the real cover image, or a styled purple textbook cover if missing/offline
-const BookCover = ({ book, className = '' }) => {
-  const [imgError, setImgError] = useState(false);
-  const coverUrl = getCoverUrl(book);
-  const courseCode = book?.courses?.[0]?.code || 'CCS REF';
+// Static course cards using your supporting status/accent palette
+const FEATURED_COURSES = [
+  {
+    code: 'CC-COMPROG11',
+    title: 'Computer Programming 1',
+    subtitle: 'Foundational logic, loops & clean code',
+    booksCount: '18+ books',
+    year: '1st Year',
+    icon: CodeBracketIcon,
+    tileBg: 'bg-[#FDF0EF]',
+    iconColor: 'text-[#E95D55]',
+    tagBg: 'bg-[#FDF0EF] text-[#D9433E] border-[#E95D55]/30',
+  },
+  {
+    code: 'CC-DASTRUC21',
+    title: 'Data Structures & Algorithms',
+    subtitle: 'Trees, graphs, sorting & complexity',
+    booksCount: '22+ books',
+    year: '2nd Year',
+    icon: CpuChipIcon,
+    tileBg: 'bg-[#FDF0E6]',
+    iconColor: 'text-[#F99A4B]',
+    tagBg: 'bg-[#FDF0E6] text-[#251E36] border-[#FBE0CC]',
+  },
+  {
+    code: 'CS-SOFTENG31',
+    title: 'Software Engineering',
+    subtitle: 'Agile modeling, architecture & testing',
+    booksCount: '15+ books',
+    year: '3rd Year',
+    icon: PaintBrushIcon,
+    tileBg: 'bg-[#FCE7F3]',
+    iconColor: 'text-[#EC4899]',
+    tagBg: 'bg-[#FCE7F3] text-[#251E36] border-[#EC4899]/30',
+  },
+  {
+    code: 'IT-DBMS22',
+    title: 'Database Management Systems',
+    subtitle: 'SQL, indexing & PostgreSQL vectors',
+    booksCount: '14+ books',
+    year: '2nd Year',
+    icon: DevicePhoneMobileIcon,
+    tileBg: 'bg-[#EAF4FC]',
+    iconColor: 'text-[#5299E5]',
+    tagBg: 'bg-[#EAF4FC] text-[#251E36] border-[#D5E9FA]',
+  },
+];
 
-  // Reset error state whenever the cover URL changes
-  useEffect(() => {
-    setImgError(false);
-  }, [coverUrl]);
+// Four core value propositions
+const WHY_CHOOSE_US = [
+  {
+    title: 'Easy & Accessible',
+    desc: 'Find books, call numbers, and e-books anytime using plain, everyday language.',
+    icon: ClockIcon,
+    tileBg: 'bg-[#EAF4FC]',
+    iconColor: 'text-[#5299E5]',
+  },
+  {
+    title: 'Grounded in CCS Books',
+    desc: 'Pulls directly from the CCS library catalog and book collection.',
+    icon: CheckBadgeIcon,
+    tileBg: 'bg-[#E8F8F0]',
+    iconColor: 'text-[#38B27B]',
+  },
+  {
+    title: 'Course-Aligned',
+    desc: 'Textbooks are mapped directly to official CCS course codes so you never guess.',
+    icon: AcademicCapIcon,
+    tileBg: 'bg-[#FDF0E6]',
+    iconColor: 'text-[#F99A4B]',
+  },
+  {
+    title: 'Enhanced Recommendations',
+    desc: 'Ranks and tailors book suggestions to your skill level, subject, and project needs.',
+    icon: UserGroupIcon,
+    tileBg: 'bg-[#FCE7F3]',
+    iconColor: 'text-[#EC4899]',
+  },
+];
 
-  return (
-    <div
-      className={`group relative overflow-hidden bg-gradient-to-br from-[#251E36] via-[#3A2E56] to-[#4E426D] ${className}`}
-    >
-      {coverUrl && !imgError ? (
-        /* Real book cover photo */
-        <img
-          src={coverUrl}
-          alt={book?.title}
-          referrerPolicy="no-referrer"
-          onLoad={(e) => {
-            // If an external site returns a 1x1 blank pixel, switch to fallback card
-            if (e.currentTarget.naturalWidth <= 1) setImgError(true);
-          }}
-          onError={() => setImgError(true)}
-          className="h-full w-full object-fill transition duration-300 group-hover:scale-105"
-        />
-      ) : (
-        /* Fallback cover design when a book has no cover photo yet */
-        <div className="flex h-full w-full flex-col justify-between p-4 text-left text-white">
-          <span className="w-fit rounded bg-[#4E426D] px-2 py-0.5 text-[9px] font-bold uppercase">
-            {courseCode}
-          </span>
-          <p className="line-clamp-4 text-xs font-bold leading-snug text-[#EFEAFC]">
-            {book?.title || 'CCS Reference Book'}
-          </p>
-          <p className="truncate border-t border-white/15 pt-2 text-[10px] text-white/80">
-            {book?.author || 'CCS Academic Press'}
-          </p>
-        </div>
-      )}
-    </div>
-  );
-};
-
-// Questions and answers for Section 7 (Frequently Asked Questions)
+// Accordion items for the FAQ section
 const FAQ_ITEMS = [
   {
     q: 'How do I check if a book is physically available?',
-    a: 'Every book shows a live availability status, or you can type /verify <title> in the AI Chat for an instant database check.',
+    a: 'Every book displays its live shelf status and call number, or you can type /verify <title> in the AI Chat for an instant database check.',
+  },
+  {
+    q: 'How does Libraria find the right books for me?',
+    a: 'Instead of requiring exact titles, Libraria understands natural-language questions and ranks books based on your topic, skill level, and project goals.',
+  },
+  {
+    q: 'Where do Libraria’s book recommendations come from?',
+    a: 'Libraria retrieves and ranks books directly from the CCS library catalog, and lets you check real-time shelf availability using /verify.',
   },
   {
     q: 'Do I need an account to use Libraria?',
-    a: 'No. You can browse the catalog and chat as a Guest right away, or sign up to save and pin your chat history.',
-  },
-  {
-    q: 'How are books matched to my CCS subjects?',
-    a: 'Each book is linked directly to official course codes like CC-COMPROG11, CC-DASTRUC21, and CS-SOFTENG31.',
-  },
-  {
-    q: 'What languages can I use in the AI chat?',
-    a: 'You can ask in English, conversational Taglish, or Bisaya/Cebuano while keeping technical CS terms accurate.',
-  },
-  {
-    q: 'Are e-books included alongside print textbooks?',
-    a: 'Yes, the catalog indexes both physical print holdings (with call numbers) and online e-books.',
-  },
-  {
-    q: 'How does semantic search work?',
-    a: 'Libraria uses 768-dimensional vector embeddings to match your topic or question to the most relevant books.',
+    a: 'No. You can browse the catalog and use the AI assistant as a Guest right away, or sign up to save and pin your research threads.',
   },
 ];
 
-// Student and faculty reviews for Section 8 (Testimonials)
-const TESTIMONIALS = [
-  {
-    name: 'Marco Villanueva',
-    role: 'BSCS 3rd Year',
-    initials: 'MV',
-    quote:
-      'Finding reference books for Software Engineering used to take forever. Now I just ask Libraria and get exact call numbers.',
-  },
-  {
-    name: 'Prof. Elena Soriano',
-    role: 'CCS Faculty',
-    initials: 'ES',
-    quote:
-      'My students filter directly by CC-DASTRUC21 and verify which physical copies are on the shelf before visiting the library.',
-  },
-  {
-    name: 'Hannah Mae Lim',
-    role: 'BSIT 4th Year',
-    initials: 'HL',
-    quote:
-      'The /verify command is a lifesaver for our thesis literature review because every title is checked against real holdings.',
-  },
-];
+export default function LandingPage() {
+  const { user, loginAsGuest } = useAuth();
+  const navigate = useNavigate();
 
-// Study cards for Section 9 (Latest Library Guides / Blogs)
-const GUIDES = [
-  {
-    tag: 'CC-DASTRUC21',
-    title: 'Mastering Data Structures & Algorithms with Python and Java References',
-    icon: CpuChipIcon,
-  },
-  {
-    tag: 'CS-THESIS41',
-    title: 'How to Use Semantic Search & /verify for Your Senior CS Thesis',
-    icon: ShieldCheckIcon,
-  },
-  {
-    tag: 'CS-SOFTENG31',
-    title: 'Essential Reading List for Modern Software Engineering & Architecture',
-    icon: AcademicCapIcon,
-  },
-];
+  // Live catalog counts (falls back to local JSON count if backend is offline)
+  const [stats, setStats] = useState({ totalBooks: fallbackBooks.length, totalCourses: 24 });
+  // Tracks which FAQ accordion item is currently expanded (-1 = all closed)
+  const [openFaq, setOpenFaq] = useState(0);
 
-const LandingPage = () => {
-  const navigate = useNavigate(); // lets us change pages in code
-  const { user, loginAsGuest } = useAuth(); // logged-in user from AuthContext
-
-  // State: data that changes and re-draws the screen
-  const [allBooks, setAllBooks] = useState(fallbackBooks); // start with bundled offline catalog right away
-  const [openFaq, setOpenFaq] = useState(0);               // index of the open FAQ item (0 = first one open by default)
-  const [footerInput, setFooterInput] = useState('');      // text in the bottom footer input bar
-
-  // Fetch live catalog from FastAPI on mount; silently stays on fallbackBooks if backend is offline
+  // Fetch live book total from API on mount
   useEffect(() => {
-    fetch(`${API_URL}/api/books`, { headers: { 'ngrok-skip-browser-warning': 'true' } })
-      .then((res) => (res.ok ? res.json() : Promise.reject()))
+    let active = true;
+    fetch(`${API_URL}/api/books?limit=4`)
+      .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
-        if (Array.isArray(data) && data.length > 0) setAllBooks(data);
+        if (!active || !data) return;
+        if (data.total) {
+          setStats((prev) => ({ ...prev, totalBooks: data.total }));
+        }
       })
-      .catch(() => {
-        // Backend offline: keep fallbackBooks with no error message
-      });
+      .catch(() => {});
+
+    return () => {
+      active = false;
+    };
   }, []);
 
-  // Count unique courses and total available copies for the stats section
-  const courseCodes = new Set();
-  allBooks.forEach((b) => (b.courses || []).forEach((c) => courseCodes.add(c.code)));
-  const availableCopies = allBooks.reduce(
-    (sum, b) => (b.is_available ? sum + (b.copies ?? 1) : sum),
-    0
-  );
-
-  // Find a book by title keyword so it always picks the right book even when Supabase IDs change
-  const findByTitle = (keyword, fallbackIdx = 0) =>
-    allBooks.find((b) => (b.title || '').toLowerCase().includes(keyword.toLowerCase())) ||
-    allBooks[fallbackIdx % allBooks.length];
-
-  // 5 books for the Hero stepped showcase (index 2 in the middle is the tallest main book)
-  const heroBooks = [
-    findByTitle('hidden language of computer hardware', 0),
-    findByTitle('agile model-based systems engineering', 1),
-    findByTitle('common-sense guide to data structures', 2),
-    findByTitle('mastering postgresql 15', 3),
-    findByTitle('modern software engineering: doing what works', 4),
-  ];
-
-  // 3 books for Section 3 ("Find Your Books With Us" left collage)
-  const aboutBooks = [
-    findByTitle('human-centered ai', 5),
-    findByTitle('interaction design: beyond', 6),
-    findByTitle('modern operating system', 7),
-  ];
-
-  // 8 books for Section 4 ("Trending This Week" 2x4 grid)
-  const trendingBooks = [
-    findByTitle('common-sense guide to data structures', 0),
-    findByTitle('hidden language of computer hardware', 1),
-    findByTitle('modern operating system', 2),
-    findByTitle('modern software engineering: doing what works', 3),
-    findByTitle('learning java', 4),
-    findByTitle('essentials of software engineering', 5),
-    findByTitle('interaction design: beyond', 6),
-    findByTitle('mastering postgresql 15', 7),
-  ];
-
-  // 2 books for Section 6 ("Explore Our Featured Authors and Books" right collage)
-  const featuredBooks = [
-    findByTitle('calculus: early transcendentals', 8),
-    findByTitle('data communications and networking', 9),
-  ];
-
-  // Open the AI Chat (logs in as Guest first if needed so /chat doesn't redirect to /login)
-  const handleChat = () => {
+  // Starts a guest session if unauthenticated, then redirects to the AI chat workspace
+  const handleTryGuest = () => {
     if (!user) loginAsGuest();
     navigate('/chat');
   };
 
+  // Smoothly scrolls an in-page section to the vertical center of the viewport
+  // so the sticky top navbar never covers the section heading
+  const scrollToSection = (e, id) => {
+    e.preventDefault();
+    const el = document.getElementById(id);
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  };
+
   return (
-    <div className="min-h-screen bg-white text-[#251E36]">
-
-      {/* ===== 1. TOP NAVBAR + HERO SECTION (Lavender top fading into white) ===== */}
-      <div className="relative overflow-hidden bg-gradient-to-b from-[#EFEAFC]/90 via-[#F5F2FC] to-white">
-
-        {/* Top navigation bar */}
-        <header className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
-          {/* Left: Brand logo + name */}
-          <Link to="/" className="flex items-center gap-2.5">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#251E36] text-white">
-              <BookOpenIcon className="h-5 w-5" />
+    <div className="min-h-screen scroll-smooth bg-[#FFFFFF] text-[#251E36]">
+      {/* ================= STICKY FLOATING NAVBAR ================= */}
+      <div className="sticky top-5 z-40 px-4 sm:px-8">
+        <header className="mx-auto flex h-20 max-w-7xl items-center justify-between rounded-full border-2 border-[#251E36] bg-[#FFFFFF] px-5 shadow-[0_5px_0_#251E36] sm:px-8">
+          {/* Brand Logo */}
+          <Link to="/" className="flex cursor-pointer items-center gap-3">
+            <div className="flex h-11 w-11 items-center justify-center rounded-2xl border-2 border-[#251E36] bg-[#EFEAFC] text-[#251E36]">
+              <BookOpenIcon className="h-6 w-6" />
             </div>
-            <div className="leading-none">
-              <span className="block text-base font-bold text-[#251E36]">LIBRARIA</span>
-              <span className="block text-[9px] font-semibold tracking-[0.2em] uppercase text-[#4E426D]">
-                CCS Library
-              </span>
-            </div>
+            <span className="text-lg font-extrabold tracking-tight text-[#251E36]">Libraria</span>
           </Link>
 
-          {/* Center: Section links (hidden on mobile) */}
-          <nav className="hidden md:flex items-center gap-8 text-xs font-semibold text-[#5C5277]">
-            <a href="#top" className="text-[#251E36] hover:text-[#4E426D]">Home</a>
-            <a href="#about" className="hover:text-[#4E426D]">About Us</a>
-            <a href="#trending" className="hover:text-[#4E426D]">Find Books</a>
-            <a href="#featured" className="hover:text-[#4E426D]">Courses</a>
-            <a href="#faq" className="hover:text-[#4E426D]">FAQs</a>
+          {/* Primary Navigation Links */}
+          <nav className="hidden items-center gap-9 text-sm font-semibold text-[#5C5277] md:flex">
+            <a
+              href="#courses"
+              onClick={(e) => scrollToSection(e, 'courses')}
+              className="transition-colors hover:text-[#4E426D]"
+            >
+              Courses
+            </a>
+            <Link to="/about" className="transition-colors hover:text-[#4E426D]">
+              About
+            </Link>
+            <a
+              href="#faq"
+              onClick={(e) => scrollToSection(e, 'faq')}
+              className="transition-colors hover:text-[#4E426D]"
+            >
+              FAQ
+            </a>
           </nav>
 
-          {/* Right: Login + Sign Up pill buttons */}
-          <div className="flex items-center gap-2.5">
-            <Link
-              to="/login"
-              className="rounded-full border border-[#4E426D]/30 bg-white px-5 py-2 text-xs font-semibold text-[#251E36] hover:border-[#4E426D]"
-            >
-              Login
-            </Link>
-            <Link
-              to="/signup"
-              className="rounded-full bg-[#4E426D] px-5 py-2 text-xs font-semibold text-white hover:bg-[#3E3457]"
-            >
-              Sign Up
-            </Link>
+          {/* Auth Actions (Fully rounded pill buttons) */}
+          <div className="flex items-center gap-4">
+            {user && user.role !== 'guest' ? (
+              <Link
+                to="/chat"
+                className="clay-button cursor-pointer rounded-full bg-[#4E426D] px-6 py-2.5 text-sm font-extrabold text-white"
+              >
+                Open App
+              </Link>
+            ) : (
+              <>
+                <Link
+                  to="/login"
+                  className="cursor-pointer rounded-full px-4 py-2 text-sm font-bold text-[#251E36] hover:text-[#4E426D]"
+                >
+                  Log In
+                </Link>
+                <Link
+                  to="/signup"
+                  className="clay-button cursor-pointer rounded-full bg-[#4E426D] px-6 py-2.5 text-sm font-extrabold text-white"
+                >
+                  Start Free
+                </Link>
+              </>
+            )}
           </div>
         </header>
-
-        {/* Hero headline, subtitle, buttons, and 5-book showcase */}
-        <section id="top" className="mx-auto max-w-5xl px-6 pt-10 pb-6 text-center">
-          <h1 className="mx-auto max-w-2xl text-3xl font-bold tracking-tight text-[#251E36] sm:text-5xl leading-[1.15]">
-            Discover Authors and Their Contributions Effortlessly
-          </h1>
-          <p className="mx-auto mt-4 max-w-xl text-xs sm:text-sm leading-relaxed text-[#6B637B]">
-            Explore official College of Computer Studies textbooks, course-aligned syllabus
-            references, and instant AI-assisted book recommendations.
-          </p>
-
-          {/* Hero CTA buttons: Filled pill button + Round icon button with label */}
-          <div className="mt-7 flex items-center justify-center gap-4">
-            <button
-              onClick={() => navigate('/books')}
-              className="rounded-full bg-[#4E426D] px-7 py-3 text-xs font-semibold text-white shadow-sm hover:bg-[#3E3457]"
-            >
-              Explore Books
-            </button>
-            <button
-              onClick={handleChat}
-              className="inline-flex items-center gap-2.5 text-xs font-semibold text-[#251E36] hover:text-[#4E426D]"
-            >
-              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#4E426D]/30 bg-white text-[#4E426D]">
-                <SparklesIcon className="h-4 w-4" />
-              </span>
-              <span>Ask Libraria AI</span>
-            </button>
-          </div>
-
-          {/* 5-Book Stepped Showcase with large faint watermark behind */}
-          <div className="relative mt-12">
-
-            {/* White bar behind the bottom third of the books */}
-            <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-white" />
-
-            {/* 5 stepped book covers with explicit heights so they never collapse */}
-            <div className="relative z-10 mx-auto flex max-w-4xl items-end justify-center px-4">
-              {heroBooks.map((book, idx) => {
-                const sizeClasses =
-                  idx === 2
-                    ? 'w-36 h-52 sm:w-52 sm:h-72 z-30 shadow-2xl rounded-2xl shrink-0'
-                    : idx === 1 || idx === 3
-                    ? 'w-28 h-44 sm:w-44 sm:h-60 z-20 shadow-xl rounded-xl -mx-2 mb-3 shrink-0'
-                    : 'hidden sm:block w-36 h-48 z-10 shadow-lg rounded-xl -mx-2 mb-6 shrink-0';
-
-                return (
-                  <div
-                    key={idx}
-                    onClick={() => navigate('/books')}
-                    className={`cursor-pointer overflow-hidden transition hover:-translate-y-2 ${sizeClasses}`}
-                  >
-                    <BookCover book={book} className="h-full w-full" />
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-        </section>
       </div>
 
-      {/* ===== 2. 5-ICON EMBLEM STRIP ===== */}
-      <section className="mx-auto max-w-5xl px-6 py-10">
-        <div className="grid grid-cols-2 gap-6 sm:grid-cols-5 items-center justify-items-center border-y border-gray-100 py-7">
-          {['BOOKLAND', 'LIBRARY', 'OPEN BOOK', 'BOOK STORE', 'CROWN READS'].map((label) => (
-            <button
-              key={label}
-              onClick={() => navigate('/categories')}
-              className="flex flex-col items-center gap-1.5 text-[#4E426D] hover:text-[#251E36]"
-            >
-              <div className="flex h-11 w-14 items-center justify-center rounded-xl bg-[#EFEAFC]/60">
-                <BookOpenIcon className="h-6 w-6" />
-              </div>
-              <span className="text-[11px] font-bold tracking-[0.15em] text-[#251E36]">{label}</span>
-            </button>
-          ))}
-        </div>
-      </section>
+      {/* ================= HERO SECTION ================= */}
+      {/* min-h-[calc(100vh-100px)] + flex items-center centers the hero in the remaining screen height */}
+      <section className="flex min-h-[calc(100vh-100px)] items-center px-4 py-12 sm:px-8">
+        <div className="mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-12 lg:gap-8">
+          {/* Left Column: Headline, Description, CTAs & Key Stats */}
+          <div className="lg:col-span-6">
+            <h1 className="text-5xl font-extrabold leading-[1.08] tracking-tight text-[#251E36] sm:text-6xl">
+              Learn Smarter,{' '}
+              <span className="text-[#F99A4B]">Verify</span>{' '}
+              Faster, Anywhere!
+            </h1>
 
-      {/* ===== 3. "FIND YOUR BOOKS WITH US" (Book Collage + Live Stats) ===== */}
-      <section id="about" className="mx-auto max-w-5xl px-6 py-12">
-        <div className="grid items-center gap-10 lg:grid-cols-12">
-
-          {/* Left side: 2 stacked books + 1 tall book with pill button underneath */}
-          <div className="lg:col-span-6 grid grid-cols-2 gap-4">
-            <div className="flex flex-col gap-4">
-              <div onClick={() => navigate('/books')} className="h-52 sm:h-60 w-full cursor-pointer overflow-hidden rounded-2xl shadow-md">
-                <BookCover book={aboutBooks[0]} className="h-full w-full" />
-              </div>
-              <div onClick={() => navigate('/books')} className="h-52 sm:h-60 w-full cursor-pointer overflow-hidden rounded-2xl shadow-md">
-                <BookCover book={aboutBooks[1]} className="h-full w-full" />
-              </div>
-            </div>
-            <div className="flex flex-col gap-4">
-              <div onClick={() => navigate('/books')} className="h-84 sm:h-100 w-full cursor-pointer overflow-hidden rounded-2xl shadow-md">
-                <BookCover book={aboutBooks[2]} className="h-full w-full" />
-              </div>
-              <button
-                onClick={() => navigate('/books')}
-                className="flex h-16 w-full items-center justify-center rounded-full bg-[#4E426D] text-xs font-semibold text-white hover:bg-[#3E3457]"
-              >
-                Explore Catalog
-              </button>
-            </div>
-          </div>
-
-          {/* Right side: Heading, bullet points, and 3 live stat counters */}
-          <div className="lg:col-span-6 space-y-5">
-            <h2 className="text-2xl font-bold text-[#251E36] sm:text-4xl leading-tight">
-              Find Your Books<br />With Us
-            </h2>
-            <p className="text-xs sm:text-sm leading-relaxed text-[#6B637B]">
-              Libraria connects you directly with verified physical holdings and digital e-books in
-              the CCS Academic Library.
+            <p className="mt-5 max-w-lg text-lg leading-relaxed text-[#5C5277]">
+              An AI-assisted book retrieval and recommendation platform for CCS—find course-mapped textbooks, check
+              real-time shelf availability, and get suggestions tailored to your skill level and study goals.
             </p>
 
-            {/* 3 bullet points */}
-            <ul className="space-y-3 text-xs sm:text-sm text-[#5C5277]">
-              <li className="flex items-start gap-2.5">
-                <span className="mt-1.5 h-2 w-2 shrink-0 bg-[#4E426D]" />
-                <span>Semantic AI search across all Computer Studies topics.</span>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <span className="mt-1.5 h-2 w-2 shrink-0 bg-[#4E426D]" />
-                <span>Direct mapping to official CCS syllabus course codes.</span>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <span className="mt-1.5 h-2 w-2 shrink-0 bg-[#4E426D]" />
-                <span>Instant catalog verification with the /verify command.</span>
-              </li>
-            </ul>
+            {/* Primary & Secondary Action Buttons */}
+            <div className="mt-8 flex flex-wrap items-center gap-4">
+              <button
+                type="button"
+                onClick={handleTryGuest}
+                className="clay-button inline-flex cursor-pointer items-center gap-2.5 rounded-full bg-[#4E426D] px-8 py-4 text-base font-extrabold text-white"
+              >
+                Start Learning Free
+                <ArrowRightIcon className="h-4 w-4" />
+              </button>
+              <button
+                type="button"
+                onClick={() => navigate('/books')}
+                className="clay-button cursor-pointer rounded-full bg-[#EFEAFC] px-8 py-4 text-base font-extrabold text-[#251E36]"
+              >
+                Browse Catalog
+              </button>
+            </div>
 
-            {/* 3 big numbers (Books, Courses, Available Copies) */}
-            <div className="grid grid-cols-3 gap-4 pt-3 border-t border-gray-100">
+            {/* Platform Metrics */}
+            <div className="mt-10 flex flex-wrap gap-12">
               <div>
-                <p className="text-3xl font-bold text-[#251E36]">{formatStat(allBooks.length)}</p>
-                <p className="text-[11px] font-semibold text-[#6B637B]">Books<br />Indexed</p>
+                <p className="text-3xl font-extrabold text-[#251E36]">{formatStat(stats.totalBooks)}</p>
+                <p className="text-xs font-semibold text-[#6B637B]">CCS Books</p>
               </div>
               <div>
-                <p className="text-3xl font-bold text-[#251E36]">{formatStat(courseCodes.size)}</p>
-                <p className="text-[11px] font-semibold text-[#6B637B]">CCS<br />Courses</p>
-              </div>
-              <div>
-                <p className="text-3xl font-bold text-[#251E36]">{formatStat(availableCopies)}</p>
-                <p className="text-[11px] font-semibold text-[#6B637B]">Available<br />Copies</p>
+                <p className="text-3xl font-extrabold text-[#4E426D]">{formatStat(stats.totalCourses)}</p>
+                <p className="text-xs font-semibold text-[#6B637B]">CCS Courses</p>
               </div>
             </div>
           </div>
 
+          {/* Right Column: Interactive Course & AI Retrieval Preview Card */}
+          <div className="relative px-4 lg:col-span-6 lg:pl-8 lg:pr-4">
+            <div className="clay-card relative mx-auto max-w-xl bg-[#FFFFFF] p-7 sm:p-9 lg:mr-0">
+              {/* Top-Right Floating Bullseye Emoji Badge */}
+              <div className="absolute -right-4 -top-6 flex h-16 w-16 items-center justify-center rounded-2xl border-2 border-[#251E36] bg-[#FDF0EF] shadow-[0_4px_0_#251E36]">
+                <span className="select-none text-2xl leading-none" role="img" aria-label="Target">
+                  🎯
+                </span>
+              </div>
+
+              {/* Course Header */}
+              <div className="flex items-center gap-4">
+                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border-2 border-[#251E36] bg-[#FDF0E6]">
+                  <CpuChipIcon className="h-7 w-7 text-[#F99A4B]" />
+                </div>
+                <div>
+                  <h3 className="text-lg font-extrabold text-[#251E36]">Data Structures &amp; Algorithms</h3>
+                  <p className="text-sm font-medium text-[#5C5277]">CC-DASTRUC21 &bull; 22+ books</p>
+                </div>
+              </div>
+
+              {/* Catalog Coverage Progress Bar */}
+              <div className="mt-8">
+                <div className="mb-2 flex items-center justify-between text-xs font-bold">
+                  <span className="text-[#6B637B]">Catalog Coverage</span>
+                  <span className="text-[#38B27B]">CCS Holdings</span>
+                </div>
+                <div className="h-3.5 w-full overflow-hidden rounded-full border-2 border-[#251E36] bg-[#F9F9FB]">
+                  <div className="h-full w-full rounded-full bg-[#38B27B]" />
+                </div>
+              </div>
+
+              {/* Card CTA Button */}
+              <button
+                type="button"
+                onClick={handleTryGuest}
+                className="clay-button mt-8 w-full cursor-pointer rounded-full bg-[#4E426D] py-4 text-base font-extrabold text-white"
+              >
+                Ask Libraria AI
+              </button>
+
+              {/* Bottom-Left Floating Books Emoji Badge */}
+              <div className="absolute -bottom-5 -left-4 flex h-14 w-14 items-center justify-center rounded-2xl border-2 border-[#251E36] bg-[#EAF4FC] shadow-[0_3px_0_#251E36]">
+                <span className="select-none text-xl leading-none" role="img" aria-label="Books">
+                  📚
+                </span>
+              </div>
+
+              {/* Middle-Right Floating Star Emoji Badge */}
+              <div className="absolute -right-4 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#251E36] bg-[#E8F8F0] shadow-[0_3px_0_#251E36]">
+                <span className="select-none text-lg leading-none" role="img" aria-label="Star">
+                  ⭐
+                </span>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
-      {/* ===== 10. DARK FOOTER WITH INPUT BAR ===== */}
-      <footer className="bg-[#141122] text-white">
-        <div className="mx-auto max-w-4xl px-6 pt-14 pb-8 text-center">
-          {/* Centered logo + stacked name */}
-          <Link to="/" className="mx-auto inline-flex items-center gap-2.5 text-left">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#4E426D] text-white">
-              <BookOpenIcon className="h-5 w-5" />
-            </div>
-            <div className="leading-none">
-              <span className="block text-base font-bold text-white">LIBRARIA</span>
-              <span className="block text-[9px] font-semibold tracking-[0.2em] uppercase text-[#EFEAFC]/80">
-                CCS Library
-              </span>
-            </div>
-          </Link>
-
-          <h2 className="mt-4 text-xl font-bold sm:text-2xl">
-            Subscribe for the<br />Daily updates
-          </h2>
-
-          <form
-            onSubmit={(e) => {
-              e.preventDefault();
-              handleChat();
-            }}
-            className="mx-auto mt-6 flex max-w-md items-center rounded-full bg-white p-1.5"
-          >
-            <input
-              type="text"
-              value={footerInput}
-              onChange={(e) => setFooterInput(e.target.value)}
-              placeholder="Ask about a book or enter your email..."
-              className="w-full bg-transparent px-4 py-2 text-xs text-[#251E36] placeholder-[#8E8EA0] focus:outline-none"
-            />
-            <button
-              type="submit"
-              className="shrink-0 rounded-full bg-[#4E426D] px-5 py-2 text-xs font-semibold text-white hover:bg-[#3E3457]"
-            >
-              Subscribe
-            </button>
-          </form>
-
-          <div className="mt-10 flex flex-wrap justify-center gap-6 border-t border-white/10 pt-6 text-xs text-gray-400">
-            <a href="#top" className="hover:text-white">Home</a>
-            <button onClick={() => navigate('/books')} className="hover:text-white">Discover</button>
-            <button onClick={() => navigate('/categories')} className="hover:text-white">Courses</button>
-            <button onClick={handleChat} className="hover:text-white">AI Chat</button>
-            <Link to="/login" className="hover:text-white">Sign In</Link>
+      {/* ================= FEATURED COURSES SECTION ================= */}
+      <section id="courses" className="scroll-mt-28 px-4 py-16 sm:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="text-center">
+            <h2 className="text-3xl font-extrabold text-[#251E36] sm:text-4xl">Explore Featured Courses</h2>
+            <p className="mt-2.5 text-base text-[#5C5277]">
+              Jump straight into curated reference collections mapped to your CCS subjects
+            </p>
           </div>
 
-          <p className="mt-6 text-[11px] text-gray-500">
-            &copy; 2026 Libraria &middot; CCS Academic Library. All rights reserved.
+          {/* 2x2 Course Card Grid */}
+          <div className="mt-12 grid gap-6 md:grid-cols-2">
+            {FEATURED_COURSES.map((course) => {
+              const Icon = course.icon;
+              return (
+                <button
+                  key={course.code}
+                  type="button"
+                  onClick={() => navigate('/categories')}
+                  className="clay-card flex cursor-pointer items-center justify-between gap-4 bg-[#FFFFFF] p-6 text-left"
+                >
+                  <div className="flex items-center gap-4">
+                    <div
+                      className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border-2 border-[#251E36] ${course.tileBg}`}
+                    >
+                      <Icon className={`h-7 w-7 ${course.iconColor}`} />
+                    </div>
+                    <div>
+                      <h3 className="text-base font-extrabold text-[#251E36]">{course.title}</h3>
+                      <p className="mt-0.5 text-xs text-[#5C5277]">{course.subtitle}</p>
+                      <div className="mt-2.5 flex flex-wrap items-center gap-3 text-xs font-semibold text-[#6B637B]">
+                        <span>{course.code}</span>
+                        <span>&bull;</span>
+                        <span>{course.booksCount}</span>
+                      </div>
+                    </div>
+                  </div>
+                  <span className={`shrink-0 rounded-full border px-3.5 py-1 text-xs font-bold ${course.tagBg}`}>
+                    {course.year}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="mt-10 text-center">
+            <button
+              type="button"
+              onClick={() => navigate('/categories')}
+              className="clay-button inline-flex cursor-pointer items-center gap-2 rounded-full bg-[#EFEAFC] px-8 py-3.5 text-sm font-extrabold text-[#251E36]"
+            >
+              View All Courses
+              <ArrowRightIcon className="h-4 w-4" />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* ================= VALUE PROPOSITIONS SECTION ================= */}
+      <section className="px-4 py-16 sm:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="text-center">
+            <h2 className="text-3xl font-extrabold text-[#251E36] sm:text-4xl">
+              Everything You Need to Succeed
+            </h2>
+          </div>
+
+          {/* 4-Column Feature Grid */}
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {WHY_CHOOSE_US.map((item) => {
+              const Icon = item.icon;
+              return (
+                <div key={item.title} className="soft-card bg-[#F9F9FB] p-7 text-center">
+                  <div
+                    className={`mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-2xl border-2 border-[#251E36] ${item.tileBg}`}
+                  >
+                    <Icon className={`h-7 w-7 ${item.iconColor}`} />
+                  </div>
+                  <h3 className="text-base font-extrabold text-[#251E36]">{item.title}</h3>
+                  <p className="mt-2 text-xs leading-relaxed text-[#5C5277]">{item.desc}</p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* ================= FAQ ACCORDION SECTION ================= */}
+      <section id="faq" className="scroll-mt-28 px-4 py-14 sm:px-8">
+        <div className="mx-auto max-w-4xl">
+          <h2 className="mb-8 text-center text-3xl font-extrabold text-[#251E36]">
+            Frequently Asked Questions
+          </h2>
+          <div className="space-y-3.5">
+            {FAQ_ITEMS.map((item, idx) => {
+              const isOpen = openFaq === idx;
+              return (
+                <div key={item.q} className="clay-card overflow-hidden bg-[#FFFFFF]">
+                  <button
+                    type="button"
+                    onClick={() => setOpenFaq(isOpen ? -1 : idx)}
+                    className="flex w-full cursor-pointer items-center justify-between px-6 py-4 text-left text-sm font-bold text-[#251E36]"
+                  >
+                    <span>{item.q}</span>
+                    {isOpen ? (
+                      <MinusIcon className="h-4 w-4 shrink-0 text-[#4E426D]" />
+                    ) : (
+                      <PlusIcon className="h-4 w-4 shrink-0 text-[#4E426D]" />
+                    )}
+                  </button>
+                  {isOpen && (
+                    <div className="border-t-2 border-[#EFEAFC] px-6 pb-4 pt-3 text-xs leading-relaxed text-[#5C5277]">
+                      {item.a}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* ================= BOTTOM CALL-TO-ACTION BANNER ================= */}
+      <section className="px-4 py-16 sm:px-8">
+        <div className="mx-auto max-w-7xl rounded-3xl border-2 border-[#251E36] bg-[#F9F9FB] p-10 text-center shadow-[0_6px_0_#251E36] sm:p-14">
+          <span className="clay-pill inline-block bg-[#EFEAFC] px-4 py-1 text-xs font-bold text-[#4E426D]">
+            Ready to Start?
+          </span>
+          <h2 className="mt-4 text-3xl font-extrabold text-[#251E36] sm:text-4xl">
+            Join Libraria &amp; Study With Confidence
+          </h2>
+          <p className="mx-auto mt-3 max-w-xl text-sm text-[#5C5277]">
+            Create a free student account to save and pin your research chats, or jump right in as a Guest.
           </p>
+          <div className="mt-8 flex flex-wrap justify-center gap-4">
+            <Link
+              to="/signup"
+              className="clay-button cursor-pointer rounded-full bg-[#4E426D] px-8 py-4 text-sm font-extrabold text-white"
+            >
+              Create Free Account
+            </Link>
+            <button
+              type="button"
+              onClick={handleTryGuest}
+              className="clay-button cursor-pointer rounded-full bg-[#FFFFFF] px-8 py-4 text-sm font-extrabold text-[#251E36]"
+            >
+              Try as Guest
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* ================= FOOTER ================= */}
+      <footer className="border-t border-[#EFEAFC] bg-[#FFFFFF] py-14 text-xs text-[#6B637B]">
+        <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:grid-cols-2 sm:px-8 lg:grid-cols-4">
+          {/* Brand Summary */}
+          <div>
+            <div className="flex items-center gap-2.5">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl border-2 border-[#251E36] bg-[#EFEAFC] text-[#251E36]">
+                <BookOpenIcon className="h-5 w-5" />
+              </div>
+              <span className="text-base font-extrabold text-[#251E36]">Libraria</span>
+            </div>
+            <p className="mt-3 leading-relaxed text-[#5C5277]">
+              AI-assisted book retrieval and enhanced book recommendations for CCS students and faculty.
+            </p>
+          </div>
+
+          {/* Catalog Links */}
+          <div>
+            <h4 className="font-extrabold text-[#251E36]">Catalog</h4>
+            <ul className="mt-3 space-y-2">
+              <li><Link to="/categories" className="hover:text-[#4E426D]">Browse Courses</Link></li>
+              <li><Link to="/books" className="hover:text-[#4E426D]">Book Shelf</Link></li>
+              <li><button type="button" onClick={handleTryGuest} className="cursor-pointer hover:text-[#4E426D]">AI Chat</button></li>
+            </ul>
+          </div>
+
+          {/* Platform Links */}
+          <div>
+            <h4 className="font-extrabold text-[#251E36]">Platform</h4>
+            <ul className="mt-3 space-y-2">
+              <li><Link to="/about" className="hover:text-[#4E426D]">About Libraria</Link></li>
+              <li><Link to="/about#architecture" className="hover:text-[#4E426D]">Architecture</Link></li>
+              <li><Link to="/about#tech" className="hover:text-[#4E426D]">Tech Stack</Link></li>
+            </ul>
+          </div>
+
+          {/* Account Links */}
+          <div>
+            <h4 className="font-extrabold text-[#251E36]">Account</h4>
+            <ul className="mt-3 space-y-2">
+              <li><Link to="/login" className="hover:text-[#4E426D]">Log In</Link></li>
+              <li><Link to="/signup" className="hover:text-[#4E426D]">Sign Up</Link></li>
+              <li>
+                <a
+                  href="#faq"
+                  onClick={(e) => scrollToSection(e, 'faq')}
+                  className="hover:text-[#4E426D]"
+                >
+                  FAQ
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="mx-auto mt-10 max-w-7xl border-t border-[#EFEAFC] px-4 pt-6 text-center text-[#8E8EA0] sm:px-8 sm:text-left">
+          <p>&copy; {new Date().getFullYear()} Libraria — CCS Smart Library Platform.</p>
         </div>
       </footer>
-
     </div>
   );
-};
-
-export default LandingPage;
+}

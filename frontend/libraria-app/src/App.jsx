@@ -3,6 +3,7 @@ import { useAuth } from './context/AuthContext';
 import LoginPage from './pages/auth/LoginPage';
 import SignUpPage from './pages/auth/SignUpPage';
 import LandingPage from './pages/LandingPage';
+import AboutPage from './pages/AboutPage';
 import Chat from './components/chat/Chat'; // change this path if your Chat.jsx is somewhere else
 import ForgotPasswordPage from './pages/auth/ForgotPasswordPage';
 import ResetPasswordPage from './pages/auth/ResetPasswordPage';
@@ -17,6 +18,9 @@ function App() {
     <Routes>
       {/* Public Landing Page at root (/) */}
       <Route path="/" element={<LandingPage />} />
+
+      {/* Public About Page */}
+      <Route path="/about" element={<AboutPage />} />
 
       {/* Already logged in as a real user? Skip the login page (guests can still open /login) */}
       <Route path="/login" element={user && user.role !== 'guest' ? <Navigate to="/chat" /> : <LoginPage />} />
