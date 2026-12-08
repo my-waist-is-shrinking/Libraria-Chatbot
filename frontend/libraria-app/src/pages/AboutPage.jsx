@@ -2,121 +2,122 @@ import React, { useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import {
-  AcademicCapIcon,
   AdjustmentsHorizontalIcon,
   ArrowRightIcon,
+  BoltIcon,
   BookOpenIcon,
+  ChatBubbleLeftRightIcon,
   CheckBadgeIcon,
   CircleStackIcon,
+  ClockIcon,
   CloudIcon,
   CodeBracketIcon,
-  CpuChipIcon,
   ExclamationTriangleIcon,
+  MapPinIcon,
   ServerStackIcon,
-  ShieldCheckIcon,
 } from '@heroicons/react/24/solid';
 
-// Core system limitations addressed by Libraria
+// Core pain points identified in traditional library search workflows
 const CHALLENGES = [
   {
-    title: 'Rigid Keyword Search',
-    desc: 'Standard catalogs struggle when students search by concept, topic, or syllabus instead of exact book titles.',
+    title: 'Time-Consuming Browsing',
+    desc: 'Students spend too much time sorting through long result lists or browsing shelves to find a suitable book.',
     tileBg: 'bg-[#FDF0EF]',
     iconColor: 'text-[#E95D55]',
   },
   {
-    title: 'Information Overload',
-    desc: 'Browsing large collections without personalized ranking makes it hard to pick the right book for your skill level.',
+    title: 'Strict Keyword Dependence',
+    desc: 'Standard catalogs struggle when students search by topic or study goal without knowing exact book titles.',
     tileBg: 'bg-[#FDF0E6]',
     iconColor: 'text-[#F99A4B]',
   },
   {
-    title: 'Disconnected Course Mapping',
-    desc: 'Students spend extra time guessing which textbooks and guides match their specific CCS subjects.',
+    title: 'Unavailable or Misplaced Books',
+    desc: 'Students waste trips to the shelves only to find a title is already checked out, unavailable, or missing.',
     tileBg: 'bg-[#FCE7F3]',
     iconColor: 'text-[#EC4899]',
   },
   {
-    title: 'Generic Search Tools',
-    desc: 'General search engines and chatbots are not connected to local campus library holdings or live shelf status.',
+    title: 'Lack of Personalization',
+    desc: 'Undifferentiated results ignore skill level and project needs, while limited staff hours delay timely guidance.',
     tileBg: 'bg-[#EAF4FC]',
     iconColor: 'text-[#5299E5]',
   },
 ];
 
-// Platform capabilities displayed in the 3-column Key Features grid
+// Core system capabilities and user-evaluated priorities
 const KEY_FEATURES = [
   {
-    icon: CpuChipIcon,
-    title: 'AI-Assisted Book Retrieval',
-    desc: 'Interprets natural-language study queries and retrieves relevant matches from CCS library holdings.',
+    icon: BoltIcon,
+    title: 'Fast Conversational Retrieval',
+    desc: 'Delivers quick book lookups and grounded answers to make finding computing resources effortless.',
     tileBg: 'bg-[#FDF0E6]',
     iconColor: 'text-[#F99A4B]',
   },
   {
-    icon: AdjustmentsHorizontalIcon,
-    title: 'Enhanced Recommendations',
-    desc: 'Ranks and tailors book suggestions to your academic level, project scope, and study interests.',
-    tileBg: 'bg-[#EAF4FC]',
-    iconColor: 'text-[#5299E5]',
-  },
-  {
-    icon: CheckBadgeIcon,
-    title: 'Live /verify Command',
-    desc: 'Checks any title directly against library records for real-time shelf availability.',
+    icon: MapPinIcon,
+    title: 'Live Availability & Shelf Location',
+    desc: 'Shows whether a recommended book is available and where to find it on the shelf before you visit.',
     tileBg: 'bg-[#E8F8F0]',
     iconColor: 'text-[#38B27B]',
   },
   {
-    icon: AcademicCapIcon,
-    title: 'CCS Course Filtering',
-    desc: 'Browse resources mapped to official course codes like CC-COMPROG11 and CS-SOFTENG31.',
+    icon: ChatBubbleLeftRightIcon,
+    title: 'Natural-Language Queries',
+    desc: 'Ask for books in everyday language by topic, course, or project goal instead of rigid search forms.',
+    tileBg: 'bg-[#EAF4FC]',
+    iconColor: 'text-[#5299E5]',
+  },
+  {
+    icon: AdjustmentsHorizontalIcon,
+    title: 'Summaries & Comparisons',
+    desc: 'Provides plain-language overviews and side-by-side comparisons to help you pick the right book.',
     tileBg: 'bg-[#FCE7F3]',
     iconColor: 'text-[#EC4899]',
   },
   {
-    icon: ShieldCheckIcon,
-    title: 'Role-Based Workspaces',
-    desc: 'Dedicated views for Students, Guests, Librarians, and Administrators.',
+    icon: ClockIcon,
+    title: 'Outside-Hours Access',
+    desc: 'Lets students search the CCS collection, check book details, and plan their library visits even after desk hours.',
     tileBg: 'bg-[#FDF0EF]',
     iconColor: 'text-[#E95D55]',
   },
   {
-    icon: BookOpenIcon,
-    title: 'Print + Digital Holdings',
-    desc: 'Unified search across physical shelf call numbers, programming guides, and e-books.',
+    icon: CheckBadgeIcon,
+    title: 'Catalog Grounding & /verify',
+    desc: 'Grounds every recommendation in official UCLM CCS library holdings and lets you verify any title directly.',
     tileBg: 'bg-[#EFEAFC]',
     iconColor: 'text-[#4E426D]',
   },
 ];
 
-// Step-by-step student workflow
+// Step-by-step student study workflow
 const WORKFLOW_STEPS = [
   {
     step: '01',
-    title: 'Pick a Course or Ask a Question',
-    desc: 'Choose a CCS subject or describe your topic, skill level, and project needs in the chat.',
+    title: 'Share Your Study Goal',
+    desc: 'Ask about a CCS subject, programming topic, or capstone requirement in everyday language.',
     badgeBg: 'bg-[#EAF4FC]',
     badgeText: 'text-[#5299E5]',
   },
   {
     step: '02',
-    title: 'Smart Retrieval & Ranking',
-    desc: 'Libraria searches the catalog and ranks the most relevant books for your request.',
+    title: 'Explore Tailored Picks',
+    desc: 'Browse computing books matched to your skill level, with plain-language summaries to help you compare.',
     badgeBg: 'bg-[#FDF0E6]',
     badgeText: 'text-[#F99A4B]',
   },
   {
     step: '03',
-    title: 'Verify Shelf Availability',
-    desc: 'Check live copy counts, call numbers, or run /verify <title> before visiting the library.',
+    title: 'Check Shelf & Call Number',
+    desc: 'Verify live copy availability and shelf locations before heading to the CCS library.',
     badgeBg: 'bg-[#E8F8F0]',
     badgeText: 'text-[#38B27B]',
   },
   {
     step: '04',
-    title: 'Save & Pin Your Research',
-    desc: 'Sign in to keep your study threads organized and pinned for exams, labs, or capstone work.',
+    title: 'Save Your Study Threads',
+    desc: 'Sign in to keep your book recommendations organized for exams, lab activities, and research.',
     badgeBg: 'bg-[#EFEAFC]',
     badgeText: 'text-[#4E426D]',
   },
@@ -127,35 +128,35 @@ const TECH_STACK = [
   {
     name: 'React 19 + Vite',
     category: 'Frontend',
-    desc: 'Fast SPA with Tailwind CSS v4 & Headless UI',
+    desc: 'Fast browser SPA built with Tailwind CSS v4 & Headless UI',
     tileBg: 'bg-[#EAF4FC]',
     iconColor: 'text-[#5299E5]',
   },
   {
     name: 'FastAPI (Python)',
     category: 'Backend API',
-    desc: 'Async REST endpoints & auth middleware',
+    desc: 'Async REST endpoints, RAG orchestration & auth middleware',
     tileBg: 'bg-[#E8F8F0]',
     iconColor: 'text-[#38B27B]',
   },
   {
     name: 'PostgreSQL + pgvector',
-    category: 'Database',
-    desc: 'Book catalog + 768-dim vector search',
+    category: 'Vector Database',
+    desc: 'CCS bibliographic records + semantic vector embeddings',
     tileBg: 'bg-[#EFEAFC]',
     iconColor: 'text-[#4E426D]',
   },
   {
     name: 'Supabase',
     category: 'Auth & Storage',
-    desc: 'Managed Postgres, JWT auth, and user roles',
+    desc: 'Managed Postgres, JWT authentication, and user roles',
     tileBg: 'bg-[#FCE7F3]',
     iconColor: 'text-[#EC4899]',
   },
   {
-    name: 'LangChain / LLM RAG',
-    category: 'AI Engine',
-    desc: 'Grounded natural-language retrieval & recommendation ranking',
+    name: 'Gemini Flash + Ollama',
+    category: 'AI & Fallback',
+    desc: 'Primary cloud LLM with local Ollama fallback execution',
     tileBg: 'bg-[#FDF0E6]',
     iconColor: 'text-[#F99A4B]',
   },
@@ -205,7 +206,7 @@ export default function AboutPage() {
             <span className="text-lg font-extrabold tracking-tight text-[#251E36]">Libraria</span>
           </Link>
 
-          {/* Navigation Links (centered smooth-scroll for in-page sections) */}
+          {/* Navigation Links */}
           <nav className="hidden items-center gap-9 text-sm font-semibold text-[#5C5277] md:flex">
             <Link to="/" className="transition-colors hover:text-[#4E426D]">
               Home
@@ -218,11 +219,11 @@ export default function AboutPage() {
               Overview
             </a>
             <a
-              href="#architecture"
-              onClick={(e) => scrollToSection(e, 'architecture')}
+              href="#how-it-works"
+              onClick={(e) => scrollToSection(e, 'how-it-works')}
               className="transition-colors hover:text-[#4E426D]"
             >
-              System
+              How It Works
             </a>
             <a
               href="#tech"
@@ -233,7 +234,7 @@ export default function AboutPage() {
             </a>
           </nav>
 
-          {/* Auth Actions (Fully rounded pill buttons) */}
+          {/* Auth Actions */}
           <div className="flex items-center gap-4">
             {isLoggedIn ? (
               <Link
@@ -254,7 +255,7 @@ export default function AboutPage() {
                   to="/signup"
                   className="clay-button cursor-pointer rounded-full bg-[#4E426D] px-6 py-2.5 text-sm font-extrabold text-white"
                 >
-                  Start Free
+                  Sign Up
                 </Link>
               </>
             )}
@@ -265,23 +266,26 @@ export default function AboutPage() {
       {/* ================= 1. THE PROJECT (Full-Viewport Opening) ================= */}
       <section id="project" className="flex min-h-[calc(100vh-100px)] scroll-mt-28 items-center px-4 py-12 sm:px-8">
         <div className="mx-auto w-full max-w-7xl">
-          <h1 className="max-w-4xl text-4xl font-extrabold leading-tight text-[#251E36] sm:text-5xl">
-            Smarter book retrieval &amp; tailored recommendations built for CCS coursework.
+          <h1 className="max-w-3xl text-4xl font-extrabold leading-[1.12] tracking-tight text-[#251E36] sm:text-5xl">
+            Smarter book retrieval and{' '}
+            <span className="text-[#F99A4B]">tailored recommendations</span>{' '}
+            for CCS students.
           </h1>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-[#5C5277]">
-            Libraria is an AI-assisted book retrieval and enhanced book recommendation platform built for the College
-            of Computer Studies.
+          <p className="mt-4 max-w-3xl text-lg leading-relaxed text-[#5C5277]">
+            Developed at the University of Cebu Lapu-Lapu and Mandaue (UCLM) – College of Computer Studies, Libraria is
+            a conversational AI discovery assistant grounded in the CCS library&apos;s bibliographic collection across
+            programming, IT, computer science, algorithms, and emerging technologies.
           </p>
 
-          {/* Mission, Vision, and Educational Goal Cards */}
+          {/* Mission, Vision, and Role Cards */}
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             <div className="clay-card bg-[#FFFFFF] p-7">
               <span className="inline-block rounded-full border-2 border-[#251E36] bg-[#FDF0EF] px-3.5 py-0.5 text-xs font-bold text-[#D9433E]">
                 Mission
               </span>
               <p className="mt-4 text-sm leading-relaxed text-[#5C5277]">
-                Help students, faculty, and researchers find course-aligned textbooks and programming guides in
-                seconds using natural-language search.
+                Help students, faculty, and researchers discover relevant computing books in seconds through
+                natural-language search and tailored recommendations.
               </p>
             </div>
 
@@ -290,8 +294,8 @@ export default function AboutPage() {
                 Vision
               </span>
               <p className="mt-4 text-sm leading-relaxed text-[#5C5277]">
-                A reliable campus discovery hub that connects AI recommendations to real library books and helps
-                students check shelf availability before visiting.
+                Works alongside librarians and official catalog records—connecting AI suggestions directly to real
+                books, call numbers, and live shelf availability.
               </p>
             </div>
 
@@ -300,8 +304,8 @@ export default function AboutPage() {
                 Educational Goal
               </span>
               <p className="mt-4 text-sm leading-relaxed text-[#5C5277]">
-                Reduce search friction and support student learning by matching resources to academic levels and
-                project needs.
+                Eliminate search friction and support academic success by matching library resources to each
+                student&apos;s skill level, coursework, and project scope.
               </p>
             </div>
           </div>
@@ -315,7 +319,7 @@ export default function AboutPage() {
             Challenges in Current Systems
           </h2>
           <p className="mt-2 max-w-2xl text-base text-[#5C5277]">
-            Why standard library catalogs and generic search tools fall short for technical coursework.
+            Key pain points students face with keyword-dependent catalogs and manual shelf browsing.
           </p>
           <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {CHALLENGES.map((item) => (
@@ -337,6 +341,9 @@ export default function AboutPage() {
       <section className="px-4 py-14 sm:px-8">
         <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-extrabold text-[#251E36]">Key Features</h2>
+          <p className="mt-2 max-w-2xl text-base text-[#5C5277]">
+            Built around real student research habits and academic library workflows.
+          </p>
           <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {KEY_FEATURES.map((feat) => {
               const Icon = feat.icon;
@@ -356,58 +363,13 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ================= 4. SYSTEM ARCHITECTURE ================= */}
-      <section id="architecture" className="scroll-mt-28 px-4 py-14 sm:px-8">
-        <div className="mx-auto max-w-7xl">
-          <h2 className="text-3xl font-extrabold text-[#251E36]">System Architecture</h2>
-          <p className="mt-2 max-w-2xl text-base text-[#5C5277]">
-            A clean three-tier architecture connecting the React client, FastAPI RAG service, and PostgreSQL vector store.
-          </p>
-
-          <div className="mt-8 grid items-stretch gap-6 md:grid-cols-3">
-            {/* Tier 1: Presentation Layer */}
-            <div className="clay-card bg-[#FFFFFF] p-7 text-center">
-              <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl border-2 border-[#251E36] bg-[#EAF4FC]">
-                <CodeBracketIcon className="h-7 w-7 text-[#5299E5]" />
-              </div>
-              <span className="text-[11px] font-bold uppercase tracking-wider text-[#4E426D]">Presentation Layer</span>
-              <h3 className="mt-1 text-lg font-extrabold text-[#251E36]">React + Tailwind UI</h3>
-              <p className="mt-2 text-xs leading-relaxed text-[#5C5277]">
-                Chat workspace, course catalog, /verify commands, and role-based admin/librarian dashboards.
-              </p>
-            </div>
-
-            {/* Tier 2: Application & AI Layer */}
-            <div className="clay-card bg-[#FFFFFF] p-7 text-center">
-              <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl border-2 border-[#251E36] bg-[#FDF0E6]">
-                <ServerStackIcon className="h-7 w-7 text-[#F99A4B]" />
-              </div>
-              <span className="text-[11px] font-bold uppercase tracking-wider text-[#4E426D]">Application &amp; AI Layer</span>
-              <h3 className="mt-1 text-lg font-extrabold text-[#251E36]">FastAPI + RAG Pipeline</h3>
-              <p className="mt-2 text-xs leading-relaxed text-[#5C5277]">
-                Handles JWT auth, query interpretation, semantic ranking, and grounded LLM responses.
-              </p>
-            </div>
-
-            {/* Tier 3: Data Layer */}
-            <div className="clay-card bg-[#FFFFFF] p-7 text-center">
-              <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl border-2 border-[#251E36] bg-[#EFEAFC]">
-                <CircleStackIcon className="h-7 w-7 text-[#4E426D]" />
-              </div>
-              <span className="text-[11px] font-bold uppercase tracking-wider text-[#4E426D]">Data Layer</span>
-              <h3 className="mt-1 text-lg font-extrabold text-[#251E36]">Supabase PostgreSQL</h3>
-              <p className="mt-2 text-xs leading-relaxed text-[#5C5277]">
-                Stores the book catalog, course mappings, chat history, and 768-dim pgvector embeddings.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ================= 5. HOW IT WORKS ================= */}
-      <section className="px-4 py-14 sm:px-8">
+      {/* ================= 4. HOW IT WORKS ================= */}
+      <section id="how-it-works" className="scroll-mt-28 px-4 py-14 sm:px-8">
         <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-extrabold text-[#251E36]">How It Works</h2>
+          <p className="mt-2 max-w-2xl text-base text-[#5C5277]">
+            Four simple steps to find the right computing books and study resources for your classes.
+          </p>
           <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {WORKFLOW_STEPS.map((item) => (
               <div key={item.step} className="clay-card bg-[#FFFFFF] p-6">
@@ -420,6 +382,54 @@ export default function AboutPage() {
                 <p className="mt-2 text-xs leading-relaxed text-[#5C5277]">{item.desc}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ================= 5. SYSTEM ARCHITECTURE ================= */}
+      <section id="architecture" className="scroll-mt-28 px-4 py-14 sm:px-8">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="text-3xl font-extrabold text-[#251E36]">System Architecture</h2>
+          <p className="mt-2 max-w-2xl text-base text-[#5C5277]">
+            A three-tier architecture connecting the browser interface, FastAPI RAG service, and vector catalog store.
+          </p>
+
+          <div className="mt-8 grid items-stretch gap-6 md:grid-cols-3">
+            {/* Tier 1: Presentation Layer */}
+            <div className="clay-card bg-[#FFFFFF] p-7 text-center">
+              <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl border-2 border-[#251E36] bg-[#EAF4FC]">
+                <CodeBracketIcon className="h-7 w-7 text-[#5299E5]" />
+              </div>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-[#4E426D]">Presentation Layer</span>
+              <h3 className="mt-1 text-lg font-extrabold text-[#251E36]">React + Tailwind UI</h3>
+              <p className="mt-2 text-xs leading-relaxed text-[#5C5277]">
+                Conversational chat, course catalog, /verify lookups, and role-based librarian/admin views.
+              </p>
+            </div>
+
+            {/* Tier 2: Application & AI Layer */}
+            <div className="clay-card bg-[#FFFFFF] p-7 text-center">
+              <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl border-2 border-[#251E36] bg-[#FDF0E6]">
+                <ServerStackIcon className="h-7 w-7 text-[#F99A4B]" />
+              </div>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-[#4E426D]">Application &amp; AI Layer</span>
+              <h3 className="mt-1 text-lg font-extrabold text-[#251E36]">FastAPI + Hybrid RAG</h3>
+              <p className="mt-2 text-xs leading-relaxed text-[#5C5277]">
+                Handles intent analysis, semantic + collaborative ranking, and Gemini Flash / Ollama generation.
+              </p>
+            </div>
+
+            {/* Tier 3: Data Layer */}
+            <div className="clay-card bg-[#FFFFFF] p-7 text-center">
+              <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl border-2 border-[#251E36] bg-[#EFEAFC]">
+                <CircleStackIcon className="h-7 w-7 text-[#4E426D]" />
+              </div>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-[#4E426D]">Data Layer</span>
+              <h3 className="mt-1 text-lg font-extrabold text-[#251E36]">Supabase PostgreSQL</h3>
+              <p className="mt-2 text-xs leading-relaxed text-[#5C5277]">
+                Stores authoritative CCS bibliographic records, availability counts, chat threads, and pgvector embeddings.
+              </p>
+            </div>
           </div>
         </div>
       </section>
@@ -447,7 +457,7 @@ export default function AboutPage() {
             ))}
           </div>
 
-          {/* Bottom Call-to-Action (Fully rounded pill button) */}
+          {/* Bottom Call-to-Action */}
           <div className="mt-12 text-center">
             <Link
               to={isLoggedIn ? '/chat' : '/signup'}

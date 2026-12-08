@@ -225,7 +225,7 @@ export default function LandingPage() {
                   to="/signup"
                   className="clay-button cursor-pointer rounded-full bg-[#4E426D] px-6 py-2.5 text-sm font-extrabold text-white"
                 >
-                  Start Free
+                  Sign Up
                 </Link>
               </>
             )}
@@ -300,17 +300,6 @@ export default function LandingPage() {
                 <div>
                   <h3 className="text-lg font-extrabold text-[#251E36]">Data Structures &amp; Algorithms</h3>
                   <p className="text-sm font-medium text-[#5C5277]">CC-DASTRUC21 &bull; 22+ books</p>
-                </div>
-              </div>
-
-              {/* Catalog Coverage Progress Bar */}
-              <div className="mt-8">
-                <div className="mb-2 flex items-center justify-between text-xs font-bold">
-                  <span className="text-[#6B637B]">Catalog Coverage</span>
-                  <span className="text-[#38B27B]">CCS Holdings</span>
-                </div>
-                <div className="h-3.5 w-full overflow-hidden rounded-full border-2 border-[#251E36] bg-[#F9F9FB]">
-                  <div className="h-full w-full rounded-full bg-[#38B27B]" />
                 </div>
               </div>
 
