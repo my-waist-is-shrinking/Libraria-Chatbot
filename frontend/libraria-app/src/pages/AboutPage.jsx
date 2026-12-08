@@ -266,7 +266,7 @@ export default function AboutPage() {
       <section id="project" className="flex min-h-[calc(100vh-100px)] scroll-mt-28 items-center px-4 py-12 sm:px-8">
         <div className="mx-auto w-full max-w-7xl">
           <h1 className="max-w-4xl text-4xl font-extrabold leading-tight text-[#251E36] sm:text-5xl">
-            Smarter book retrieval &amp; tailored recommendations gbuilt for CCS coursework.
+            Smarter book retrieval &amp; tailored recommendations built for CCS coursework.
           </h1>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-[#5C5277]">
             Libraria is an AI-assisted book retrieval and enhanced book recommendation platform built for the College
