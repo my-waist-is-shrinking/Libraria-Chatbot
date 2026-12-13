@@ -21,7 +21,11 @@ import {
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
 // Sample question displayed on the hero preview card
-const CARD_PROMPT = 'Recommend an intermediate book on graph traversal and shortest-path algorithms.';
+const CARD_PROMPTS = [
+  'Recommend an intermediate book on graph traversal and shortest-path algorithms.',
+  'Find beginner-friendly books on operating systems and concurrency.',
+  'What are the best textbooks for learning relational database design?',
+];
 
 // Formats exact counts into rounded marketing milestones (e.g., 174 -> "170+")
 const formatStat = (num) => {
@@ -134,10 +138,16 @@ export default function LandingPage() {
   const { user, loginAsGuest } = useAuth();
   const navigate = useNavigate();
 
+  
+  const [cardPrompt] = useState(
+    () => CARD_PROMPTS[Math.floor(Math.random() * CARD_PROMPTS.length)]
+  );
+
   // Live catalog counts (falls back to local JSON count if backend is offline)
   const [stats, setStats] = useState({ totalBooks: fallbackBooks.length, totalCourses: 24 });
   // Tracks which FAQ accordion item is currently expanded (-1 = all closed)
   const [openFaq, setOpenFaq] = useState(0);
+
 
   // Fetch live book total from API on mount
   useEffect(() => {
@@ -158,9 +168,14 @@ export default function LandingPage() {
   }, []);
 
   // Starts a guest session if unauthenticated, then redirects to the AI chat workspace
-  const handleTryGuest = () => {
+  const handleTryGuest = (promptText = '') => {
     if (!user) loginAsGuest();
-    navigate('/chat');
+    navigate(
+      '/chat',
+      typeof promptText === 'string' && promptText
+        ? { state: { initialPrompt: promptText } }
+        : undefined
+    );
   };
 
   // Smoothly scrolls an in-page section to the vertical center of the viewport
@@ -312,14 +327,14 @@ export default function LandingPage() {
                   Ask:
                 </p>
                 <p className="mt-1 text-sm font-semibold leading-snug text-[#251E36]">
-                  &ldquo;{CARD_PROMPT}&rdquo;
+                  &ldquo;{cardPrompt}&rdquo;
                 </p>
               </div>
 
               {/* Card CTA Button */}
               <button
                 type="button"
-                onClick={handleTryGuest}
+                onClick={() => handleTryGuest(cardPrompt)}
                 className="clay-button mt-6 w-full cursor-pointer rounded-full bg-[#4E426D] py-4 text-base font-extrabold text-white"
               >
                 Ask Libraria

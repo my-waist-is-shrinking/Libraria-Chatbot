@@ -103,6 +103,16 @@ const Chat = () => {
     }
   }, [messages.length, activeChatId, isLoading, location.pathname]);
 
+    // Pre-fill input when navigated from LandingPage with an initialPrompt
+  useEffect(() => {
+    const initialPrompt = location.state?.initialPrompt;
+    if (initialPrompt) {
+      setInput(initialPrompt);
+      navigate(location.pathname, { replace: true, state: {} });
+      inputRef.current?.focus();
+    }
+  }, [location.state, location.pathname, navigate]);
+
   // Runs when the user changes (log in / log out): load their saved chats for the sidebar
   useEffect(() => {
     // Guests (or nobody) have no saved chats, so keep the list empty
