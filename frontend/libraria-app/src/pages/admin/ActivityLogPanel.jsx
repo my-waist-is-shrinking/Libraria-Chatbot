@@ -308,7 +308,7 @@ const ActivityLogPanel = ({
           {/* Continuous vertical spine passing through all parent circles */}
           <span
             aria-hidden="true"
-            className="pointer-events-none absolute top-0 bottom-0 left-[156px] w-px bg-gray-200"
+            className="pointer-events-none absolute top-0 bottom-0 left-[28px] sm:left-[156px] w-px bg-gray-200"
           />
 
           <div className="space-y-8">
@@ -347,7 +347,7 @@ const ActivityLogPanel = ({
                 <div key={event.id} className="space-y-4">
                   {/* Parent Header Row */}
                   <div className="relative flex items-center">
-                    <span className="w-[128px] shrink-0 pr-4 text-right text-xs text-gray-500 whitespace-nowrap">
+                    <span className="hidden sm:block w-[128px] shrink-0 pr-4 text-right text-xs text-gray-500 whitespace-nowrap">
                       {formatTimestamp(event.created_at)}
                     </span>
 
@@ -357,7 +357,12 @@ const ActivityLogPanel = ({
                       <Icon className="h-5 w-5" />
                     </div>
 
-                    <h3 className="pl-5 text-sm font-semibold text-gray-900">{heading}</h3>
+                    <div className="pl-4 sm:pl-5">
+                      <h3 className="text-sm font-semibold text-gray-900">{heading}</h3>
+                      <span className="block text-[11px] text-gray-500 sm:hidden">
+                        {formatTimestamp(event.created_at)}
+                      </span>
+                    </div>
                   </div>
 
                   {/* Child Steps Branching From the Spine */}

@@ -17,3 +17,6 @@ Thumbs.db
 
 *.exe
 cloudflared.exe
+
+
+.agents

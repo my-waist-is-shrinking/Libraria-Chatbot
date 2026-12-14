@@ -226,8 +226,8 @@ const CoursesPanel = ({ courses, books, onChanged, showMessage }) => {
         </div>
 
         {/* Courses table */}
-        <div className="overflow-visible">
-          <table className="w-full table-fixed text-left text-sm">
+        <div className="overflow-x-auto md:overflow-visible">
+          <table className="w-full min-w-[680px] table-fixed text-left text-sm">
             <thead>
               <tr className="border-b border-gray-100 bg-[#F9F9FB] text-xs font-medium text-[#8E8EA0]">
                 <th className="w-[46%] rounded-l-xl py-3 px-4 font-medium">

@@ -266,11 +266,11 @@ const LibraryPage = () => {
   const hasActiveFilters = Boolean(courseFilter || statusFilter);
 
   return (
-    <div className="flex flex-1 flex-col overflow-y-scroll bg-white">
+    <div className="flex min-w-0 flex-1 flex-col overflow-y-scroll bg-white">
       <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col space-y-5 p-6">
         {/* Top bar: Tabs + Secondary actions */}
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <div className="flex gap-1 rounded-full border border-gray-200 bg-white p-1">
               {['books', 'courses'].map((t) => (
                 <button
@@ -292,7 +292,7 @@ const LibraryPage = () => {
               type="button"
               onClick={updateAiIndex}
               disabled={isIndexing || needsAiCount === 0}
-              className="inline-flex h-8 items-center gap-1.5 rounded-full border border-[#4E426D]/40 bg-[#EFEAFC] px-3.5 text-xs font-semibold text-[#4E426D] hover:bg-[#E2D9FA] disabled:cursor-default"
+              className="inline-flex h-8 items-center gap-1.5 whitespace-nowrap rounded-full border border-[#4E426D]/40 bg-[#EFEAFC] px-3.5 text-xs font-semibold text-[#4E426D] hover:bg-[#E2D9FA] disabled:cursor-default"
             >
               <ArrowPathIcon className={`h-3.5 w-3.5 ${isIndexing ? 'animate-spin' : ''}`} />
               {isIndexing ? 'Updating...' : `Update AI (${needsAiCount})`}
@@ -477,8 +477,8 @@ const LibraryPage = () => {
 
             {/* Books list or grid */}
             {viewMode === 'list' ? (
-              <div className="overflow-visible">
-                <table className="w-full table-fixed text-left text-sm">
+              <div className="overflow-x-auto md:overflow-visible">
+                <table className="w-full min-w-[680px] table-fixed text-left text-sm">
                   <thead>
                     <tr className="border-b border-gray-100 bg-[#F9F9FB] text-xs font-medium text-[#8E8EA0]">
                       <th className="w-[38%] rounded-l-xl py-3 px-4 font-medium">

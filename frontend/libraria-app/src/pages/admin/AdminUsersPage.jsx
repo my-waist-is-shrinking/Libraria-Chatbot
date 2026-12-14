@@ -408,8 +408,8 @@ const AdminUsersPage = () => {
         )}         
 
         {/* Users table */}
-        <div className="overflow-visible">
-          <table className="w-full table-fixed text-left text-sm">
+        <div className="overflow-x-auto md:overflow-visible">
+          <table className="w-full min-w-[680px] table-fixed text-left text-sm">
             <thead>
               <tr className="border-b border-gray-100 bg-gray-50/80 text-xs font-medium text-[#8E8EA0]">
                 <th className="w-[32%] py-3 px-3 font-medium">User name</th>
