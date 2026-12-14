@@ -180,37 +180,49 @@ const CoursesPanel = ({ courses, books, onChanged, showMessage }) => {
   return (
     <>
       <div className="space-y-5">
-        {/* Header toolbar: Courses Collection + Search + Add Course */}
+        {/* Course search bar with round magnifying glass button */}
+        <div className="flex items-center rounded-full border border-gray-200 bg-white p-1.5 shadow-xs">
+          <input
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+            placeholder="Search course name or code..."
+            className="w-full bg-transparent px-4 py-2 text-sm text-[#251E36] placeholder-[#8E8EA0] focus:outline-none"
+          />
+          <button
+            type="button"
+            onClick={() => setPage(1)}
+            aria-label="Search"
+            className="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-[#4E426D] text-white shadow-xs transition hover:bg-[#3E3457]"
+          >
+            <MagnifyingGlassIcon className="h-4 w-4" />
+          </button>
+        </div>
+
+        {/* Page title */}
+        <div>
+          <h1 className="text-2xl font-bold text-[#251E36]">Courses Collection</h1>
+          <p className="mt-1 text-xs text-[#8E8EA0]">
+            Organize official CCS course codes and linked reference books.
+          </p>
+        </div>
+
+        {/* Toolbar: count on left, add course on right */}
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-2">
-            <h1 className="text-xl font-bold text-[#251E36]">Courses Collection</h1>
-            <span className="text-sm font-semibold text-[#8E8EA0]">
+            <h2 className="text-base font-bold text-[#251E36]">All courses</h2>
+            <span className="text-base font-semibold text-[#8E8EA0]">
               {shownCourses.length}
             </span>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2.5">
-            {/* Search input */}
-            <div className="flex h-10 w-72 items-center rounded-full bg-white px-3 ring-1 ring-gray-200 focus-within:ring-[#4E426D]">
-              <MagnifyingGlassIcon className="h-4 w-4 shrink-0 text-[#8E8EA0]" />
-              <input
-                value={search}
-                onChange={(e) => setSearch(e.target.value)}
-                placeholder="Search a course"
-                className="w-full bg-transparent px-2.5 text-xs text-[#251E36] placeholder-[#8E8EA0] focus:outline-none"
-              />
-            </div>
-
-            {/* Add Course button */}
-            <button
-              type="button"
-              onClick={openAddDrawer}
-              className="inline-flex h-10 items-center gap-1.5 rounded-xl bg-[#4E426D] px-4 text-xs font-semibold text-white shadow-xs hover:bg-[#3E3457]"
-            >
-              <PlusIcon className="h-4 w-4" />
-              Add Course
-            </button>
-          </div>
+          <button
+            type="button"
+            onClick={openAddDrawer}
+            className="inline-flex h-9 items-center gap-1.5 rounded-full bg-[#4E426D] px-4 text-xs font-semibold text-white shadow-xs transition hover:bg-[#3E3457]"
+          >
+            <PlusIcon className="h-4 w-4" />
+            Add Course
+          </button>
         </div>
 
         {/* Courses table */}

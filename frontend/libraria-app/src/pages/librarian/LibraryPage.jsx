@@ -353,104 +353,113 @@ const LibraryPage = () => {
           />
         ) : (
           <>
-            {/* Header toolbar: Books Collection + Search/Filter + View Toggle + Add Book */}
+            {/* Book search bar with round magnifying glass button */}
+            <div className="flex items-center rounded-full border border-gray-200 bg-white p-1.5 shadow-xs">
+              <input
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                placeholder="Search books, authors, or call numbers..."
+                className="w-full bg-transparent px-4 py-2 text-sm text-[#251E36] placeholder-[#8E8EA0] focus:outline-none"
+              />
+              <button
+                type="button"
+                onClick={() => setPage(1)}
+                aria-label="Search"
+                className="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-[#4E426D] text-white shadow-xs transition hover:bg-[#3E3457]"
+              >
+                <MagnifyingGlassIcon className="h-4 w-4" />
+              </button>
+            </div>
+
+            {/* Page title */}
+            <div>
+              <h1 className="text-2xl font-bold text-[#251E36]">Books Collection</h1>
+              <p className="mt-1 text-xs text-[#8E8EA0]">
+                Manage library holdings, shelf availability, and AI index status.
+              </p>
+            </div>
+
+            {/* Toolbar: count on left, filter + view toggle + add book on right */}
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div className="flex items-center gap-2">
-                <h1 className="text-xl font-bold text-[#251E36]">Books Collection</h1>
-                <span className="text-sm font-semibold text-[#8E8EA0]">
+                <h2 className="text-base font-bold text-[#251E36]">All books</h2>
+                <span className="text-base font-semibold text-[#8E8EA0]">
                   {shownBooks.length}
                 </span>
               </div>
 
               <div className="flex flex-wrap items-center gap-2.5">
-                {/* Search input with built-in filter dropdown */}
-                <div className="flex h-10 w-72 items-center rounded-full bg-white px-3 ring-1 ring-gray-200 focus-within:ring-[#4E426D]">
-                  <MagnifyingGlassIcon className="h-4 w-4 shrink-0 text-[#8E8EA0]" />
-                  <input
-                    value={search}
-                    onChange={(e) => setSearch(e.target.value)}
-                    placeholder="Search a book"
-                    className="w-full bg-transparent px-2.5 text-xs text-[#251E36] placeholder-[#8E8EA0] focus:outline-none"
-                  />
-
-                  {/* Filter menu inside search box */}
-                  <Menu as="div" className="relative">
-                    <MenuButton
-                      title="Filter books"
-                      className={`flex h-7 w-7 items-center justify-center rounded-lg transition focus:outline-none ${
-                        hasActiveFilters
-                          ? 'bg-[#EFEAFC] text-[#4E426D]'
-                          : 'text-[#8E8EA0] hover:bg-gray-200/60 hover:text-[#251E36]'
-                      }`}
+                {/* Filter dropdown */}
+                <Menu as="div" className="relative">
+                  <MenuButton
+                    title="Filter books"
+                    className="inline-flex h-9 items-center gap-2 px-3 text-xs font-semibold text-[#251E36] focus:outline-none"
+                  >
+                    <svg
+                      className="h-4 w-4 text-[#251E36]"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
                     >
-                      <svg
-                        className="h-4 w-4"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                      >
-                        <path d="M4 6h16M4 12h16M4 18h16" />
-                        <circle cx="8" cy="6" r="2" fill="currentColor" />
-                        <circle cx="16" cy="12" r="2" fill="currentColor" />
-                        <circle cx="10" cy="18" r="2" fill="currentColor" />
-                      </svg>
-                    </MenuButton>
+                      <path d="M3 6h18M7 12h10M10 18h4" />
+                    </svg>
+                    <span>{statusFilter ? statusFilter.replace('-', ' ') : 'Filters'}</span>
+                  </MenuButton>
 
-                    <MenuItems className="absolute right-0 top-full z-50 mt-2 w-52 space-y-2 rounded-2xl border border-gray-200 bg-white p-3 shadow-lg focus:outline-none">
-                      <div>
-                        <p className="px-2 pb-1 text-[10px] font-semibold uppercase tracking-wider text-[#8E8EA0]">
-                          Status
-                        </p>
-                        {[
-                          { value: '', label: 'All books' },
-                          { value: 'available', label: 'Available' },
-                          { value: 'unavailable', label: 'Borrowed / Unavailable' },
-                          { value: 'needs-ai', label: 'Needs AI update' },
-                        ].map((opt) => (
-                          <MenuItem key={opt.label}>
-                            <button
-                              type="button"
-                              onClick={() => setStatusFilter(opt.value)}
-                              className={`flex w-full items-center rounded-xl px-2.5 py-1.5 text-left text-xs transition hover:bg-[#EFEAFC]/60 hover:font-semibold hover:text-[#4E426D] ${
-                                statusFilter === opt.value
-                                  ? 'bg-[#EFEAFC]/60 font-semibold text-[#4E426D]'
-                                  : 'font-medium text-[#251E36]'
-                              }`}
-                            >
-                              {opt.label}
-                            </button>
-                          </MenuItem>
-                        ))}
-                      </div>
-                    </MenuItems>
-                  </Menu>
-                </div>
+                  <MenuItems className="absolute right-0 top-full z-50 mt-2 w-52 space-y-2 rounded-2xl border border-gray-200 bg-white p-3 shadow-lg focus:outline-none">
+                    <div>
+                      <p className="px-2 pb-1 text-[10px] font-semibold uppercase tracking-wider text-[#8E8EA0]">
+                        Status
+                      </p>
+                      {[
+                        { value: '', label: 'All books' },
+                        { value: 'available', label: 'Available' },
+                        { value: 'unavailable', label: 'Borrowed / Unavailable' },
+                        { value: 'needs-ai', label: 'Needs AI update' },
+                      ].map((opt) => (
+                        <MenuItem key={opt.label}>
+                          <button
+                            type="button"
+                            onClick={() => setStatusFilter(opt.value)}
+                            className={`flex w-full items-center rounded-xl px-2.5 py-1.5 text-left text-xs transition hover:bg-[#EFEAFC]/60 hover:font-semibold hover:text-[#4E426D] ${
+                              statusFilter === opt.value
+                                ? 'bg-[#EFEAFC]/60 font-semibold text-[#4E426D]'
+                                : 'font-medium text-[#251E36]'
+                            }`}
+                          >
+                            {opt.label}
+                          </button>
+                        </MenuItem>
+                      ))}
+                    </div>
+                  </MenuItems>
+                </Menu>
 
                 {/* List / Grid toggle buttons */}
                 <div className="flex items-center gap-1.5">
                   <button
                     type="button"
                     onClick={() => setViewMode('list')}
-                    className={`flex h-10 w-10 items-center justify-center rounded-xl transition ${
+                    className={`flex h-9 w-9 items-center justify-center rounded-xl transition ${
                       viewMode === 'list'
                         ? 'bg-[#4E426D] text-white shadow-xs'
                         : 'bg-white text-[#251E36] ring-1 ring-gray-200 hover:bg-[#EFEAFC]/60 hover:text-[#4E426D]'
                     }`}
                   >
-                    <ListBulletIcon className="h-5 w-5" />
+                    <ListBulletIcon className="h-4 w-4" />
                   </button>
                   <button
                     type="button"
                     onClick={() => setViewMode('grid')}
-                    className={`flex h-10 w-10 items-center justify-center rounded-xl transition ${
+                    className={`flex h-9 w-9 items-center justify-center rounded-xl transition ${
                       viewMode === 'grid'
                         ? 'bg-[#4E426D] text-white shadow-xs'
                         : 'bg-white text-[#251E36] ring-1 ring-gray-200 hover:bg-[#EFEAFC]/60 hover:text-[#4E426D]'
                     }`}
                   >
-                    <Squares2X2Icon className="h-5 w-5" />
+                    <Squares2X2Icon className="h-4 w-4" />
                   </button>
                 </div>
 
@@ -458,7 +467,7 @@ const LibraryPage = () => {
                 <button
                   type="button"
                   onClick={() => setFormBook(null)}
-                  className="inline-flex h-10 items-center gap-1.5 rounded-xl bg-[#4E426D] px-4 text-xs font-semibold text-white shadow-xs hover:bg-[#3E3457]"
+                  className="inline-flex h-9 items-center gap-1.5 rounded-full bg-[#4E426D] px-4 text-xs font-semibold text-white shadow-xs transition hover:bg-[#3E3457]"
                 >
                   <PlusIcon className="h-4 w-4" />
                   Add Book
